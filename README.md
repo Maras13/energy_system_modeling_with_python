@@ -18,3 +18,5 @@ The full 24-week plan (~950 hours, three competence levels, six portfolio projec
 Start with [`00_foundations/`](00_foundations/) (electrical engineering and maths) alongside [`01_python_for_energy_modelling/`](01_python_for_energy_modelling/).
 
 Weeks 10–11 are the forecasting module in [`06_energy_forecasting/`](06_energy_forecasting/), followed by Assessment 1 in [`assessments/`](assessments/).
+
+Weeks 12–15 are the networks module in [`04_power_flow_analysis/`](04_power_flow_analysis/): eight lessons from the AC power flow to frequency and reserves, and portfolio project [P4](04_power_flow_analysis/PROJECT_P4.md).
