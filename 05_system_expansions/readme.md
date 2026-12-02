@@ -22,6 +22,24 @@
 
 <img width="622" height="703" alt="Screenshot 2026-04-17 at 15 58 40" src="https://github.com/user-attachments/assets/2928f8ba-d862-4989-9d6b-e325c21556d0" />
 
+## How to use this module
 
+Weeks 16–18 of the course plan: expansion planning. Prerequisites: Module 03 (LP in Linopy, duals, PyPSA
+dispatch) and Module 04 (networks, nodal prices, N-1). Setup: `pip install -r requirements.txt` from the repo
+root. The cost data come from [PyPSA's technology-data](https://github.com/PyPSA/technology-data), release
+v0.16.0: `expansion_data.py` downloads the table on first use and caches it in `.cache/` (git-ignored). The
+data are published under GPL-3.0 and are not copied into this MIT-licensed repository, so the first run needs
+an internet connection.
 
+| Lesson | Topic | Status |
+|---|---|---|
+| `01_investment_economics` | NPV, annuities and the capital recovery factor, WACC and why it hits capital-intensive technologies hardest, LCOE from technology-data — and what LCOE leaves out, screening curves and break-even hours; in the exercise, real against nominal rates, parts with different lifetimes, the CO₂ price that makes nuclear competitive, an optimal mix by hand checked by brute force, and what a battery must earn | ready |
+| 2 · capacity expansion | Investment and a year of hourly dispatch in one LP, own Linopy model against PyPSA, the zero-profit condition | planned |
+| 3 · storage and Power-to-X | Batteries, hydrogen and long-duration storage | planned |
+| 4 · transmission expansion | When a line beats a plant; expansion on lesson 4's network | planned |
+| 5 · CO₂ targets and multi-period investment | Carbon constraints and their shadow prices, investment over several periods | planned |
+| 6 · scenarios and adequacy | Robust choices across futures, reliability and its cost | planned |
+| P5 | Portfolio project: expansion scenarios | planned |
 
+Each lesson: lecture notebook in this folder, exercises in `exercise/`, answer key in
+`exercise/solutions/` (submit your own answers before opening it).
