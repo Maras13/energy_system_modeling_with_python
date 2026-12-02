@@ -29,12 +29,14 @@ dispatch) and Module 04 (networks, nodal prices, N-1). Setup: `pip install -r re
 root. The cost data come from [PyPSA's technology-data](https://github.com/PyPSA/technology-data), release
 v0.16.0: `expansion_data.py` downloads the table on first use and caches it in `.cache/` (git-ignored). The
 data are published under GPL-3.0 and are not copied into this MIT-licensed repository, so the first run needs
-an internet connection.
+an internet connection. From lesson 2 on, `hourly_data()` adds a year of hourly demand (the forecasting
+module's synthetic Croatian demand), solar (pvlib, Split) and wind profiles; they are synthetic, built from
+physics, and generated locally.
 
 | Lesson | Topic | Status |
 |---|---|---|
 | `01_investment_economics` | NPV, annuities and the capital recovery factor, WACC and why it hits capital-intensive technologies hardest, LCOE from technology-data — and what LCOE leaves out, screening curves and break-even hours; in the exercise, real against nominal rates, parts with different lifetimes, the CO₂ price that makes nuclear competitive, an optimal mix by hand checked by brute force, and what a battery must earn | ready |
-| 2 · capacity expansion | Investment and a year of hourly dispatch in one LP, own Linopy model against PyPSA, the zero-profit condition | planned |
+| `02_capacity_expansion` | Investment and a year of hourly dispatch in one LP: own Linopy model checked against lesson 1's screening curves and against PyPSA, prices and the zero-profit condition, market value and value factors; in the exercise, the hours that size firm capacity, missing money under a price cap, how coarse time steps may be, existing plants (brownfield), and the CO₂ price that brings nuclear into a system with wind and solar | ready |
 | 3 · storage and Power-to-X | Batteries, hydrogen and long-duration storage | planned |
 | 4 · transmission expansion | When a line beats a plant; expansion on lesson 4's network | planned |
 | 5 · CO₂ targets and multi-period investment | Carbon constraints and their shadow prices, investment over several periods | planned |
