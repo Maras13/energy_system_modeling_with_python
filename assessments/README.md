@@ -40,4 +40,22 @@ reasoned answer that reaches a wrong number.
 
 ## Assessment 2 — weeks 12–18
 
-Planned for week 19, after the networks and expansion-planning modules.
+[`assessment_2.ipynb`](assessment_2.ipynb): eight tasks across Module 04 (power flow, nodal prices, N-1,
+frequency) and Module 05 (investment economics, expansion with storage, CO₂ targets, uncertainty and
+adequacy). **6 hours, 100 points, pass mark 60.** The rules are those of Assessment 1.
+
+**Marking**
+
+| Task | Topic | Points | Full marks need |
+|---|---|---|---|
+| 1 | Newton–Raphson on three buses, and what DC misses | 12 | Converging polar Newton–Raphson with the slack covering loads and losses; DC's error traced to losses, r/x and voltages, with its direction |
+| 2 | PTDFs, a congested line and nodal prices | 14 | Correct PTDFs and dispatch; prices from the duals with signs handled; the 80 €/MWh at bus 2 derived from the redispatch that keeps the line at its limit; congestion rent = shadow price × limit |
+| 3 | LODFs and the N-1 criterion | 12 | LODFs that reproduce the recomputed flows; both overloading outages named; why an almost empty line takes a whole bus's load |
+| 4 | An island's frequency after a trip | 10 | Euler simulation matching the closed-form RoCoF and settled deviation; what inertia changes and what it does not; why the island differs from the interconnection |
+| 5 | Annuities, LCOE and screening curves | 10 | Correct fixed costs and break-even hours at both rates; why nuclear's break-even moves most; what screening curves leave out |
+| 6 | An expansion LP with storage, and zero profit | 16 | Working LP with separate battery power and energy; zero profit shown for every technology from the duals; the KKT reason and what a second battery would earn |
+| 7 | A CO₂ cap, its price and who pays | 12 | CO₂ price from the dual; the Lagrangian identity and the CO₂ rent shown; why cap and price can give different capacities; who receives the rent |
+| 8 | A plan under uncertainty, a reliability standard and a brief | 14 | Expected cost, regret, both choices and the EVPI; the reliability standard both ways; a brief under 120 words with recommendation, numbers and risk |
+
+Within each task, about half the points are for working code and correct numbers and half for the
+explanation, with partial credit as in Assessment 1.
