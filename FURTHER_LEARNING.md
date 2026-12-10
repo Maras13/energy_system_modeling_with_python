@@ -1,4 +1,4 @@
-# Further learning: videos and notebooks that fit this course
+# Further learning: videos, notebooks and literature that fit this course
 
 ## Data Science for Energy System Modelling (Fabian Neumann, TU Berlin)
 
@@ -31,6 +31,26 @@ portfolio projects.
 than this course's `requirements.txt` (for example PyPSA above 1.2.4). If a call from his notebooks
 fails here, check the PyPSA release notes — small API differences between versions are normal, and
 the concepts carry over unchanged.
+
+## Literature: papers and books that fit this course
+
+A reading list collected for this course, mapped to the lessons where each item helps. Read the abstract and
+introduction first; the lessons point out which results they reproduce or test on the Croatian model.
+
+| Reference | What it is | Read with |
+|---|---|---|
+| Herbst et al. (2012), “Introduction to energy systems modelling”, *Swiss Journal of Economics and Statistics* 148(2), 111–135 | An overview of the main families of energy models and what each is used for | Course start, Module 05 lesson 1 |
+| Babatunde, Munda and Hamam (2020), “Power system flexibility: A review”, *Energy Reports* 6, 101–106, [doi:10.1016/j.egyr.2019.11.048](https://doi.org/10.1016/j.egyr.2019.11.048) | Review of the sources of flexibility and how to measure it | Module 03 lessons 3, 7, 8; Module 04 lesson 8 |
+| Mitali, Dhinakaran and Mohamad (2022), “Energy storage systems: a review”, *Energy Storage and Saving* 1(3), 166–216, [doi:10.1016/j.enss.2022.07.002](https://doi.org/10.1016/j.enss.2022.07.002) | Review of storage technologies | Module 03 lessons 3 and 7, Module 05 lesson 3 |
+| Eicke and Schittekatte (2022), “Fighting the wrong battle? A critical assessment of arguments against nodal electricity prices in the European debate”, *Energy Policy* 170, 113220, [doi:10.1016/j.enpol.2022.113220](https://doi.org/10.1016/j.enpol.2022.113220) | Groups six European objections to nodal pricing (market power, flexibility, liquidity, investment risk, complexity, politics) and assesses each | Module 04 lessons 4 and 5 |
+| Löffler et al. (2017), “Designing a Model for the Global Energy System — GENeSYS-MOD: An Application of the Open-Source Energy Modeling System (OSeMOSYS)”, *Energies* 10(10), 1468, [doi:10.3390/en10101468](https://doi.org/10.3390/en10101468) | How a large open capacity-expansion model is built | Module 05 lessons 2 and 5, final project |
+| Hainsch et al. (2021), “Emission Pathways Towards a Low-Carbon Energy System for Europe: A Model-Based Analysis of Decarbonization Scenarios”, *The Energy Journal* 42(5), 41–66, [doi:10.5547/01956574.42.5.khai](https://doi.org/10.5547/01956574.42.5.khai) | GENeSYS-MOD pathways to 2050 for European countries and regions under different ways of sharing a carbon budget | Module 05 lesson 5, Module 07 lesson 2, final project |
+| Löffler et al. (2019), “Modeling the low-carbon transition of the European energy system — A quantitative assessment of the stranded assets problem”, *Energy Strategy Reviews* 26, 100422, [doi:10.1016/j.esr.2019.100422](https://doi.org/10.1016/j.esr.2019.100422) | Limited foresight in GENeSYS-MOD and the fossil capacity it strands, against a perfect-foresight baseline | Module 03 lesson 9 (limited foresight), Module 05 lesson 5 |
+| Jacobson (2020), *100% Clean, Renewable Energy and Storage for Everything*, Cambridge University Press, [doi:10.1017/9781108786713](https://doi.org/10.1017/9781108786713) | The case for an all wind-water-solar system | Module 05 lesson 6, Module 07 lesson 2; a position that is debated, so compare it with what your own model needs at very deep cuts |
+| Göke and Kendziorski (2022), “Adequacy of time-series reduction for renewable energy systems”, *Energy* 238, 121701, [doi:10.1016/j.energy.2021.121701](https://doi.org/10.1016/j.energy.2021.121701) ([preprint](https://arxiv.org/abs/2101.06221)) | Compares reduced time series in a capacity-expansion model by loss of load and cost: a chronological sequence with re-scaled steps against grouped periods | Module 07 lesson 3 (core reading) |
+
+The list also included the documentation of the Julia REPL ([docs.julialang.org](https://docs.julialang.org/en/v1/stdlib/REPL/)).
+This course works in Python, so you need it only if you try one of the open models written in Julia.
 
 ## More open courses
 
