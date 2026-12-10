@@ -22,3 +22,5 @@ Weeks 10–11 are the forecasting module in [`06_energy_forecasting/`](06_energy
 Weeks 12–15 are the networks module in [`04_power_flow_analysis/`](04_power_flow_analysis/): eight lessons from the AC power flow to frequency and reserves, and portfolio project [P4](04_power_flow_analysis/PROJECT_P4.md).
 
 Weeks 16–18 are the expansion-planning module in [`05_system_expansions/`](05_system_expansions/): six lessons from investment economics to scenarios and adequacy, and portfolio project [P5](05_system_expansions/PROJECT_P5.md).
+
+Week 19 is Assessment 2 in [`assessments/`](assessments/). Weeks 20–21 are the advanced-optimization module in [`07_advanced_optimization/`](07_advanced_optimization/): stochastic and robust planning, multi-objective optimization, time and space reduction, decomposition and security-constrained optimization.
