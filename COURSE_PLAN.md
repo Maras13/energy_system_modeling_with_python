@@ -22,7 +22,7 @@ Level 2 topics are woven into the modules where they belong. Level 3 builds on t
 | 8–9 | Operations & storage | Unit commitment (MILP), ramping, batteries, pumped hydro, reservoirs, demand response, rolling horizon, sensitivity | Foundations complete | 80 | **P3** Dispatch optimization, PyPSA reproduced by hand |
 | 10–11 | Forecasting + review | SARIMA, gradient boosting, load/renewable/price forecasts, accuracy and uncertainty · **Assessment 1** | | 80 | Forecasting module |
 | 12–15 | Networks & reliability | Power flow equations, own Newton-Raphson, Gauss-Seidel, Fast Decoupled, PyPSA `pf()`/`lpf()` vs pandapower, voltage & reactive power, congestion, PTDFs, nodal prices, market coupling, flow-based allocation, redispatch, N-1, reserves, swing equation, ANDES intro, GIS maps | | 160 | **P4** SE-Europe network, cross-border flows, AC feasibility |
-| 16–18 | Expansion planning | CAPEX/OPEX, WACC, NPV, annuities, LCOE, capacity/storage/Power-to-X/transmission expansion, CO₂ targets, multi-period investment, scenarios, adequacy | | 120 | **P5** Expansion scenarios |
+| 16–18 | Expansion planning | CAPEX/OPEX, WACC, NPV, annuities, LCOE, capacity/storage/Power-to-X/transmission expansion, CO₂ targets, multi-period investment, scenarios, adequacy, energy efficiency | | 120 | **P5** Expansion scenarios |
 | 19 | Review | **Assessment 2** + final project proposal | | 40 | Proposal |
 | 20–21 | Advanced optimization | Two-stage stochastic, robust, multi-objective (Pareto), time/space reduction, Benders decomposition, security-constrained optimization | | 80 | Used in final project |
 | 22–24 | Final project | Data → market → dispatch → AC feasibility → expansion under uncertainty | | 120 | **P6** Integrated Croatia/SE-Europe study |

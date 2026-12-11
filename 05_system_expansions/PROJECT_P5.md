@@ -77,6 +77,9 @@ Write the question as one sentence at the top of your README.
   enters the Croatian plan.
 - **PyPSA-Eur.** Compare your Croatian capacities with a PyPSA-Eur run for the region at a similar CO₂
   target, and explain the main difference.
+- **Energy efficiency.** Efficiency measures as a resource that competes with supply (lesson 7), with a
+  heat-pump measure costed from technology-data, and what the Energy Efficiency Directive's savings would
+  change in your plan.
 - **Risk.** A CVaR objective (lesson 6's challenge) and the trade-off between expected cost and the
   worst future.
 
