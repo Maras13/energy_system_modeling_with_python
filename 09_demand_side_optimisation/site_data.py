@@ -213,3 +213,30 @@ def house_loads(year: int = 2024, seed: int = 70) -> pd.DataFrame:
                          "solar per kWp": solar["solar"].to_numpy(),
                          "solar forecast per kWp": solar["solar_forecast"].to_numpy(),
                          "outdoor temperature (deg C)": w["outdoor temperature (deg C)"].to_numpy()}, index=idx)
+
+
+# ---------------------------------------------------------------------------------------------------
+# Lesson 6: a data centre and a district heating network next to it (synthetic)
+# ---------------------------------------------------------------------------------------------------
+DATA_CENTRE = {"IT capacity (MW)": 1.0, "UPS efficiency": 0.95, "lighting and offices (MW)": 0.02}
+GRID_FEES = 40.0             # EUR/MWh added to the day-ahead price for network charges and fees (illustrative)
+
+
+def datacentre_data(year: int = 2024, seed: int = 80) -> pd.DataFrame:
+    """Hourly IT load (MW) of a 1 MW data centre, the outdoor temperature (deg C), the electricity price it
+    pays (day-ahead price plus GRID_FEES, EUR/MWh) and the heat demand of a small district heating network
+    next door (MW): space heating that follows the degree hours, plus a hot-water base of 0.25 MW.
+    The IT load runs at about 70 % at night and 80 % in the afternoon, with random variation."""
+    rng = np.random.default_rng(seed)
+    w = house_weather(year)
+    idx = w.index
+    hour = idx.hour.to_numpy()
+    utilisation = 0.75 + 0.05 * np.sin(2 * np.pi * (hour - 9) / 24) + rng.normal(0, 0.02, len(idx))
+    t_out = w["outdoor temperature (deg C)"].to_numpy()
+    daily_mean = w["outdoor temperature (deg C)"].resample("D").transform("mean").to_numpy()
+    heating = 0.12 * np.clip(16 - t_out, 0, None) * (daily_mean <= 15)
+    dh_demand = 0.25 + heating * (1 + 0.15 * np.cos(2 * np.pi * (hour - 7) / 24))
+    return pd.DataFrame({"IT load (MW)": DATA_CENTRE["IT capacity (MW)"] * np.clip(utilisation, 0, 1),
+                         "outdoor temperature (deg C)": t_out,
+                         "electricity price (EUR/MWh)": w["day-ahead price (EUR/MWh)"].to_numpy() + GRID_FEES,
+                         "district heat demand (MW)": dh_demand}, index=idx)
