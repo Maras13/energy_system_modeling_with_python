@@ -119,3 +119,49 @@ def two_rate_tariff(index: pd.DatetimeIndex) -> pd.Series:
     day = (index.hour >= start) & (index.hour < start + 14)
     return pd.Series(np.where(day, TWO_RATE["day (EUR/kWh)"], TWO_RATE["night (EUR/kWh)"]), index=index,
                      name="tariff (EUR/kWh)")
+
+
+# ---------------------------------------------------------------------------------------------------
+# Lesson 4: a food factory's compressed-air system and process streams (synthetic)
+# ---------------------------------------------------------------------------------------------------
+# One 90 kW screw compressor with load/unload control: it delivers 15 m3/min of free air when loaded and
+# draws 30 % of its full power when it runs unloaded (motor turning, no air delivered).
+COMPRESSOR = {"rated power (kW)": 90.0, "free air delivery (m3/min)": 15.0, "unloaded power share": 0.30,
+              "pressure (bar g)": 7.0}
+FACTORY_PRICE = {"electricity (EUR/kWh)": 0.13, "gas (EUR/kWh)": 0.05}   # illustrative industrial prices
+LEAKS_M3_MIN = 3.0                    # leaks in the synthetic data (unknown to the learner until they find it)
+
+
+def factory_shifts(index: pd.DatetimeIndex) -> pd.Series:
+    """True in production hours: two shifts, 6:00 to 22:00, Monday to Friday, except public holidays and
+    a two-week summer stop (1 to 14 August)."""
+    from forecast_data import HOLIDAYS
+    hour, day = index.hour, index.normalize()
+    summer_stop = (index.month == 8) & (index.day <= 14)
+    return pd.Series((index.dayofweek < 5) & (hour >= 6) & (hour < 22) & ~np.isin(day, HOLIDAYS) & ~summer_stop,
+                     index=index)
+
+
+def compressor_meter(leaks: float = LEAKS_M3_MIN, seed: int = 60) -> pd.DataFrame:
+    """Hourly electricity (kW, the hour's average) of the factory's compressor in 2024, and whether the factory
+    was producing. Production uses about 8 m3/min of air when running, with random variation; leaks add
+    `leaks` m3/min in every hour, whether the factory works or not. The compressor runs all year."""
+    rng = np.random.default_rng(seed)
+    idx = pd.date_range("2024-01-01", "2024-12-31 23:00", freq="h")
+    producing = factory_shifts(idx).to_numpy()
+    production_air = np.where(producing, np.clip(rng.normal(8.0, 1.2, len(idx)), 4, 11), 0.0)
+    demand = production_air + leaks
+    loaded = np.clip(demand / COMPRESSOR["free air delivery (m3/min)"], 0, 1)
+    p = COMPRESSOR["rated power (kW)"]
+    power = loaded * p + (1 - loaded) * COMPRESSOR["unloaded power share"] * p + rng.normal(0, 0.8, len(idx))
+    return pd.DataFrame({"electricity (kW)": power, "production": producing}, index=idx)
+
+
+# Process streams for heat integration (pinch analysis): supply and target temperatures (deg C) and heat
+# capacity flow rates CP (kW/K, mass flow times specific heat). Hot streams must be cooled, cold streams heated.
+STREAMS = pd.DataFrame(
+    {"type": ["hot", "hot", "cold", "cold"],
+     "supply (deg C)": [150.0, 90.0, 20.0, 60.0],
+     "target (deg C)": [40.0, 30.0, 120.0, 100.0],
+     "CP (kW/K)": [2.0, 4.0, 2.5, 3.0]},
+    index=["cooked product", "wash water", "product preheat", "cleaning water"])
