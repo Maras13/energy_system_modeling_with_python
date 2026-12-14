@@ -1,27 +1,31 @@
 # Assessments
 
-Two assessments check the course at its halfway points (course plan, *Checkpoints*): **Assessment 1** in
-week 11 covers weeks 1–11, **Assessment 2** in week 19 covers weeks 12–18. A missed or failed
-assessment is closed in the next review week before moving on.
+Two assessments check your progress at the course's checkpoints. A missed or failed assessment is closed
+in the next review week before you move on.
 
-## Assessment 1 — weeks 1–11
+| Assessment | Week | Covers | Notebook |
+|---|---|---|---|
+| 1 | 11 | Foundations, Modules 01–03 and forecasting (weeks 1–11) | [`assessment_1.ipynb`](assessment_1.ipynb) |
+| 2 | 19 | Modules 04 and 05 (weeks 12–18) | [`assessment_2.ipynb`](assessment_2.ipynb) |
 
-[`assessment_1.ipynb`](assessment_1.ipynb): eight tasks across the foundations track (EE and maths),
-Module 01 (Python and data), Module 02 (markets), Module 03 (linear programming and operations) and the
-forecasting module. **6 hours, 100 points, pass mark 60.**
+Each has eight tasks: **6 hours, 100 points, pass mark 60.** The answer keys in [`solutions/`](solutions/)
+are opened only after marking.
 
-**Rules**
+## Rules
 
-- Open book — your notes, the course notebooks and library documentation — but your own work: no
+- Open book: your notes, the course notebooks and library documentation. The work is your own, with no
   help from other people or AI assistants.
 - Every function must run from a fresh kernel in the course environment (`pip install -r requirements.txt`).
 - The test cells check that results are **consistent** (energy conserved, the power triangle closing,
-  the KKT pattern holding) — not that they are right. Passing all tests does not mean full marks.
+  the KKT pattern holding), not that they are right. Passing all tests does not mean full marks.
 - Written answers are short, precise and in your own words; they carry as many points as the code.
-- Submit the notebook run from top to bottom. The answer key in [`solutions/`](solutions/) is opened only
-  after marking.
+- Submit the notebook run from top to bottom.
 
-**Marking**
+Within each task, about half the points are for working code and correct numbers and half for the
+explanation. Partial credit is given for a correct method with an arithmetic slip, and for a clearly
+reasoned answer that reaches a wrong number.
+
+## Assessment 1 — weeks 1–11
 
 | Task | Topic | Points | Full marks need |
 |---|---|---|---|
@@ -34,17 +38,7 @@ forecasting module. **6 hours, 100 points, pass mark 60.**
 | 7 | Code review of a leaky forecast | 18 | All three leaks named with their effect; an honest forecast (time split, available features, temperature forecast); a clear message to the colleague |
 | 8 | Newsvendor decision and brief | 14 | Correct quantile and direction; the saving; a brief under 120 words with recommendation, number and risk |
 
-Within each task, about half the points are for working code and correct numbers and half for the
-explanation. Partial credit is given for a correct method with an arithmetic slip, and for a clearly
-reasoned answer that reaches a wrong number.
-
 ## Assessment 2 — weeks 12–18
-
-[`assessment_2.ipynb`](assessment_2.ipynb): eight tasks across Module 04 (power flow, nodal prices, N-1,
-frequency) and Module 05 (investment economics, expansion with storage, CO₂ targets, uncertainty and
-adequacy). **6 hours, 100 points, pass mark 60.** The rules are those of Assessment 1.
-
-**Marking**
 
 | Task | Topic | Points | Full marks need |
 |---|---|---|---|
@@ -56,6 +50,3 @@ adequacy). **6 hours, 100 points, pass mark 60.** The rules are those of Assessm
 | 6 | An expansion LP with storage, and zero profit | 16 | Working LP with separate battery power and energy; zero profit shown for every technology from the duals; the KKT reason and what a second battery would earn |
 | 7 | A CO₂ cap, its price and who pays | 12 | CO₂ price from the dual; the Lagrangian identity and the CO₂ rent shown; why cap and price can give different capacities; who receives the rent |
 | 8 | A plan under uncertainty, a reliability standard and a brief | 14 | Expected cost, regret, both choices and the EVPI; the reliability standard both ways; a brief under 120 words with recommendation, numbers and risk |
-
-Within each task, about half the points are for working code and correct numbers and half for the
-explanation, with partial credit as in Assessment 1.
