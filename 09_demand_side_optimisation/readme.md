@@ -13,7 +13,7 @@ and how to judge an investment and fit it into energy management and EU policy.
 |---|---|---|
 | [1 · Thermodynamics for energy work](01_thermodynamics_for_energy.ipynb) · [exercise](exercise/01_thermodynamics_for_energy.ipynb) | Energy and power units, energy balances, heat stored in water, U-values and degree days, the Carnot limit, heat pump COP hour by hour, exergy | ready |
 | [2 · Energy audits, baselines and savings](02_energy_audits_baselines.ipynb) · [exercise](exercise/02_energy_audits_baselines.ipynb) | Audit levels and ISO 50001, a school's smart-meter load profile and base load, a weather-corrected baseline with R², CV(RMSE) and NMBE, normalised EnPIs, savings measured with IPMVP Option C against the known true savings | ready |
-| 3 · Buildings | Heating and cooling loads, a thermal model of a building, heat pumps and HVAC, pre-heating when power is cheap | planned |
+| [3 · Buildings: heating, cooling and smart control](03_buildings_heating_cooling.ipynb) · [exercise](exercise/03_buildings_heating_cooling.ipynb) | The heat balance of a house, thermal mass as an RC model, a year of heating and cooling, design heat load, heat pump electricity on a two-rate tariff, smart pre-heating as an LP checked against a thermostat, the dual as the cost of comfort | ready |
 | 4 · Industry | Motors and variable-speed drives, pumps and fans, compressed air, steam and waste heat | planned |
 | 5 · On-site optimisation | PV, battery, heat pump and hot-water tank for one site against a real tariff: self-consumption, peak shaving, battery wear | planned |
 | 6 · Data centres | PUE, WUE and ERF, cooling and free cooling, waste heat for district heating | planned |
@@ -24,8 +24,10 @@ and how to judge an investment and fit it into energy management and EU policy.
 
 [`site_data.py`](site_data.py) provides the hourly outdoor temperature (the course's synthetic Croatian
 temperature from the forecasting module, 2023–2025), physical constants, and the synthetic smart-meter data
-of a 5,000 m² school with an efficiency measure installed in February 2025 (`school_meters()`). Because the
-data are generated, the lessons can compare every method with the true answer. Everything runs offline.
+of a 5,000 m² school with an efficiency measure installed in February 2025 (`school_meters()`), and a
+house with its weather, sunlight, day-ahead price and two-rate tariff (`HOUSE`, `house_weather()`,
+`two_rate_tariff()`). Because the data are generated, the lessons can compare every method with the
+true answer. Everything runs offline.
 
 ## Setup
 
