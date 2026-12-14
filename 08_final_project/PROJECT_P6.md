@@ -48,6 +48,9 @@ Write the question as one sentence at the top of your README.
 
 ## The proposal (week 19)
 
+Work through the [project-management lesson](01_project_management.ipynb) first: its exercise plans
+your three weeks and tests your fallback.
+
 One page in `docs/proposal.md`:
 
 - **The question** in one sentence, and who would act on the answer and how.
