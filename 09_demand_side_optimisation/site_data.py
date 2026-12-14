@@ -74,3 +74,48 @@ def school_meters(measures: bool = True, seed: int = 50) -> pd.DataFrame:
     gas = np.clip(heat_per_hour + hot_water + rng.normal(0, 3.0, len(idx)), 0, None)
     return pd.DataFrame({"electricity (kW)": electricity, "gas (kWh)": gas,
                          "temperature (deg C)": t.to_numpy(), "school day": school_day}, index=idx)
+
+
+# ---------------------------------------------------------------------------------------------------
+# Lesson 3: a house, its weather and its electricity prices (synthetic)
+# ---------------------------------------------------------------------------------------------------
+# The renovated house of lesson 1's exercise: 80 m2 on one floor, brick walls and a concrete roof (a
+# "heavy" building in EN ISO 13790, 260 kJ per m2 and K), 10 m2 of its 20 m2 of windows facing south.
+HOUSE = {"floor area (m2)": 80, "H (kW/K)": 0.169, "C (kWh/K)": 260 * 80 / 3600,
+         "south windows (m2)": 10, "g-value": 0.5, "frame and shading factor": 0.7,
+         "internal gains (kW)": 0.3, "heat pump (kW of heat)": 4.0, "supply temperature (deg C)": 35}
+
+# Two-rate tariff in the shape of the Croatian "plavi" (blue) model: a higher rate from 7:00 to 21:00 in
+# winter time (8:00 to 22:00 in summer time) and a lower rate at night. The energy part of HEP's rates is
+# about 2:1; these all-in prices (energy, network, fees and VAT) are illustrative.
+TWO_RATE = {"day (EUR/kWh)": 0.16, "night (EUR/kWh)": 0.08}
+
+
+def heat_pump_cop(t_out, t_supply: float = 35.0, carnot_share: float = 0.45):
+    """Heat pump COP from outdoor and supply temperatures (deg C), as a share of the Carnot COP (lesson 1)."""
+    t_hot, t_cold = t_supply + KELVIN, np.asarray(t_out, float) + KELVIN
+    return carnot_share * t_hot / (t_hot - t_cold)
+
+
+def house_weather(year: int = 2024) -> pd.DataFrame:
+    """Hourly weather and prices for the house: outdoor temperature (deg C), solar irradiance (W/m2) and the
+    day-ahead electricity price (EUR/MWh). The irradiance comes from the course's synthetic solar fleet
+    (forecast_data.solar_data): 1,000 W/m2 times the fleet's output per MW installed, a rough stand-in for
+    the sun on a south window. The price is forecast_data.market_price of demand minus solar."""
+    from forecast_data import market_price, solar_data
+    data = load_data()
+    solar = solar_data(data)
+    price = market_price(data["demand"] - solar["solar"])
+    df = pd.DataFrame({"outdoor temperature (deg C)": data["temperature"],
+                       "solar irradiance (W/m2)": 1000 * solar["solar"] / 1500,
+                       "day-ahead price (EUR/MWh)": price})
+    return df[df.index.year == year]
+
+
+def two_rate_tariff(index: pd.DatetimeIndex) -> pd.Series:
+    """Price (EUR/kWh) of TWO_RATE in every hour of the index (local time, winter or summer time)."""
+    summer_time = (index.month > 3) & (index.month < 11)            # simplified: April to October
+    start = np.where(summer_time, 8, 7)
+    day = (index.hour >= start) & (index.hour < start + 14)
+    return pd.Series(np.where(day, TWO_RATE["day (EUR/kWh)"], TWO_RATE["night (EUR/kWh)"]), index=index,
+                     name="tariff (EUR/kWh)")
