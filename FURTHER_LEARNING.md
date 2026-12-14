@@ -51,6 +51,27 @@ introduction first; the lessons point out which results they reproduce or test o
 | European Commission, [Energy Efficiency Directive](https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive_en) (Directive (EU) 2023/1791) | The EU's 2030 target for final energy consumption, the yearly energy-savings obligation and the energy efficiency first principle | Module 05 lesson 7 |
 | IREES, [Energy management and energy system models](https://irees.de/en/energy-management-and-energy-system-models-en/) | The research unit of Herbst et al.'s institute: projects on energy efficiency first, district heating and industrial heat, and its [publications](https://irees.de/en/publications/) | Module 05 lesson 7, final project (a demand-side question) |
 
+### Books on optimisation
+
+Checked in December 2026 against the publishers' pages. The first is a general textbook you can use
+throughout the course; the others are collections of case studies, useful for project ideas. Only the
+Hillier and Lieberman book is cited in a lesson (the [project-management lecture](08_final_project/01_project_management.ipynb));
+the others are further reading.
+
+| Reference | What it is | Read with |
+|---|---|---|
+| Hillier and Lieberman (2021), *Introduction to Operations Research*, 11th ed., McGraw-Hill, ISBN 978-1-259-87299-0 | The standard first textbook on optimisation: linear programming and the simplex method, duality, LP under uncertainty, integer programming, networks, decision analysis. Not about energy, but every energy optimisation model rests on it. Also on the reading list of [Modelling Energy Systems](https://www.modelling-energy-systems.org/stable/reference/reading.html) | Maths-2 and Module 03 lessons 2–4 (chapters 3–6), Module 03 lesson 6 (chapter 12, integer programming), Module 07 lesson 1 (chapter 7), the project-management lecture (chapter 2, how an optimisation study is run) |
+| Erdinç (2017), *Optimization in Renewable Energy Systems: Recent Perspectives*, Elsevier, ISBN 978-0-08-101041-9 | Eight chapters, each one optimisation problem: reserves from demand, bidding by renewable owners, the value of accurate forecasts, offshore transmission expansion, siting distributed generation, sizing stand-alone hybrid systems | Module 03 lesson 8, Module 06 lesson 5, Module 05 lesson 4 |
+| Andiappan, Ng and Bandyopadhyay (eds.) (2023), *Optimization for Energy Systems and Supply Chains: Fundamentals and Applications*, CRC Press, ISBN 978-1-032-14621-8 | Three chapters on formulating energy models, then case studies built as LPs and MILPs: hydrogen networks, biodiesel supply chains, off-grid systems in Namibia, multi-objective network planning | Module 03 lessons 2 and 6, Module 07 lesson 2, final project (case-study ideas outside the power sector) |
+| Chatterjee, Khosla, Kumar and Demir (eds.) (2025), *Optimization in Sustainable Energy: Methods and Applications*, Wiley-Scrivener, ISBN 978-1-394-24210-8, [doi:10.1002/9781394242139](https://onlinelibrary.wiley.com/doi/book/10.1002/9781394242139) | Multi-criteria decision-making for energy planning, multi-objective optimisation, smart grids, wind forecasting with Markov chains, machine learning | Module 07 lesson 2, Module 06 |
+| Yao and Yao (2024), *Efficient Energy-Saving Control and Optimization for Multi-Unit Systems: A Guide for Electrical Engineers*, Springer, [doi:10.1007/978-981-97-4492-3](https://library.oapen.org/handle/20.500.12657/92366) (open access) | Running several units together (turbines in a hydropower plant, pumps in a pumping station) so that they use the least energy, with cases from hydropower and transmission to electric trains and central heating | Module 03 lesson 6 (which units to run), Module 05 lesson 7 (efficiency) |
+| *Practical Examples of Energy Optimization Models* (2020), SpringerBriefs in Energy, Springer, ISBN 978-981-15-2199-7 | Six short case studies, mostly from Malaysian universities: forecasting solar radiation and a plant's energy use, a PV system's performance, the costs and benefits of a lighting retrofit | Module 06 lessons 1–2, Module 01 lesson 4, Module 05 lesson 7 |
+| River Publishers, [Energy Management series](https://www.riverpublishers.com/bookspubseries.php?sn=Energy_Management) | A series for practitioners, including *Energy Project Financing*, *Guide to Energy Management*, *Commercial Energy Auditing Reference Handbook* and *Using Metering to Perform Energy Management* | The project-management lecture (financing and auditing), Module 05 lesson 1 |
+
+The same reading list as Hillier and Lieberman also recommends Papavasiliou (2024), *Optimization Models
+in Electricity Markets*, Cambridge University Press, ISBN 978-1-00-941661-0: electricity markets as
+optimisation problems in the European setting. It fits Module 02 and Module 04 lessons 4–6.
+
 The list also included the documentation of the Julia REPL ([docs.julialang.org](https://docs.julialang.org/en/v1/stdlib/REPL/)).
 This course works in Python, so you need it only if you try one of the open models written in Julia.
 
