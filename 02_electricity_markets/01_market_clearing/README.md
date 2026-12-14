@@ -1,11 +1,17 @@
-# 01 Market clearing
+# M2.1 · Market clearing
 
-| Notebook | Lesson | Topic |
-|---|---|---|
-| `01_market_clearing.ipynb` | M2.1 | A day-ahead order book (synthetic, Croatia-sized), aggregate supply and demand curves, uniform-price (pay-as-clear) clearing by walking the curves, which order sets the price, clearing as a welfare-maximisation LP whose dual is the price, consumer and producer surplus (inframarginal rent), and the same market in PyPSA with demand bids — including a sign trap |
+How a day-ahead market finds its price: walking the supply and demand curves, then the same result as an
+optimisation problem whose dual is the price.
 
-Exercises are in `exercise/`, the answer key in `exercise/solutions/` (submit your own answers first).
-The exercise completes the clearing algorithm for price ranges, checks the LP dual against it, and
-previews the merit-order effect: 800 MW of extra wind cut the price from 110 to 12 EUR/MWh.
+**Weeks** 4–5 · **Module** [02 · Electricity markets](../)
 
-All order books are **synthetic**. Real Croatian and neighbouring prices follow in M2.3.
+| Notebook | What you learn |
+|---|---|
+| [`01_market_clearing.ipynb`](01_market_clearing.ipynb) · [exercise](exercise/01_market_clearing.ipynb) | A day-ahead order book, aggregate supply and demand curves, uniform-price clearing, which order sets the price, clearing as a welfare-maximisation LP, consumer and producer surplus, demand bids in PyPSA (and a sign trap) |
+
+In the exercise you complete the clearing algorithm, check the LP dual against it, and preview the
+merit-order effect: 800 MW of extra wind cuts the price from 110 to 12 €/MWh. Answer key: `exercise/solutions/`.
+
+All order books are **synthetic**, sized like Croatia's market. Real prices follow in M2.3.
+
+Setup: `pip install -r requirements.txt` from the repo root.

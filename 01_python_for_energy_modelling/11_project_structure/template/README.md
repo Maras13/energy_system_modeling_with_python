@@ -27,7 +27,7 @@ conda env create -f environment.yml && conda activate hr-energy   # or: pip inst
 pytest                                                              # all tests must pass
 python -m hr_energy --config config/config.yaml --out results/     # writes results/<name>/
 ```
-Tested with: Python 3.12, PyPSA 1.4.0, HiGHS 1.15, pandas 3.0 (record your `pip freeze` here).
+Tested with: Python 3.12, PyPSA 1.2.4, HiGHS 1.15, pandas 2.3 (record your `pip freeze` here).
 
 ## Project layout
 ```
