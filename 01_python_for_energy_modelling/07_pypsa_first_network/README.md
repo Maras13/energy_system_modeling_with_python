@@ -1,17 +1,20 @@
-# 07 Your first PyPSA network
+# M1.2 · Your first PyPSA network
 
-| Notebook | Lesson | Topic |
-|---|---|---|
-| `01_pypsa_first_network.ipynb` | M1.2 | PyPSA data model (snapshots, buses, carriers, loads, generators), static vs. time-varying data, a one-week dispatch of a stylised Croatia-like system, prices, validation against the merit order, emissions, and the LP inside (`n.model`) |
+Your first model: a stylised Croatian power system dispatched for one week in PyPSA, and the linear
+program PyPSA builds underneath it.
 
-Exercises are in `exercise/`, the answer key in `exercise/solutions/` (submit your own answers first).
+**Weeks** 1–3 · **Module** [01 · Python for energy modelling](../)
 
-## Setup
-```bash
-pip install pypsa highspy matplotlib entsoe-py python-dotenv
-```
-Built and tested with PyPSA 1.4.0 and HiGHS.
+| Notebook | What you learn |
+|---|---|
+| [`01_pypsa_first_network.ipynb`](01_pypsa_first_network.ipynb) · [exercise](exercise/01_pypsa_first_network.ipynb) | PyPSA's data model (snapshots, buses, carriers, loads, generators), static vs. time-varying data, a one-week dispatch, prices checked against the merit order, emissions, and the LP inside (`n.model`) |
 
-> The system is **stylised**: round capacities and costs inspired by the Croatian mix, not official
-> data, and synthetic load, wind and solar profiles. Real load replaces the synthetic one in exercise
-> task 7 (ENTSO-E token needed); real wind and solar profiles follow in M1.4.
+Answer key: `exercise/solutions/`, after you have written your own answers.
+
+## Data
+
+The system is **stylised**: round capacities and costs inspired by the Croatian mix, with synthetic load,
+wind and solar. Exercise task 7 swaps in real Croatian load from ENTSO-E (token needed, see
+[M1.1](../06_energy_time_series/)); real wind and solar follow in M1.4.
+
+Setup: `pip install -r requirements.txt` from the repo root.
