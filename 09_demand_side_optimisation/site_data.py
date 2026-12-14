@@ -165,3 +165,51 @@ STREAMS = pd.DataFrame(
      "target (deg C)": [40.0, 30.0, 120.0, 100.0],
      "CP (kW/K)": [2.0, 4.0, 2.5, 3.0]},
     index=["cooked product", "wash water", "product preheat", "cleaning water"])
+
+
+# ---------------------------------------------------------------------------------------------------
+# Lesson 5: the house of lesson 3 as an energy site - loads and rooftop solar (synthetic)
+# ---------------------------------------------------------------------------------------------------
+EXPORT_PRICE = 0.05          # EUR/kWh paid for electricity fed into the grid (illustrative)
+
+
+def space_heat_demand(year: int = 2024, set_point: float = 21.0) -> pd.Series:
+    """Hourly space-heating demand (kW of heat) of the lesson 3 house with a thermostat at `set_point`:
+    the one-node RC model with sun and internal gains, heating only, no limit on heating power."""
+    w = house_weather(year)
+    gains = (HOUSE["south windows (m2)"] * HOUSE["g-value"] * HOUSE["frame and shading factor"]
+             * w["solar irradiance (W/m2)"].to_numpy() / 1000 + HOUSE["internal gains (kW)"])
+    h, c = HOUSE["H (kW/K)"], HOUSE["C (kWh/K)"]
+    t_in, heat = set_point, np.zeros(len(w))
+    for i, (to, g) in enumerate(zip(w["outdoor temperature (deg C)"].to_numpy(), gains)):
+        free = t_in + (g - h * (t_in - to)) / c
+        heat[i] = max(c * (set_point - free), 0.0)
+        t_in = free + heat[i] / c
+    return pd.Series(heat, index=w.index, name="space heat (kW)")
+
+
+def house_loads(year: int = 2024, seed: int = 70) -> pd.DataFrame:
+    """Hourly loads of the house and its rooftop solar resource:
+    - appliances (kW): lights, cooking, fridge, washing; about 3,000 kWh a year with morning and evening peaks;
+    - space heat (kW of heat): from space_heat_demand();
+    - hot water (kW of heat): four people, about 8 kWh of heat a day, mostly in the morning and evening;
+    - solar per kWp (kW per kW of panels): the course's synthetic solar fleet (forecast_data.solar_data)
+      per MW installed, about 1,270 kWh per kWp a year; and its day-ahead forecast;
+    - outdoor temperature (deg C)."""
+    from forecast_data import solar_data
+    rng = np.random.default_rng(seed)
+    w = house_weather(year)
+    idx = w.index
+    hour = idx.hour.to_numpy()
+    shape = (0.19 + 0.32 * np.exp(-((hour - 7.5) / 1.5) ** 2) + 0.69 * np.exp(-((hour - 19.5) / 2.0) ** 2))
+    weekend = np.where(idx.dayofweek >= 5, 1.15, 1.0)
+    appliances = np.clip(shape * weekend * (1 + rng.normal(0, 0.25, len(idx))), 0.05, None)
+    water_shape = np.exp(-((hour - 7) / 1.0) ** 2) + 1.2 * np.exp(-((hour - 20) / 1.5) ** 2)
+    hot_water = 8.0 * water_shape / water_shape.reshape(-1, 24)[0].sum() * (1 + rng.normal(0, 0.2, len(idx)))
+    solar = solar_data(load_data())
+    solar = solar[solar.index.year == year] / 1500
+    return pd.DataFrame({"appliances (kW)": appliances, "space heat (kW)": space_heat_demand(year).to_numpy(),
+                         "hot water (kW)": np.clip(hot_water, 0, None),
+                         "solar per kWp": solar["solar"].to_numpy(),
+                         "solar forecast per kWp": solar["solar_forecast"].to_numpy(),
+                         "outdoor temperature (deg C)": w["outdoor temperature (deg C)"].to_numpy()}, index=idx)
