@@ -17,7 +17,7 @@ and how to judge an investment and fit it into energy management and EU policy.
 | [4 · Industry: motors, pumps, compressed air, steam and waste heat](04_industry_motors_air_heat.ipynb) · [exercise](exercise/04_industry_motors_air_heat.ipynb) | Motor life-cycle cost and EU efficiency classes, pump and system curves, throttling versus variable-speed drives and the affinity laws, compressed-air leaks and pressure from an hourly meter, the cost of steam and condensate return, pinch analysis by the problem table and as an LP | ready |
 | [5 · On-site optimisation: solar, battery, heat pump and hot-water tank](05_onsite_optimisation.ipynb) · [exercise](exercise/05_onsite_optimisation.ipynb) | One house's PV, battery, heat pumps and hot-water tank against a two-rate tariff, written as an LP in Linopy and rebuilt in PyPSA with identical results; self-consumption and self-sufficiency; a year in three scenarios; battery wear as a cost; peak charges, export prices and forecasts in the exercise | ready |
 | [6 · Data centres: PUE, cooling, water and waste heat](06_data_centres.ipynb) · [exercise](exercise/06_data_centres.ipynb) | PUE, WUE, ERF and REF and the EU reporting rules, an hourly model of a 1 MW data centre with UPS, fans, chillers and free cooling, warmer cooling water, the water cost of evaporative cooling, waste heat sold to district heating with a heat pump and a store as an LP | ready |
-| 7 · Site investment appraisal | Payback, IRR and NPV and when each misleads; a 500 kW PV and battery system for a factory | planned |
+| [7 · Site investment appraisal](07_investment_appraisal.ipynb) · [exercise](exercise/07_investment_appraisal.ipynb) | Real and nominal money, NPV, IRR, payback and when each misleads; a factory's bill as an LP with a monthly peak charge; a 500 kWp PV plant and a battery appraised; multiple IRRs and scale; a tornado chart and break-even values; choosing a portfolio of measures under a budget as a knapsack MILP | ready |
 | 8 · Energy management and policy | ISO 50001, the EU energy-audit obligation, the Renewable Energy Directive, data-centre reporting, Croatian law | planned |
 
 ## Data
@@ -27,9 +27,10 @@ temperature from the forecasting module, 2023–2025), physical constants, and s
 lessons: the smart meters of a 5,000 m² school with an efficiency measure installed in February 2025
 (`school_meters()`); a house with its weather, sunlight, day-ahead price and two-rate tariff (`HOUSE`,
 `house_weather()`, `two_rate_tariff()`), and its loads and rooftop solar (`house_loads()`); a food factory's
-compressor meter and process streams (`compressor_meter()`, `STREAMS`); and a 1 MW data centre with a
-district heating network next door (`datacentre_data()`). Because the data are generated, the lessons can
-compare every method with the true answer. Everything runs offline.
+compressor meter and process streams (`compressor_meter()`, `STREAMS`), and its whole electricity load with a
+business tariff (`factory_load()`, `BUSINESS_TARIFF`); and a 1 MW data centre with a district heating network
+next door (`datacentre_data()`). Because the data are generated, the lessons can compare every method with
+the true answer. Everything runs offline.
 
 ## Setup
 

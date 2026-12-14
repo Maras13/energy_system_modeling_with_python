@@ -240,3 +240,35 @@ def datacentre_data(year: int = 2024, seed: int = 80) -> pd.DataFrame:
                          "outdoor temperature (deg C)": t_out,
                          "electricity price (EUR/MWh)": w["day-ahead price (EUR/MWh)"].to_numpy() + GRID_FEES,
                          "district heat demand (MW)": dh_demand}, index=idx)
+
+
+# ---------------------------------------------------------------------------------------------------
+# Lesson 7: the factory's electricity load and business tariff (synthetic)
+# ---------------------------------------------------------------------------------------------------
+# Business tariff in the shape of a two-rate energy price plus a charge on the month's highest hourly import
+# (network operators bill business customers for their peak power). All values are illustrative.
+BUSINESS_TARIFF = {"day (EUR/kWh)": 0.11, "night (EUR/kWh)": 0.07, "peak charge (EUR/kW per month)": 9.0,
+                   "export (EUR/kWh)": 0.05}
+
+
+def factory_load(year: int = 2024, seed: int = 90) -> pd.DataFrame:
+    """Hourly electricity demand (kW) of the lesson 4 food factory as a whole, its solar resource per kWp and
+    the business tariff in every hour: about 450 kW in the two production shifts (6:00-22:00 on working days),
+    with a midday bump from cooling, and about 130 kW at night, at weekends and in the August stop."""
+    from forecast_data import solar_data
+    rng = np.random.default_rng(seed)
+    w = house_weather(year)
+    idx = w.index
+    producing = factory_shifts(idx).to_numpy()
+    hour = idx.hour.to_numpy()
+    cooling = 4.0 * np.clip(w["outdoor temperature (deg C)"].to_numpy() - 18, 0, None)
+    load = np.where(producing, 420 + 40 * np.exp(-((hour - 13) / 3.0) ** 2), 130) + cooling
+    load = load * (1 + rng.normal(0, 0.05, len(idx)))
+    solar = solar_data(load_data())
+    solar = solar[solar.index.year == year]["solar"].to_numpy() / 1500
+    summer_time = (idx.month > 3) & (idx.month < 11)
+    start = np.where(summer_time, 8, 7)
+    day = (hour >= start) & (hour < start + 14)
+    price = np.where(day, BUSINESS_TARIFF["day (EUR/kWh)"], BUSINESS_TARIFF["night (EUR/kWh)"])
+    return pd.DataFrame({"load (kW)": load, "solar per kWp": solar, "energy price (EUR/kWh)": price,
+                         "production": producing}, index=idx)
