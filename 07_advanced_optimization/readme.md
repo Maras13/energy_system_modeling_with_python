@@ -3,7 +3,7 @@
 The research-level methods the final project needs: planning under uncertainty, several objectives at
 once, models too large to solve directly, and grids that must survive any single outage.
 
-**Weeks** 20–21 · **Prerequisites** Module 03 (LP, duality, Linopy), Module 04 (PTDFs, LODFs, N-1) and Module 05 (expansion, scenarios, adequacy) · **Used in** the [final project](../08_final_project/)
+**Weeks** 24–25 · **Prerequisites** Module 03 (LP, duality, Linopy), Module 04 (PTDFs, LODFs, N-1) and Module 05 (expansion, scenarios, adequacy) · **Used in** the [final project](../08_final_project/)
 
 ## Lessons
 

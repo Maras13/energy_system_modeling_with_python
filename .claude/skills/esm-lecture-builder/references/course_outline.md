@@ -40,11 +40,16 @@ GIS network maps. **Project P4.**
 CAPEX/OPEX, WACC, NPV, annuities, LCOE; capacity, storage, Power-to-X and transmission
 expansion; CO₂ constraints; multi-period investment; scenarios; adequacy. **Project P5.**
 
-## 07 Advanced optimization (weeks 20–21)
+## 09 Demand-side energy optimisation (weeks 19–22)
+Thermodynamics, energy audits and baselines (IPMVP), buildings and smart control, motors, pumps,
+compressed air, steam and pinch analysis, on-site PV, batteries, heat pumps and storage (Linopy and
+PyPSA), data centres, investment appraisal, ISO 50001 and EU/Croatian energy-efficiency law.
+
+## 07 Advanced optimization (weeks 24–25)
 Two-stage stochastic, robust, multi-objective, time/space reduction, Benders decomposition,
 security-constrained optimization.
 
-## 08 Final project (weeks 22–24)
+## 08 Final project (weeks 26–28)
 Integrated Croatia / SE-Europe study: data → market → dispatch → AC feasibility → expansion
 under uncertainty. **Project P6.**
 
