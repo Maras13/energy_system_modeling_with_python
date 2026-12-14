@@ -26,10 +26,11 @@ each piece of maths just before it is needed.
 | 12–15 | [04 · Power flow analysis](04_power_flow_analysis/) | Your own AC power flow, nodal prices, market coupling, N-1, voltage, frequency | [P4](04_power_flow_analysis/PROJECT_P4.md) |
 | 16–18 | [05 · System expansion](05_system_expansions/) | Investment and capacity expansion with storage, grids, CO₂ targets, scenarios | [P5](05_system_expansions/PROJECT_P5.md) |
 | 19 | [Assessment 2](assessments/) and [project management](08_final_project/01_project_management.ipynb) | Weeks 12–18; how to run an optimisation study; the final-project proposal | — |
+| new | [09 · Demand-side energy optimisation](09_demand_side_optimisation/) | Thermodynamics, audits, buildings, industry, on-site PV and storage, data centres, investment, ISO 50001 | — |
 | 20–21 | [07 · Advanced optimization](07_advanced_optimization/) | Stochastic and robust planning, Pareto fronts, Benders, security constraints | — |
 | 22–24 | [08 · Final project](08_final_project/) | One question about Croatia answered with the whole chain | [P6](08_final_project/PROJECT_P6.md) |
 
-The forecasting module is numbered 06 but comes after Module 03 in the schedule. The full plan, with
+The forecasting module is numbered 06 but comes after Module 03 in the schedule. Module 09 is being written; when it is complete it takes weeks 19–22, and everything after week 18 moves back by four weeks (a 28-week course). The full plan, with
 competence levels and checkpoints, is in [`COURSE_PLAN.md`](COURSE_PLAN.md).
 
 ## How each lesson works
