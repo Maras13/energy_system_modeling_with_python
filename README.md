@@ -25,7 +25,7 @@ each piece of maths just before it is needed.
 | 11 | [Assessment 1](assessments/) | Weeks 1–11 | — |
 | 12–15 | [04 · Power flow analysis](04_power_flow_analysis/) | Your own AC power flow, nodal prices, market coupling, N-1, voltage, frequency | [P4](04_power_flow_analysis/PROJECT_P4.md) |
 | 16–18 | [05 · System expansion](05_system_expansions/) | Investment and capacity expansion with storage, grids, CO₂ targets, scenarios | [P5](05_system_expansions/PROJECT_P5.md) |
-| 19 | [Assessment 2](assessments/) | Weeks 12–18, plus the final-project proposal | — |
+| 19 | [Assessment 2](assessments/) and [project management](08_final_project/01_project_management.ipynb) | Weeks 12–18; how to run an optimisation study; the final-project proposal | — |
 | 20–21 | [07 · Advanced optimization](07_advanced_optimization/) | Stochastic and robust planning, Pareto fronts, Benders, security constraints | — |
 | 22–24 | [08 · Final project](08_final_project/) | One question about Croatia answered with the whole chain | [P6](08_final_project/PROJECT_P6.md) |
 
