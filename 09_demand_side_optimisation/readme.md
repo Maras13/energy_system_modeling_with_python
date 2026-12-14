@@ -1,0 +1,31 @@
+# 09 · Demand-side energy optimisation
+
+Most of the energy people use is heat, and most savings happen where energy is used: in buildings,
+factories and data centres. This module moves from the power system to a single site. You learn the
+physics of heat, how an energy audit finds savings, how to optimise a building's or a factory's energy,
+and how to judge an investment and fit it into energy management and EU policy.
+
+**Weeks** 19–22 (once the module is complete; see the [course map](../README.md#course-map)) · **Prerequisites** EE-1, Module 03 (LP and MILP in Linopy) and Module 05 lesson 1 (investment economics)
+
+## Lessons
+
+| Lesson | What you learn | Status |
+|---|---|---|
+| [1 · Thermodynamics for energy work](01_thermodynamics_for_energy.ipynb) · [exercise](exercise/01_thermodynamics_for_energy.ipynb) | Energy and power units, energy balances, heat stored in water, U-values and degree days, the Carnot limit, heat pump COP hour by hour, exergy | ready |
+| 2 · Energy audits and baselines | Smart-meter load profiles, a weather-corrected baseline, energy performance indicators, measuring and verifying savings, ISO 50001 and 50006 | planned |
+| 3 · Buildings | Heating and cooling loads, a thermal model of a building, heat pumps and HVAC, pre-heating when power is cheap | planned |
+| 4 · Industry | Motors and variable-speed drives, pumps and fans, compressed air, steam and waste heat | planned |
+| 5 · On-site optimisation | PV, battery, heat pump and hot-water tank for one site against a real tariff: self-consumption, peak shaving, battery wear | planned |
+| 6 · Data centres | PUE, WUE and ERF, cooling and free cooling, waste heat for district heating | planned |
+| 7 · Site investment appraisal | Payback, IRR and NPV and when each misleads; a 500 kW PV and battery system for a factory | planned |
+| 8 · Energy management and policy | ISO 50001, the EU energy-audit obligation, the Renewable Energy Directive, data-centre reporting, Croatian law | planned |
+
+## Data
+
+[`site_data.py`](site_data.py) provides the hourly outdoor temperature: the course's synthetic Croatian
+temperature from the forecasting module (2023–2025), and physical constants. Everything runs offline.
+
+## Setup
+
+`pip install -r requirements.txt` from the repo root ([setup](../README.md#setup)). Answer keys are in
+`exercise/solutions/`; open them after you have written your own answers.
