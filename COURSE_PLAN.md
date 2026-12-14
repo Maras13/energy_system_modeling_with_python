@@ -23,7 +23,7 @@ Level 2 topics are woven into the modules where they belong. Level 3 builds on t
 | 10–11 | Forecasting + review | SARIMA, gradient boosting, load/renewable/price forecasts, accuracy and uncertainty · **Assessment 1** | | 80 | Forecasting module |
 | 12–15 | Networks & reliability | Power flow equations, own Newton-Raphson, Gauss-Seidel, Fast Decoupled, PyPSA `pf()`/`lpf()` vs pandapower, voltage & reactive power, congestion, PTDFs, nodal prices, market coupling, flow-based allocation, redispatch, N-1, reserves, swing equation, ANDES intro, GIS maps | | 160 | **P4** SE-Europe network, cross-border flows, AC feasibility |
 | 16–18 | Expansion planning | CAPEX/OPEX, WACC, NPV, annuities, LCOE, capacity/storage/Power-to-X/transmission expansion, CO₂ targets, multi-period investment, scenarios, adequacy, energy efficiency | | 120 | **P5** Expansion scenarios |
-| 19 | Review | **Assessment 2** + final project proposal | | 40 | Proposal |
+| 19 | Review | **Assessment 2** + project management for optimisation studies + final project proposal | | 40 | Proposal |
 | 20–21 | Advanced optimization | Two-stage stochastic, robust, multi-objective (Pareto), time/space reduction, Benders decomposition, security-constrained optimization | | 80 | Used in final project |
 | 22–24 | Final project | Data → market → dispatch → AC feasibility → expansion under uncertainty | | 120 | **P6** Integrated Croatia/SE-Europe study |
 
@@ -68,6 +68,6 @@ Unit checks · energy balance · benchmark against a reference · sensitivity te
 |---|---|
 | Power systems | Glover, Sarma & Overbye, *Power System Analysis and Design* |
 | Markets | Kirschen & Strbac, *Fundamentals of Power System Economics* |
-| Optimization | Bertsimas & Tsitsiklis, *Introduction to Linear Optimization*; Boyd & Vandenberghe, *Convex Optimization* |
+| Optimization | Hillier & Lieberman, *Introduction to Operations Research* (a first textbook); Bertsimas & Tsitsiklis, *Introduction to Linear Optimization*; Boyd & Vandenberghe, *Convex Optimization* |
 | Energy system modelling | Tom Brown, TU Berlin *Energy Systems*; Fabian Neumann, *Data Science for Energy System Modelling* |
 | Data | ENTSO-E Transparency Platform, Open Power System Data, Renewables.ninja, PyPSA technology-data |
