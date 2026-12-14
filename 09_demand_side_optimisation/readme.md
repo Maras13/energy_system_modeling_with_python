@@ -15,7 +15,7 @@ and how to judge an investment and fit it into energy management and EU policy.
 | [2 · Energy audits, baselines and savings](02_energy_audits_baselines.ipynb) · [exercise](exercise/02_energy_audits_baselines.ipynb) | Audit levels and ISO 50001, a school's smart-meter load profile and base load, a weather-corrected baseline with R², CV(RMSE) and NMBE, normalised EnPIs, savings measured with IPMVP Option C against the known true savings | ready |
 | [3 · Buildings: heating, cooling and smart control](03_buildings_heating_cooling.ipynb) · [exercise](exercise/03_buildings_heating_cooling.ipynb) | The heat balance of a house, thermal mass as an RC model, a year of heating and cooling, design heat load, heat pump electricity on a two-rate tariff, smart pre-heating as an LP checked against a thermostat, the dual as the cost of comfort | ready |
 | [4 · Industry: motors, pumps, compressed air, steam and waste heat](04_industry_motors_air_heat.ipynb) · [exercise](exercise/04_industry_motors_air_heat.ipynb) | Motor life-cycle cost and EU efficiency classes, pump and system curves, throttling versus variable-speed drives and the affinity laws, compressed-air leaks and pressure from an hourly meter, the cost of steam and condensate return, pinch analysis by the problem table and as an LP | ready |
-| 5 · On-site optimisation | PV, battery, heat pump and hot-water tank for one site against a real tariff: self-consumption, peak shaving, battery wear | planned |
+| [5 · On-site optimisation: solar, battery, heat pump and hot-water tank](05_onsite_optimisation.ipynb) · [exercise](exercise/05_onsite_optimisation.ipynb) | One house's PV, battery, heat pumps and hot-water tank against a two-rate tariff, written as an LP in Linopy and rebuilt in PyPSA with identical results; self-consumption and self-sufficiency; a year in three scenarios; battery wear as a cost; peak charges, export prices and forecasts in the exercise | ready |
 | 6 · Data centres | PUE, WUE and ERF, cooling and free cooling, waste heat for district heating | planned |
 | 7 · Site investment appraisal | Payback, IRR and NPV and when each misleads; a 500 kW PV and battery system for a factory | planned |
 | 8 · Energy management and policy | ISO 50001, the EU energy-audit obligation, the Renewable Energy Directive, data-centre reporting, Croatian law | planned |
@@ -26,9 +26,9 @@ and how to judge an investment and fit it into energy management and EU policy.
 temperature from the forecasting module, 2023–2025), physical constants, and synthetic data for the
 lessons: the smart meters of a 5,000 m² school with an efficiency measure installed in February 2025
 (`school_meters()`); a house with its weather, sunlight, day-ahead price and two-rate tariff (`HOUSE`,
-`house_weather()`, `two_rate_tariff()`); and a food factory's compressor meter and process streams
-(`compressor_meter()`, `STREAMS`). Because the data are generated, the lessons can compare every method
-with the true answer. Everything runs offline.
+`house_weather()`, `two_rate_tariff()`), and its loads and rooftop solar (`house_loads()`); and a food
+factory's compressor meter and process streams (`compressor_meter()`, `STREAMS`). Because the data are
+generated, the lessons can compare every method with the true answer. Everything runs offline.
 
 ## Setup
 
