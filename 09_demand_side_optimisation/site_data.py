@@ -272,3 +272,21 @@ def factory_load(year: int = 2024, seed: int = 90) -> pd.DataFrame:
     price = np.where(day, BUSINESS_TARIFF["day (EUR/kWh)"], BUSINESS_TARIFF["night (EUR/kWh)"])
     return pd.DataFrame({"load (kW)": load, "solar per kWp": solar, "energy price (EUR/kWh)": price,
                          "production": producing}, index=idx)
+
+
+# ---------------------------------------------------------------------------------------------------
+# Lesson 8: the factory's gas use (synthetic)
+# ---------------------------------------------------------------------------------------------------
+def factory_gas(year: int = 2024, seed: int = 100) -> pd.DataFrame:
+    """Hourly gas use (kWh in the hour) of the lesson 4 food factory, split by use: the steam boiler (about
+    550 kW of gas in production hours and 60 kW to keep the boiler and pipes hot otherwise) and space heating
+    of the halls and offices (about 20 kW per K below 15 deg C daily mean, on heating days only)."""
+    rng = np.random.default_rng(seed)
+    w = house_weather(year)
+    idx = w.index
+    producing = factory_shifts(idx).to_numpy()
+    steam = np.where(producing, 550.0, 60.0) * (1 + rng.normal(0, 0.05, len(idx)))
+    daily_mean = w["outdoor temperature (deg C)"].resample("D").transform("mean").to_numpy()
+    heating = 20.0 * np.clip(15 - daily_mean, 0, None)
+    return pd.DataFrame({"steam boiler (kWh)": np.clip(steam, 0, None), "space heating (kWh)": heating,
+                         "production": producing}, index=idx)
