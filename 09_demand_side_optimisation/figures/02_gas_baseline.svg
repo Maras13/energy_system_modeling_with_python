@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 2.3: weather baseline for the school&#x27;s gas</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="640" height="340" fill="#ffffff"/>
+<rect x="62" y="30" width="556" height="258" fill="#ffffff" stroke="none"/>
+<line x1="62" y1="30" x2="62" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="62" y="304" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="173.2" y1="30" x2="173.2" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="173.2" y="304" font-size="11" text-anchor="middle" fill="#666666">100</text>
+<line x1="284.4" y1="30" x2="284.4" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="284.4" y="304" font-size="11" text-anchor="middle" fill="#666666">200</text>
+<line x1="395.6" y1="30" x2="395.6" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="395.6" y="304" font-size="11" text-anchor="middle" fill="#666666">300</text>
+<line x1="506.8" y1="30" x2="506.8" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="506.8" y="304" font-size="11" text-anchor="middle" fill="#666666">400</text>
+<line x1="618" y1="30" x2="618" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="618" y="304" font-size="11" text-anchor="middle" fill="#666666">500</text>
+<line x1="62" y1="288" x2="618" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="292" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="62" y1="234.2" x2="618" y2="234.2" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="238.2" font-size="11" text-anchor="end" fill="#666666">25</text>
+<line x1="62" y1="180.5" x2="618" y2="180.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="184.5" font-size="11" text-anchor="end" fill="#666666">50</text>
+<line x1="62" y1="126.8" x2="618" y2="126.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="130.8" font-size="11" text-anchor="end" fill="#666666">75</text>
+<line x1="62" y1="73" x2="618" y2="73" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="77" font-size="11" text-anchor="end" fill="#666666">100</text>
+<line x1="62" y1="288" x2="618" y2="288" stroke="#222222" stroke-width="1.2"/>
+<line x1="62" y1="30" x2="62" y2="288" stroke="#222222" stroke-width="1.2"/>
+<text x="340" y="328" font-size="12" text-anchor="middle" fill="#222222">heating degree days in the month (K·day)</text>
+<text x="16" y="159" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 159)">gas use in the month (MWh)</text>
+<polyline points="62,281.2 618,54.8" fill="none" stroke="#4d4d4d" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="591.7" cy="76.9" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="520" cy="84.8" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="390.6" cy="137.6" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="216" cy="216.7" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="90.6" cy="268.2" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="62" cy="281.7" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="62" cy="285.3" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="69.8" cy="283" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="66.7" cy="279.6" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="189.5" cy="226.6" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="337.7" cy="163.5" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="462.2" cy="125.8" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="559.5" cy="92.3" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="478" cy="101.1" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="472.3" cy="107" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="214.4" cy="214.5" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="115.3" cy="259.3" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="62" cy="281.3" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="62" cy="285.2" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="66.5" cy="283.9" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="62" cy="281.2" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="223.7" cy="210.5" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="377" cy="150" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="432.1" cy="140.5" r="3.6" fill="#1f6fb2" stroke="none"/>
+<circle cx="593.6" cy="74.1" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="584.8" cy="56.6" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="492.8" cy="100.4" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="176.1" cy="230.5" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="113.8" cy="258.7" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="62" cy="281.6" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="62" cy="285.3" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="62" cy="284.9" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="144.2" cy="246.6" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="214" cy="213.2" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="392.9" cy="145.7" r="3.6" fill="#d1495b" stroke="none"/>
+<circle cx="428.4" cy="141" r="3.6" fill="#d1495b" stroke="none"/>
+<text x="279.3" y="234.2" font-size="11" text-anchor="start" fill="#222222">R² = 0.993, CV(RMSE) = 7.8%, NMBE = 0.0%</text>
+<text x="279.3" y="251.4" font-size="11" text-anchor="start" fill="#222222">2025: measured 529.1 MWh, baseline 527.1 MWh (+0.4 %)</text>
+<text x="279.3" y="268.6" font-size="10" text-anchor="start" fill="#666666">Yardstick (ASHRAE Guideline 14, monthly): CV ≤ 15 %, NMBE ±5 %</text>
+<line x1="74" y1="40" x2="96" y2="40" stroke="#4d4d4d" stroke-width="2.2"/>
+<text x="102" y="44" font-size="11" text-anchor="start" fill="#222222">baseline (fitted on 2023–2024): gas = 3,162 kWh + 210.6 kWh × HDD</text>
+<circle cx="85" cy="57" r="4" fill="#1f6fb2" stroke="none"/>
+<text x="102" y="61" font-size="11" text-anchor="start" fill="#222222">months of 2023 and 2024 (fitted)</text>
+<circle cx="85" cy="74" r="4" fill="#d1495b" stroke="none"/>
+<text x="102" y="78" font-size="11" text-anchor="start" fill="#222222">months of 2025 (not used in the fit)</text>
+</svg>
