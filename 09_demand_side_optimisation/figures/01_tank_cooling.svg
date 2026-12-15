@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 1.2: a 300 L hot-water tank cooling down</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="640" height="320" fill="#ffffff"/>
+<rect x="62" y="30" width="556" height="238" fill="#ffffff" stroke="none"/>
+<line x1="62" y1="30" x2="62" y2="268" stroke="#e3e3e3" stroke-width="1"/>
+<text x="62" y="284" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="131.5" y1="30" x2="131.5" y2="268" stroke="#e3e3e3" stroke-width="1"/>
+<text x="131.5" y="284" font-size="11" text-anchor="middle" fill="#666666">6</text>
+<line x1="201" y1="30" x2="201" y2="268" stroke="#e3e3e3" stroke-width="1"/>
+<text x="201" y="284" font-size="11" text-anchor="middle" fill="#666666">12</text>
+<line x1="270.5" y1="30" x2="270.5" y2="268" stroke="#e3e3e3" stroke-width="1"/>
+<text x="270.5" y="284" font-size="11" text-anchor="middle" fill="#666666">18</text>
+<line x1="340" y1="30" x2="340" y2="268" stroke="#e3e3e3" stroke-width="1"/>
+<text x="340" y="284" font-size="11" text-anchor="middle" fill="#666666">24</text>
+<line x1="409.5" y1="30" x2="409.5" y2="268" stroke="#e3e3e3" stroke-width="1"/>
+<text x="409.5" y="284" font-size="11" text-anchor="middle" fill="#666666">30</text>
+<line x1="479" y1="30" x2="479" y2="268" stroke="#e3e3e3" stroke-width="1"/>
+<text x="479" y="284" font-size="11" text-anchor="middle" fill="#666666">36</text>
+<line x1="548.5" y1="30" x2="548.5" y2="268" stroke="#e3e3e3" stroke-width="1"/>
+<text x="548.5" y="284" font-size="11" text-anchor="middle" fill="#666666">42</text>
+<line x1="618" y1="30" x2="618" y2="268" stroke="#e3e3e3" stroke-width="1"/>
+<text x="618" y="284" font-size="11" text-anchor="middle" fill="#666666">48</text>
+<line x1="62" y1="268" x2="618" y2="268" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="272" font-size="11" text-anchor="end" fill="#666666">45</text>
+<line x1="62" y1="213.9" x2="618" y2="213.9" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="217.9" font-size="11" text-anchor="end" fill="#666666">47.5</text>
+<line x1="62" y1="159.8" x2="618" y2="159.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="163.8" font-size="11" text-anchor="end" fill="#666666">50</text>
+<line x1="62" y1="105.7" x2="618" y2="105.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="109.7" font-size="11" text-anchor="end" fill="#666666">52.5</text>
+<line x1="62" y1="51.6" x2="618" y2="51.6" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="55.6" font-size="11" text-anchor="end" fill="#666666">55</text>
+<line x1="62" y1="268" x2="618" y2="268" stroke="#222222" stroke-width="1.2"/>
+<line x1="62" y1="30" x2="62" y2="268" stroke="#222222" stroke-width="1.2"/>
+<text x="340" y="308" font-size="12" text-anchor="middle" fill="#222222">time since the tank was heated (h)</text>
+<text x="16" y="149" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 149)">water temperature (°C)</text>
+<polyline points="62,51.6 73.6,56 85.2,60.3 96.8,64.6 108.3,68.8 119.9,73 131.5,77.2 143.1,81.4 154.7,85.6 166.2,89.7 177.8,93.8 189.4,97.9 201,102 212.6,106 224.2,110 235.8,114 247.3,118 258.9,122 270.5,125.9 282.1,129.8 293.7,133.7 305.2,137.5 316.8,141.4 328.4,145.2 340,149 351.6,152.8 363.2,156.5 374.8,160.2 386.3,163.9 397.9,167.6 409.5,171.3 421.1,174.9 432.7,178.6 444.2,182.2 455.8,185.8 467.4,189.3 479,192.9 490.6,196.4 502.2,199.9 513.8,203.4 525.3,206.8 536.9,210.3 548.5,213.7 560.1,217.1 571.7,220.5 583.2,223.8 594.8,227.2 606.4,230.5 618,233.8" fill="none" stroke="#1f6fb2" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="62" cy="51.6" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="96.8" cy="64.6" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="131.5" cy="77.3" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="166.2" cy="89.8" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="201" cy="102.1" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="235.8" cy="114.2" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="270.5" cy="126.1" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="305.2" cy="137.8" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="340" cy="149.2" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="374.8" cy="160.5" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="409.5" cy="171.6" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="444.2" cy="182.5" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="479" cy="193.2" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="513.8" cy="203.8" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="548.5" cy="214.1" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="583.2" cy="224.3" r="3.2" fill="#d1495b" stroke="none"/>
+<circle cx="618" cy="234.3" r="3.2" fill="#d1495b" stroke="none"/>
+<text x="346" y="137" font-size="11" text-anchor="start" fill="#222222">after 24 h: 50.50 °C (Euler 50.49 °C)</text>
+<text x="79.6" y="250.7" font-size="11" text-anchor="start" fill="#666666">UA = 2 W/K, room at 20 °C; the tank loses about 1.6 kWh in the first day</text>
+<line x1="212" y1="42" x2="234" y2="42" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="240" y="46" font-size="11" text-anchor="start" fill="#222222">exact solution T(t) = 20 + 35·exp(−t/τ), τ = 174 h</text>
+<circle cx="223" cy="59" r="4" fill="#d1495b" stroke="none"/>
+<text x="240" y="63" font-size="11" text-anchor="start" fill="#222222">Euler method, 1-hour steps (every 3rd shown)</text>
+</svg>
