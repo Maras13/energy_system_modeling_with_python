@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 3.2: heating power against outdoor temperature</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="640" height="340" fill="#ffffff"/>
+<rect x="62" y="30" width="556" height="258" fill="#ffffff" stroke="none"/>
+<line x1="81.9" y1="30" x2="81.9" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="81.9" y="304" font-size="11" text-anchor="middle" fill="#666666">-5</text>
+<line x1="181.1" y1="30" x2="181.1" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="181.1" y="304" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="280.4" y1="30" x2="280.4" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="280.4" y="304" font-size="11" text-anchor="middle" fill="#666666">5</text>
+<line x1="379.7" y1="30" x2="379.7" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="379.7" y="304" font-size="11" text-anchor="middle" fill="#666666">10</text>
+<line x1="479" y1="30" x2="479" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="479" y="304" font-size="11" text-anchor="middle" fill="#666666">15</text>
+<line x1="578.3" y1="30" x2="578.3" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="578.3" y="304" font-size="11" text-anchor="middle" fill="#666666">20</text>
+<line x1="62" y1="288" x2="618" y2="288" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="292" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="62" y1="236.4" x2="618" y2="236.4" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="240.4" font-size="11" text-anchor="end" fill="#666666">1</text>
+<line x1="62" y1="184.8" x2="618" y2="184.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="188.8" font-size="11" text-anchor="end" fill="#666666">2</text>
+<line x1="62" y1="133.2" x2="618" y2="133.2" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="137.2" font-size="11" text-anchor="end" fill="#666666">3</text>
+<line x1="62" y1="81.6" x2="618" y2="81.6" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="85.6" font-size="11" text-anchor="end" fill="#666666">4</text>
+<line x1="62" y1="30" x2="618" y2="30" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="34" font-size="11" text-anchor="end" fill="#666666">5</text>
+<line x1="62" y1="288" x2="618" y2="288" stroke="#222222" stroke-width="1.2"/>
+<line x1="62" y1="30" x2="62" y2="288" stroke="#222222" stroke-width="1.2"/>
+<text x="340" y="328" font-size="12" text-anchor="middle" fill="#222222">outdoor temperature (°C)</text>
+<text x="16" y="159" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 159)">heating power (kW of heat)</text>
+<polyline points="62,52.5 598.1,288" fill="none" stroke="#4d4d4d" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5,4"/>
+<polyline points="62,81.6 618,81.6" fill="none" stroke="#d1495b" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="111.6" cy="93.1" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="131.5" cy="99.1" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="151.4" cy="108.4" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="171.2" cy="116.6" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="191.1" cy="125.7" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="210.9" cy="134.8" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="230.8" cy="144.8" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="250.6" cy="155.2" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="270.5" cy="165.9" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="290.4" cy="176.1" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="310.2" cy="187.4" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="330.1" cy="196.1" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="349.9" cy="206.3" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="369.8" cy="216.1" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="389.6" cy="225.5" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="409.5" cy="238.1" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="429.4" cy="246.4" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="449.2" cy="253.5" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="469.1" cy="260.7" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="488.9" cy="271.2" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="508.8" cy="276.2" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="528.6" cy="273.6" r="3.4" fill="#1f6fb2" stroke="none"/>
+<circle cx="111.6" cy="92.5" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="131.5" cy="96.1" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="151.4" cy="104.3" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="171.2" cy="112.2" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="191.1" cy="120.4" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="210.9" cy="129.1" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="230.8" cy="137.9" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="250.6" cy="146.6" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="270.5" cy="155.3" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="290.4" cy="164" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="310.2" cy="172.7" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="330.1" cy="181.4" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="349.9" cy="190.2" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="369.8" cy="198.9" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="389.6" cy="207.6" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="409.5" cy="216.4" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="429.4" cy="225" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="449.2" cy="233.8" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="469.1" cy="242.7" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="488.9" cy="253.2" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="508.8" cy="261.5" r="2.6" fill="#e9a03b" stroke="none"/>
+<circle cx="528.6" cy="269.1" r="2.6" fill="#e9a03b" stroke="none"/>
+<text x="127.7" y="76.5" font-size="10" text-anchor="start" fill="#222222">3.79 kW at -3.2 °C</text>
+<line x1="260.6" y1="40" x2="282.6" y2="40" stroke="#4d4d4d" stroke-width="2.2" stroke-dasharray="5,4"/>
+<text x="288.6" y="44" font-size="11" text-anchor="start" fill="#222222">losses without free gains: H × (21 °C − T_o)</text>
+<line x1="260.6" y1="57" x2="282.6" y2="57" stroke="#d1495b" stroke-width="2.2"/>
+<text x="288.6" y="61" font-size="11" text-anchor="start" fill="#222222">heat pump maximum, 4 kW</text>
+<circle cx="271.6" cy="74" r="4" fill="#1f6fb2" stroke="none"/>
+<text x="288.6" y="78" font-size="11" text-anchor="start" fill="#222222">mean of the heating hours (1 °C bins)</text>
+<circle cx="271.6" cy="91" r="4" fill="#e9a03b" stroke="none"/>
+<text x="288.6" y="95" font-size="11" text-anchor="start" fill="#222222">largest hour in each bin</text>
+</svg>
