@@ -9,8 +9,8 @@ Start from a copy of your P3 or P4 repository or of
 [`../01_python_for_energy_modelling/11_project_structure/template/`](../01_python_for_energy_modelling/11_project_structure/template/).
 **Needs:** an ENTSO-E API token in `.env` (see M1.1) for demand and installed capacities, and an
 internet connection for technology-data and the renewable profiles.
-**Leads into week 19:** Assessment 2 covers weeks 12–18, and the final-project proposal is due the
-same week. P6 ends with expansion under uncertainty, so the model you build here is its starting point.
+**Leads into week 23:** after Module 09 (weeks 19–22), Assessment 2 covers weeks 12–18, and the
+final-project proposal is due the same week. P6 ends with expansion under uncertainty, so the model you build here is its starting point.
 
 ## The task
 

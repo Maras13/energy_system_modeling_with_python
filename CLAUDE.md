@@ -25,6 +25,7 @@ material, so new lessons land in the right week and folder.
 | `06_energy_forecasting` | Load, renewable and price forecasting | statsmodels, scikit-learn / gradient boosting |
 | `07_advanced_optimization` | Stochastic, robust, multi-objective, decomposition | Linopy, PyPSA |
 | `08_final_project` | Integrated Croatia / SE-Europe study | all of the above |
+| `09_demand_side_optimisation` | Buildings, industry, data centres, investment, energy management (taught in weeks 19–22, before Module 07) | Linopy, PyPSA, pandas |
 
 ## Case study and data
 - Focus: Croatia and neighbours (HR, SI, HU, BA, RS; IT and AT as price references), within Europe.

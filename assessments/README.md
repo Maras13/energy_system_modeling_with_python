@@ -6,7 +6,7 @@ in the next review week before you move on.
 | Assessment | Week | Covers | Notebook |
 |---|---|---|---|
 | 1 | 11 | Foundations, Modules 01–03 and forecasting (weeks 1–11) | [`assessment_1.ipynb`](assessment_1.ipynb) |
-| 2 | 19 | Modules 04 and 05 (weeks 12–18) | [`assessment_2.ipynb`](assessment_2.ipynb) |
+| 2 | 23 | Modules 04 and 05 (weeks 12–18) | [`assessment_2.ipynb`](assessment_2.ipynb) |
 
 Each has eight tasks: **6 hours, 100 points, pass mark 60.** The answer keys in [`solutions/`](solutions/)
 are opened only after marking.

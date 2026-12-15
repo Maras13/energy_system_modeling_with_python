@@ -5,7 +5,7 @@ factories and data centres. This module moves from the power system to a single 
 physics of heat, how an energy audit finds savings, how to optimise a building's or a factory's energy,
 and how to judge an investment and fit it into energy management and EU policy.
 
-**Weeks** 19–22 (once the module is complete; see the [course map](../README.md#course-map)) · **Prerequisites** EE-1, Module 03 (LP and MILP in Linopy) and Module 05 lesson 1 (investment economics)
+**Weeks** 19–22 (see the [course map](../README.md#course-map)) · **Prerequisites** EE-1, Module 03 (LP and MILP in Linopy) and Module 05 lesson 1 (investment economics)
 
 ## Lessons
 

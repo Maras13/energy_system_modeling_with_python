@@ -1,6 +1,6 @@
 # Course plan — Energy System Modelling with Python
 
-**Scope:** ~950 hours · 24 weeks at 40 h/week · three competence levels · six portfolio projects.
+**Scope:** ~1,100 hours · 28 weeks at 40 h/week · three competence levels · six portfolio projects.
 **Focus:** Croatia and its neighbours (HR, SI, HU, BA, RS; IT and AT as price references) within the European system.
 **Backbone:** one PyPSA model that grows from a single bus into a multi-period, meshed, interconnected expansion model.
 
@@ -8,12 +8,12 @@
 | Level | Content |
 |---|---|
 | 1 – Core | Python for energy modelling, electricity markets, linear programming, power flow, PyPSA, capacity expansion |
-| 2 – Professional | Forecasting, storage and flexibility, European market design, energy economics, data engineering & GIS, reliability |
+| 2 – Professional | Forecasting, storage and flexibility, European market design, energy economics, data engineering & GIS, reliability, demand-side energy optimisation (buildings, industry, data centres, energy management) |
 | 3 – Advanced / research | Stochastic and robust optimization, multi-objective optimization, decomposition, security-constrained optimization, uncertainty |
 
 Level 2 topics are woven into the modules where they belong. Level 3 builds on the core and is applied in the final project.
 
-## 24-week schedule
+## 28-week schedule
 | Weeks | Phase | Main track | Foundations track | Hours | Output |
 |---|---|---|---|---|---|
 | 1–3 | Foundations & data | NumPy/SciPy numerics, ENTSO-E API, data validation, energy time series, weather data, PyPSA architecture, first Croatia model | EE-1 DC circuits · EE-2 AC phasors, complex power · Maths-1 linear systems, Newton's method | 120 | **P1** Croatia demand & generation + first PyPSA network |
@@ -23,9 +23,10 @@ Level 2 topics are woven into the modules where they belong. Level 3 builds on t
 | 10–11 | Forecasting + review | SARIMA, gradient boosting, load/renewable/price forecasts, accuracy and uncertainty · **Assessment 1** | | 80 | Forecasting module |
 | 12–15 | Networks & reliability | Power flow equations, own Newton-Raphson, Gauss-Seidel, Fast Decoupled, PyPSA `pf()`/`lpf()` vs pandapower, voltage & reactive power, congestion, PTDFs, nodal prices, market coupling, flow-based allocation, redispatch, N-1, reserves, swing equation, ANDES intro, GIS maps | | 160 | **P4** SE-Europe network, cross-border flows, AC feasibility |
 | 16–18 | Expansion planning | CAPEX/OPEX, WACC, NPV, annuities, LCOE, capacity/storage/Power-to-X/transmission expansion, CO₂ targets, multi-period investment, scenarios, adequacy, energy efficiency | | 120 | **P5** Expansion scenarios |
-| 19 | Review | **Assessment 2** + project management for optimisation studies + final project proposal | | 40 | Proposal |
-| 20–21 | Advanced optimization | Two-stage stochastic, robust, multi-objective (Pareto), time/space reduction, Benders decomposition, security-constrained optimization | | 80 | Used in final project |
-| 22–24 | Final project | Data → market → dispatch → AC feasibility → expansion under uncertainty | | 120 | **P6** Integrated Croatia/SE-Europe study |
+| 19–22 | Demand side | Thermodynamics, energy audits and baselines, buildings, industrial motors, compressed air, steam and waste heat, on-site PV, batteries, heat pumps and storage, data centres, investment appraisal, ISO 50001 and EU/Croatian energy-efficiency law | | 160 | Module 09 exercises |
+| 23 | Review | **Assessment 2** + project management for optimisation studies + final project proposal | | 40 | Proposal |
+| 24–25 | Advanced optimization | Two-stage stochastic, robust, multi-objective (Pareto), time/space reduction, Benders decomposition, security-constrained optimization | | 80 | Used in final project |
+| 26–28 | Final project | Data → market → dispatch → AC feasibility → expansion under uncertainty | | 120 | **P6** Integrated Croatia/SE-Europe study |
 
 ## Where the repo content lives
 | Folder | Content |
@@ -37,8 +38,9 @@ Level 2 topics are woven into the modules where they belong. Level 3 builds on t
 | `04_power_flow_analysis/` | Power flow, congestion, nodal prices, reliability and stability |
 | `05_system_expansions/` | Energy economics, capacity expansion, scenarios |
 | `06_energy_forecasting/` | Forecasting block (weeks 10–11) |
-| `07_advanced_optimization/` | Level 3 methods (weeks 20–21) |
-| `08_final_project/` | Integrated project (weeks 22–24) |
+| `07_advanced_optimization/` | Level 3 methods (weeks 24–25) |
+| `08_final_project/` | Integrated project (weeks 26–28) |
+| `09_demand_side_optimisation/` | Demand-side energy optimisation (weeks 19–22) |
 
 Each lesson is a lecture notebook plus an `exercise/` notebook; answer keys live in `exercise/solutions/`.
 
@@ -49,8 +51,8 @@ Each lesson is a lecture notebook plus an `exercise/` notebook; answer keys live
 | 9 | Dual of a small dispatch LP derived by hand; PyPSA objective and prices reproduced with own Linopy model to 1e-6 |
 | 11 | Assessment 1 |
 | 15 | Own Newton-Raphson matches pandapower to 1e-8 p.u.; differences to the DC approximation explained |
-| 19 | Assessment 2 |
-| 24 | Final project reviewed to consultancy / research standard |
+| 23 | Assessment 2 |
+| 28 | Final project reviewed to consultancy / research standard |
 
 Missed checkpoints are closed in the next review week before moving on.
 
