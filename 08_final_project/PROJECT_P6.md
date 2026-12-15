@@ -1,7 +1,7 @@
 # Portfolio project P6 — Croatia and South-East Europe: an integrated study
 
-**When:** weeks 22–24 of the course plan (120 hours). The proposal is due in week 19, the week of
-Assessment 2, and comes back reviewed before week 22.
+**When:** weeks 26–28 of the course plan (120 hours). The proposal is due in week 23, the week of
+Assessment 2, and comes back reviewed before week 26.
 **Builds on:** the whole course:
 - P1 (the data pipeline), P2 (the zonal market), P3 (dispatch with hydro and storage);
 - P4 (the network, N-1, AC power flow), P5 (expansion under uncertainty, your own Linopy model);
@@ -12,7 +12,7 @@ Start from a copy of your P5 repository. [`p6_starter.ipynb`](p6_starter.ipynb) 
 on the course's synthetic five-bus network in about a minute and a half: copy its structure, not its numbers.
 **Needs:** an ENTSO-E API token in `.env` (see M1.1), and an internet connection for technology-data and
 the renewable profiles.
-**Closes the week-24 checkpoint:** the final project reviewed to consultancy or research standard.
+**Closes the week-28 checkpoint:** the final project reviewed to consultancy or research standard.
 
 ## The task
 
@@ -46,7 +46,7 @@ Pick one question, or propose your own of similar size in the proposal:
 
 Write the question as one sentence at the top of your README.
 
-## The proposal (week 19)
+## The proposal (week 23)
 
 Work through the [project-management lesson](01_project_management.ipynb) first: its exercise plans
 your three weeks and tests your fallback.
@@ -61,8 +61,8 @@ One page in `docs/proposal.md`:
 - **The validation plan:** which tests, against which reference values.
 - **Three figures** you expect to show, sketched by hand.
 - **Risks and the fallback:** what you will cut if runtime or data fail (fewer buses, coarser steps,
-  fewer futures). Decide it now, not in week 24.
-- **A timeline** over weeks 22–24.
+  fewer futures). Decide it now, not in week 28.
+- **A timeline** over weeks 26–28.
 
 You get the proposal back with comments. Changing the question later needs a new proposal.
 
@@ -109,9 +109,9 @@ You get the proposal back with comments. Changing the question later needs a new
 
 | Week | Done at the end |
 |---|---|
-| 22 | Data and reduced network validated; the market reproduces your past year; the expansion runs end to end at coarse resolution |
-| 23 | Futures and the Level-3 method complete; secure dispatch, redispatch and adequacy in held-out years; AC on the critical steps |
-| 24 | All tests passing, figures, report, review; tag `v1.0` |
+| 26 | Data and reduced network validated; the market reproduces your past year; the expansion runs end to end at coarse resolution |
+| 27 | Futures and the Level-3 method complete; secure dispatch, redispatch and adequacy in held-out years; AC on the critical steps |
+| 28 | All tests passing, figures, report, review; tag `v1.0` |
 
 ## Optional extensions
 
@@ -148,4 +148,4 @@ Push the repository, tag it `v1.0`, and send me the link with four lines:
 - the out-of-sample LOLE of your plan.
 
 As with P1–P5, I will review it like a consultancy reviewer or research supervisor and return a list of
-what to fix. The week-24 checkpoint passes when that list is closed.
+what to fix. The week-28 checkpoint passes when that list is closed.
