@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 1.6: heat pump COP falls as the temperature lift grows</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="640" height="330" fill="#ffffff"/>
+<rect x="62" y="30" width="556" height="248" fill="#ffffff" stroke="none"/>
+<line x1="62" y1="30" x2="62" y2="278" stroke="#e3e3e3" stroke-width="1"/>
+<text x="62" y="294" font-size="11" text-anchor="middle" fill="#666666">-10</text>
+<line x1="173.2" y1="30" x2="173.2" y2="278" stroke="#e3e3e3" stroke-width="1"/>
+<text x="173.2" y="294" font-size="11" text-anchor="middle" fill="#666666">-5</text>
+<line x1="284.4" y1="30" x2="284.4" y2="278" stroke="#e3e3e3" stroke-width="1"/>
+<text x="284.4" y="294" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="395.6" y1="30" x2="395.6" y2="278" stroke="#e3e3e3" stroke-width="1"/>
+<text x="395.6" y="294" font-size="11" text-anchor="middle" fill="#666666">5</text>
+<line x1="506.8" y1="30" x2="506.8" y2="278" stroke="#e3e3e3" stroke-width="1"/>
+<text x="506.8" y="294" font-size="11" text-anchor="middle" fill="#666666">10</text>
+<line x1="618" y1="30" x2="618" y2="278" stroke="#e3e3e3" stroke-width="1"/>
+<text x="618" y="294" font-size="11" text-anchor="middle" fill="#666666">15</text>
+<line x1="62" y1="278" x2="618" y2="278" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="282" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="62" y1="222.9" x2="618" y2="222.9" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="226.9" font-size="11" text-anchor="end" fill="#666666">2</text>
+<line x1="62" y1="167.8" x2="618" y2="167.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="171.8" font-size="11" text-anchor="end" fill="#666666">4</text>
+<line x1="62" y1="112.7" x2="618" y2="112.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="116.7" font-size="11" text-anchor="end" fill="#666666">6</text>
+<line x1="62" y1="57.6" x2="618" y2="57.6" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="61.6" font-size="11" text-anchor="end" fill="#666666">8</text>
+<line x1="62" y1="278" x2="618" y2="278" stroke="#222222" stroke-width="1.2"/>
+<line x1="62" y1="30" x2="62" y2="278" stroke="#222222" stroke-width="1.2"/>
+<text x="340" y="318" font-size="12" text-anchor="middle" fill="#222222">outdoor temperature (°C)</text>
+<text x="16" y="154" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 154)">COP (heat / electricity)</text>
+<polyline points="62,193.1 73.1,192.1 84.2,191.2 95.4,190.2 106.5,189.1 117.6,188.1 128.7,187 139.8,185.9 151,184.8 162.1,183.7 173.2,182.5 184.3,181.3 195.4,180 206.6,178.8 217.7,177.4 228.8,176.1 239.9,174.7 251,173.3 262.2,171.9 273.3,170.4 284.4,168.8 295.5,167.2 306.6,165.6 317.8,163.9 328.9,162.2 340,160.4 351.1,158.6 362.2,156.7 373.4,154.7 384.5,152.7 395.6,150.6 406.7,148.5 417.8,146.2 429,143.9 440.1,141.5 451.2,139.1 462.3,136.5 473.4,133.8 484.6,131 495.7,128.2 506.8,125.2 517.9,122 529,118.8 540.2,115.4 551.3,111.9 562.4,108.2 573.5,104.3 584.6,100.3 595.8,96 606.9,91.6 618,86.9" fill="none" stroke="#2a9d8f" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="62,215.4 73.1,214.9 84.2,214.4 95.4,213.9 106.5,213.4 117.6,212.9 128.7,212.4 139.8,211.8 151,211.3 162.1,210.7 173.2,210.2 184.3,209.6 195.4,209 206.6,208.4 217.7,207.8 228.8,207.2 239.9,206.6 251,206 262.2,205.3 273.3,204.7 284.4,204 295.5,203.3 306.6,202.6 317.8,201.9 328.9,201.2 340,200.5 351.1,199.7 362.2,199 373.4,198.2 384.5,197.4 395.6,196.6 406.7,195.8 417.8,195 429,194.1 440.1,193.2 451.2,192.3 462.3,191.4 473.4,190.5 484.6,189.5 495.7,188.6 506.8,187.6 517.9,186.6 529,185.5 540.2,184.5 551.3,183.4 562.4,182.3 573.5,181.1 584.6,180 595.8,178.8 606.9,177.5 618,176.3" fill="none" stroke="#6a4c93" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="62,250.4 73.1,250.4 84.2,250.4 95.4,250.4 106.5,250.4 117.6,250.4 128.7,250.4 139.8,250.4 151,250.4 162.1,250.4 173.2,250.4 184.3,250.4 195.4,250.4 206.6,250.4 217.7,250.4 228.8,250.4 239.9,250.4 251,250.4 262.2,250.4 273.3,250.4 284.4,250.4 295.5,250.4 306.6,250.4 317.8,250.4 328.9,250.4 340,250.4 351.1,250.4 362.2,250.4 373.4,250.4 384.5,250.4 395.6,250.4 406.7,250.4 417.8,250.4 429,250.4 440.1,250.4 451.2,250.4 462.3,250.4 473.4,250.4 484.6,250.4 495.7,250.4 506.8,250.4 517.9,250.4 529,250.4 540.2,250.4 551.3,250.4 562.4,250.4 573.5,250.4 584.6,250.4 595.8,250.4 606.9,250.4 618,250.4" fill="none" stroke="#4d4d4d" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5,4"/>
+<line x1="213.4" y1="278" x2="213.4" y2="96.1" stroke="#666666" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="219.4" y="123.2" font-size="10" text-anchor="start" fill="#666666">coldest heating hour of 2024: -3.2 °C</text>
+<text x="183.4" y="174" font-size="10" text-anchor="start" fill="#222222">3.63</text>
+<text x="183.4" y="204.1" font-size="10" text-anchor="start" fill="#222222">2.54</text>
+<text x="79.1" y="265.6" font-size="10" text-anchor="start" fill="#666666">Model: COP = 0.45 × Carnot COP (an assumption of the lesson, not a product curve)</text>
+<line x1="70.9" y1="34.3" x2="92.9" y2="34.3" stroke="#2a9d8f" stroke-width="2.2"/>
+<text x="98.9" y="38.3" font-size="11" text-anchor="start" fill="#222222">floor heating, water at 35 °C</text>
+<line x1="70.9" y1="51.3" x2="92.9" y2="51.3" stroke="#6a4c93" stroke-width="2.2"/>
+<text x="98.9" y="55.3" font-size="11" text-anchor="start" fill="#222222">radiators, water at 55 °C</text>
+<line x1="70.9" y1="68.3" x2="92.9" y2="68.3" stroke="#4d4d4d" stroke-width="2.2" stroke-dasharray="5,4"/>
+<text x="98.9" y="72.3" font-size="11" text-anchor="start" fill="#222222">electric resistance heater (COP = 1)</text>
+</svg>

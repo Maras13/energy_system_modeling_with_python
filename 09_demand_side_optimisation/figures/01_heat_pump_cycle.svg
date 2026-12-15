@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="340" viewBox="0 0 710 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 1.5: how a vapour-compression heat pump works</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="710" height="340" fill="#ffffff"/>
+<rect x="250" y="30" width="180" height="56" rx="4" fill="#fde3e3" stroke="#222222" stroke-width="1.2"/>
+<text x="340" y="55" font-size="12" text-anchor="middle" fill="#222222">condenser</text>
+<text x="340" y="69.4" font-size="11" text-anchor="middle" fill="#666666">refrigerant condenses, e.g. 40 °C</text>
+<rect x="250" y="250" width="180" height="56" rx="4" fill="#e3effb" stroke="#222222" stroke-width="1.2"/>
+<text x="340" y="275" font-size="12" text-anchor="middle" fill="#222222">evaporator</text>
+<text x="340" y="289.4" font-size="11" text-anchor="middle" fill="#666666">refrigerant evaporates, e.g. −5 °C</text>
+<rect x="520" y="140" width="130" height="56" rx="4" fill="#f4f8fc" stroke="#222222" stroke-width="1.2"/>
+<text x="585" y="165" font-size="12" text-anchor="middle" fill="#222222">compressor</text>
+<text x="585" y="179.4" font-size="11" text-anchor="middle" fill="#666666">raises the pressure</text>
+<rect x="40" y="140" width="150" height="56" rx="4" fill="#f4f8fc" stroke="#222222" stroke-width="1.2"/>
+<text x="115" y="165" font-size="12" text-anchor="middle" fill="#222222">expansion valve</text>
+<text x="115" y="179.4" font-size="11" text-anchor="middle" fill="#666666">lowers the pressure</text>
+<polyline points="430,278 585,278 585,198" fill="none" stroke="#222222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="585,140 585,58 432,58" fill="none" stroke="#222222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="250,58 115,58 115,138" fill="none" stroke="#222222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="115,196 115,278 248,278" fill="none" stroke="#222222" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="600" y="252" font-size="11" text-anchor="start" fill="#666666">cool gas</text>
+<text x="600" y="100" font-size="11" text-anchor="start" fill="#666666">hot gas</text>
+<text x="125" y="100" font-size="11" text-anchor="start" fill="#666666">warm liquid</text>
+<text x="125" y="240" font-size="11" text-anchor="start" fill="#666666">cold liquid + vapour</text>
+<line x1="340" y1="30" x2="340" y2="8" stroke="#d1495b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="350" y="18" font-size="12" text-anchor="start" fill="#d1495b" font-weight="bold">Q_h: heat to the house (heating water)</text>
+<line x1="340" y1="334" x2="340" y2="308" stroke="#1f6fb2" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="350" y="330" font-size="12" text-anchor="start" fill="#1f6fb2" font-weight="bold">Q_c: heat taken from the outdoor air</text>
+<line x1="700" y1="168" x2="654" y2="168" stroke="#e9a03b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="594" y="222" font-size="12" text-anchor="start" fill="#e9a03b" font-weight="bold">W: electricity in</text>
+<text x="250" y="150" font-size="13" text-anchor="start" fill="#222222" font-weight="bold">Energy balance:  Q_h = Q_c + W</text>
+<text x="250" y="172" font-size="12" text-anchor="start" fill="#222222">COP = Q_h / W  (&gt; 1, because Q_c is free)</text>
+<text x="250" y="192" font-size="12" text-anchor="start" fill="#666666">Carnot limit: COP ≤ T_h / (T_h − T_c), in K</text>
+</svg>

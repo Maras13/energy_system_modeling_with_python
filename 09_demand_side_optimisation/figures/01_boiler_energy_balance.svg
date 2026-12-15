@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 1.1: energy balance of a gas boiler</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="720" height="260" fill="#ffffff"/>
+<rect x="20" y="40" width="120" height="150" rx="0" fill="#fbe3c4" stroke="none" stroke-width="1.2"/>
+<text x="80" y="111" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">gas in</text>
+<text x="80" y="129" font-size="12" text-anchor="middle" fill="#222222">15,000 kWh/yr</text>
+<rect x="150" y="30" width="120" height="170" rx="4" fill="#f4f8fc" stroke="#222222" stroke-width="1.2"/>
+<text x="210" y="119.5" font-size="13" text-anchor="middle" fill="#222222">gas boiler</text>
+<polygon points="270,40 420,40 432,107.5 420,175 270,175" fill="#1f6fb2" stroke="none" stroke-width="1.2"/>
+<text x="442" y="111.5" font-size="12" text-anchor="start" fill="#222222">useful heat: 13,500 kWh (90%)</text>
+<polygon points="270,189 430,189 442,195 430,201 270,201" fill="#d1495b" stroke="none" stroke-width="1.2"/>
+<text x="452" y="199" font-size="12" text-anchor="start" fill="#222222">flue-gas loss: 1,200 kWh (8%)</text>
+<polygon points="270,215 440,215 452,216.5 440,218 270,218" fill="#e9a03b" stroke="none" stroke-width="1.2"/>
+<text x="462" y="220.5" font-size="12" text-anchor="start" fill="#222222">casing loss: 300 kWh (2%)</text>
+<text x="20" y="236" font-size="12" text-anchor="start" fill="#666666">Energy in = energy out: 15,000 = 13,500 + 1,200 + 300 kWh a year. Efficiency = useful / in = 90 %.</text>
+</svg>
