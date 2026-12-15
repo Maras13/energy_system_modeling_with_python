@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 2.1: the plan-do-check-act cycle of ISO 50001</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="720" height="380" fill="#ffffff"/>
+<circle cx="360" cy="200" r="95" fill="none" stroke="#c9d6e3" stroke-width="10"/>
+<line x1="404.6" y1="116.1" x2="446.1" y2="159.9" stroke="#4d4d4d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="446.1" y1="240.1" x2="414.5" y2="277.8" stroke="#4d4d4d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="315.4" y1="283.9" x2="273.9" y2="240.1" stroke="#4d4d4d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="273.9" y1="159.9" x2="315.4" y2="116.1" stroke="#4d4d4d" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="360" y="194" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">energy management</text>
+<text x="360" y="212" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">system (ISO 50001)</text>
+<text x="360" y="232" font-size="11" text-anchor="middle" fill="#666666">continual improvement</text>
+<rect x="250" y="14" width="220" height="86" rx="4" fill="#e3effb" stroke="#222222" stroke-width="1.2"/>
+<text x="260" y="31" font-size="13" text-anchor="start" fill="#222222" font-weight="bold">PLAN</text>
+<text x="260" y="48" font-size="11" text-anchor="start" fill="#222222">· energy review (an audit feeds it)</text>
+<text x="260" y="64" font-size="11" text-anchor="start" fill="#222222">· energy baseline</text>
+<text x="260" y="80" font-size="11" text-anchor="start" fill="#222222">· EnPIs, objectives, targets</text>
+<text x="260" y="96" font-size="11" text-anchor="start" fill="#222222">· action plans</text>
+<rect x="488" y="150" width="220" height="70" rx="4" fill="#e6f4f1" stroke="#222222" stroke-width="1.2"/>
+<text x="498" y="167" font-size="13" text-anchor="start" fill="#222222" font-weight="bold">DO</text>
+<text x="498" y="184" font-size="11" text-anchor="start" fill="#222222">· install the measures</text>
+<text x="498" y="200" font-size="11" text-anchor="start" fill="#222222">· operate and maintain</text>
+<text x="498" y="216" font-size="11" text-anchor="start" fill="#222222">· train people, buy efficiently</text>
+<rect x="250" y="286" width="220" height="70" rx="4" fill="#fdf1de" stroke="#222222" stroke-width="1.2"/>
+<text x="260" y="303" font-size="13" text-anchor="start" fill="#222222" font-weight="bold">CHECK</text>
+<text x="260" y="320" font-size="11" text-anchor="start" fill="#222222">· measure against the baseline</text>
+<text x="260" y="336" font-size="11" text-anchor="start" fill="#222222">· verify savings (IPMVP, ISO 50015)</text>
+<text x="260" y="352" font-size="11" text-anchor="start" fill="#222222">· internal audit</text>
+<rect x="12" y="150" width="220" height="70" rx="4" fill="#fde3e3" stroke="#222222" stroke-width="1.2"/>
+<text x="22" y="167" font-size="13" text-anchor="start" fill="#222222" font-weight="bold">ACT</text>
+<text x="22" y="184" font-size="11" text-anchor="start" fill="#222222">· management review</text>
+<text x="22" y="200" font-size="11" text-anchor="start" fill="#222222">· correct what went wrong</text>
+<text x="22" y="216" font-size="11" text-anchor="start" fill="#222222">· set new targets</text>
+<text x="12" y="372" font-size="10" text-anchor="start" fill="#666666">Based on the PDCA structure of ISO 50001 and the lesson&#x27;s text. Schematic, not a copy of a figure from the standard.</text>
+</svg>
