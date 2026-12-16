@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 4.4: complex power balance of the two-node network</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="680" height="340" fill="#ffffff"/>
+<rect x="62" y="20" width="598" height="272" fill="#ffffff" stroke="none"/>
+<line x1="62" y1="292" x2="660" y2="292" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="296" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="62" y1="230.2" x2="660" y2="230.2" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="234.2" font-size="11" text-anchor="end" fill="#666666">500</text>
+<line x1="62" y1="168.4" x2="660" y2="168.4" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="172.4" font-size="11" text-anchor="end" fill="#666666">1000</text>
+<line x1="62" y1="106.5" x2="660" y2="106.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="110.5" font-size="11" text-anchor="end" fill="#666666">1500</text>
+<line x1="62" y1="44.7" x2="660" y2="44.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="48.7" font-size="11" text-anchor="end" fill="#666666">2000</text>
+<line x1="62" y1="292" x2="660" y2="292" stroke="#222222" stroke-width="1.2"/>
+<line x1="62" y1="20" x2="62" y2="292" stroke="#222222" stroke-width="1.2"/>
+<text x="361" y="328" font-size="12" text-anchor="middle" fill="#222222"></text>
+<text x="16" y="156" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 156)">power (W or var)</text>
+<rect x="121.8" y="54.4" width="74.8" height="237.6" fill="#222222"/>
+<rect x="226.5" y="60.2" width="74.8" height="231.8" fill="#1f6fb2"/>
+<rect x="226.5" y="54.4" width="74.8" height="5.8" fill="#d1495b"/>
+<text x="159.2" y="48.4" font-size="11" text-anchor="middle" fill="#222222">1,921.9</text>
+<text x="263.8" y="180.1" font-size="11" text-anchor="middle" fill="#ffffff">1,875.1</text>
+<text x="263.8" y="48.4" font-size="11" text-anchor="middle" fill="#d1495b">+ 46.9</text>
+<text x="211.5" y="310" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">active power P (W)</text>
+<rect x="420.8" y="152.9" width="74.8" height="139.1" fill="#222222"/>
+<rect x="525.5" y="176.1" width="74.8" height="115.9" fill="#1f6fb2"/>
+<rect x="525.5" y="152.9" width="74.8" height="23.2" fill="#d1495b"/>
+<text x="458.2" y="146.9" font-size="11" text-anchor="middle" fill="#222222">1,125.0</text>
+<text x="562.8" y="238" font-size="11" text-anchor="middle" fill="#ffffff">937.5</text>
+<text x="562.8" y="146.9" font-size="11" text-anchor="middle" fill="#d1495b">+ 187.5</text>
+<text x="510.5" y="310" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">reactive power Q (var)</text>
+<rect x="327.6" y="16.2" width="14" height="11" fill="#222222"/>
+<text x="351.6" y="26.2" font-size="11" text-anchor="start" fill="#222222">delivered by the source</text>
+<rect x="327.6" y="33.2" width="14" height="11" fill="#1f6fb2"/>
+<text x="351.6" y="43.2" font-size="11" text-anchor="start" fill="#222222">absorbed by the load</text>
+<rect x="327.6" y="50.2" width="14" height="11" fill="#d1495b"/>
+<text x="351.6" y="60.2" font-size="11" text-anchor="start" fill="#222222">absorbed by the line</text>
+</svg>
