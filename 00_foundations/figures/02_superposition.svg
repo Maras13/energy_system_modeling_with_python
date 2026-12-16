@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 2.4: superposition: the voltages of two one-source scenarios add up</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="640" height="340" fill="#ffffff"/>
+<rect x="56" y="52" width="564" height="248" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="300" x2="620" y2="300" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="304" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="250.4" x2="620" y2="250.4" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="254.4" font-size="11" text-anchor="end" fill="#666666">20</text>
+<line x1="56" y1="200.8" x2="620" y2="200.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="204.8" font-size="11" text-anchor="end" fill="#666666">40</text>
+<line x1="56" y1="151.2" x2="620" y2="151.2" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="155.2" font-size="11" text-anchor="end" fill="#666666">60</text>
+<line x1="56" y1="101.6" x2="620" y2="101.6" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="105.6" font-size="11" text-anchor="end" fill="#666666">80</text>
+<line x1="56" y1="52" x2="620" y2="52" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="56" font-size="11" text-anchor="end" fill="#666666">100</text>
+<line x1="56" y1="300" x2="620" y2="300" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="52" x2="56" y2="300" stroke="#222222" stroke-width="1.2"/>
+<text x="338" y="328" font-size="12" text-anchor="middle" fill="#222222"></text>
+<text x="16" y="176" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 176)">node voltage (V)</text>
+<rect x="154.7" y="107.3" width="84.6" height="192.7" fill="#1f6fb2"/>
+<rect x="154.7" y="100.6" width="84.6" height="6.7" fill="#2a9d8f"/>
+<text x="197" y="207.6" font-size="11" text-anchor="middle" fill="#ffffff">77.703 V</text>
+<text x="247.3" y="107.9" font-size="11" text-anchor="start" fill="#2a9d8f">+ 2.703 V</text>
+<text x="197" y="92.6" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">= 80.405 V (both)</text>
+<text x="197" y="318" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">node 2</text>
+<rect x="436.7" y="132.4" width="84.6" height="167.6" fill="#1f6fb2"/>
+<rect x="436.7" y="113.7" width="84.6" height="18.8" fill="#2a9d8f"/>
+<text x="479" y="220.2" font-size="11" text-anchor="middle" fill="#ffffff">67.568 V</text>
+<text x="529.3" y="127" font-size="11" text-anchor="start" fill="#2a9d8f">+ 7.568 V</text>
+<text x="479" y="105.7" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">= 75.135 V (both)</text>
+<text x="479" y="318" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">node 3</text>
+<rect x="260.2" y="141.2" width="14" height="11" fill="#1f6fb2"/>
+<text x="284.2" y="151.2" font-size="11" text-anchor="start" fill="#222222">only the 100 V source</text>
+<rect x="260.2" y="158.2" width="14" height="11" fill="#2a9d8f"/>
+<text x="284.2" y="168.2" font-size="11" text-anchor="start" fill="#222222">only the 2 A injection</text>
+</svg>

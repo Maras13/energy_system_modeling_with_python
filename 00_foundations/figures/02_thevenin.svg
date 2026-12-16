@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 2.6: node 3 seen as a Thevenin equivalent, and the check that it behaves like the network</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="760" height="320" fill="#ffffff"/>
+<g transform="translate(0,0)">
+<text x="165" y="22" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">A: the Thevenin equivalent of node 3</text>
+<line x1="60" y1="90" x2="130" y2="90" stroke="#444441" stroke-width="1.5"/>
+<line x1="210" y1="90" x2="270" y2="90" stroke="#444441" stroke-width="1.5"/>
+<line x1="60" y1="90" x2="60" y2="158" stroke="#444441" stroke-width="1.5"/>
+<line x1="60" y1="202" x2="60" y2="270" stroke="#444441" stroke-width="1.5"/>
+<line x1="60" y1="270" x2="270" y2="270" stroke="#444441" stroke-width="1.5"/>
+<circle cx="60" cy="180" r="22" fill="#E6F1FB" stroke="#185FA5"/>
+<text x="60" y="174" font-size="15" text-anchor="middle" fill="#185FA5" font-weight="bold">+</text>
+<text x="60" y="195" font-size="15" text-anchor="middle" fill="#185FA5" font-weight="bold">−</text>
+<rect x="130" y="80" width="80" height="20" rx="3" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2"/>
+<circle cx="270" cy="90" r="5" fill="#ffffff" stroke="#222222"/>
+<circle cx="270" cy="270" r="5" fill="#ffffff" stroke="#222222"/>
+<text x="92" y="176" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">V_th = 83.3 V</text>
+<text x="170" y="70" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">R_th = 4.667 Ω</text>
+<text x="282" y="94" font-size="12" text-anchor="start" fill="#222222">node 3</text>
+<text x="282" y="274" font-size="12" text-anchor="start" fill="#222222">node 0</text>
+<text x="165" y="300" font-size="11" text-anchor="middle" fill="#666666">short-circuit current I_sc = 17.857 A</text>
+</g>
+<g transform="translate(330,0)">
+<rect x="52" y="34" width="362" height="240" fill="#ffffff" stroke="none"/>
+<line x1="52" y1="34" x2="52" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="52" y="290" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="117.8" y1="34" x2="117.8" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="117.8" y="290" font-size="11" text-anchor="middle" fill="#666666">10</text>
+<line x1="183.6" y1="34" x2="183.6" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="183.6" y="290" font-size="11" text-anchor="middle" fill="#666666">20</text>
+<line x1="249.5" y1="34" x2="249.5" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="249.5" y="290" font-size="11" text-anchor="middle" fill="#666666">30</text>
+<line x1="315.3" y1="34" x2="315.3" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="315.3" y="290" font-size="11" text-anchor="middle" fill="#666666">40</text>
+<line x1="381.1" y1="34" x2="381.1" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="381.1" y="290" font-size="11" text-anchor="middle" fill="#666666">50</text>
+<line x1="52" y1="274" x2="414" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="46" y="278" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="52" y1="226" x2="414" y2="226" stroke="#e3e3e3" stroke-width="1"/>
+<text x="46" y="230" font-size="11" text-anchor="end" fill="#666666">2</text>
+<line x1="52" y1="178" x2="414" y2="178" stroke="#e3e3e3" stroke-width="1"/>
+<text x="46" y="182" font-size="11" text-anchor="end" fill="#666666">4</text>
+<line x1="52" y1="130" x2="414" y2="130" stroke="#e3e3e3" stroke-width="1"/>
+<text x="46" y="134" font-size="11" text-anchor="end" fill="#666666">6</text>
+<line x1="52" y1="82" x2="414" y2="82" stroke="#e3e3e3" stroke-width="1"/>
+<text x="46" y="86" font-size="11" text-anchor="end" fill="#666666">8</text>
+<line x1="52" y1="34" x2="414" y2="34" stroke="#e3e3e3" stroke-width="1"/>
+<text x="46" y="38" font-size="11" text-anchor="end" fill="#666666">10</text>
+<line x1="52" y1="274" x2="414" y2="274" stroke="#222222" stroke-width="1.2"/>
+<line x1="52" y1="34" x2="52" y2="274" stroke="#222222" stroke-width="1.2"/>
+<text x="233" y="308" font-size="12" text-anchor="middle" fill="#222222">load resistance at node 3 (Ω)</text>
+<text x="16" y="154" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 154)">load current (A)</text>
+<polyline points="77.7,40.5 79.2,46.5 80.7,52.6 82.4,58.6 84.2,64.6 86,70.6 88,76.6 90.1,82.6 92.3,88.6 94.6,94.5 97.1,100.3 99.7,106.1 102.4,111.8 105.4,117.4 108.5,123 111.7,128.5 115.2,133.8 118.9,139.1 122.7,144.2 126.8,149.3 131.2,154.2 135.7,159 140.6,163.7 145.7,168.2 151.1,172.6 156.9,176.9 163,181.1 169.4,185.1 176.2,189 183.4,192.8 191,196.4 199,199.9 207.6,203.3 216.6,206.6 226.1,209.7 236.2,212.7 246.9,215.6 258.1,218.4 270.1,221.1 282.7,223.6 296.1,226.1 310.2,228.4 325.2,230.7 341,232.8 357.7,234.9 375.4,236.8 394.2,238.7 414,240.5" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="84.9" cy="67.1" r="5" fill="#d1495b" stroke="none"/>
+<circle cx="183.6" cy="192.9" r="5" fill="#d1495b" stroke="none"/>
+<circle cx="381.1" cy="237.4" r="5" fill="#d1495b" stroke="none"/>
+<text x="92.9" y="59.1" font-size="11" text-anchor="start" fill="#222222">8.621 A</text>
+<text x="191.6" y="184.9" font-size="11" text-anchor="start" fill="#222222">3.378 A</text>
+<text x="389.1" y="229.4" font-size="11" text-anchor="start" fill="#222222">1.524 A</text>
+<text x="52" y="20" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">B: same current for every load</text>
+<line x1="144.1" y1="49.2" x2="166.1" y2="49.2" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="172.1" y="53.2" font-size="11" text-anchor="start" fill="#222222">Thevenin: V_th / (R_th + R_load)</text>
+<circle cx="155.1" cy="66.2" r="4" fill="#d1495b" stroke="none"/>
+<text x="172.1" y="70.2" font-size="11" text-anchor="start" fill="#222222">full network (lesson&#x27;s three loads)</text>
+</g>
+</svg>
