@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 2.1: a 100 V source with 0.5 ohm internal resistance under increasing load</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="760" height="320" fill="#ffffff"/>
+<g transform="translate(0,0)">
+<rect x="56" y="34" width="308" height="240" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="34" x2="56" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="290" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="133" y1="34" x2="133" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="133" y="290" font-size="11" text-anchor="middle" fill="#666666">50</text>
+<line x1="210" y1="34" x2="210" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="210" y="290" font-size="11" text-anchor="middle" fill="#666666">100</text>
+<line x1="287" y1="34" x2="287" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="287" y="290" font-size="11" text-anchor="middle" fill="#666666">150</text>
+<line x1="364" y1="34" x2="364" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="364" y="290" font-size="11" text-anchor="middle" fill="#666666">200</text>
+<line x1="56" y1="274" x2="364" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="278" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="230.4" x2="364" y2="230.4" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="234.4" font-size="11" text-anchor="end" fill="#666666">20</text>
+<line x1="56" y1="186.7" x2="364" y2="186.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="190.7" font-size="11" text-anchor="end" fill="#666666">40</text>
+<line x1="56" y1="143.1" x2="364" y2="143.1" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="147.1" font-size="11" text-anchor="end" fill="#666666">60</text>
+<line x1="56" y1="99.5" x2="364" y2="99.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="103.5" font-size="11" text-anchor="end" fill="#666666">80</text>
+<line x1="56" y1="55.8" x2="364" y2="55.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="59.8" font-size="11" text-anchor="end" fill="#666666">100</text>
+<line x1="56" y1="274" x2="364" y2="274" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="34" x2="56" y2="274" stroke="#222222" stroke-width="1.2"/>
+<text x="210" y="308" font-size="12" text-anchor="middle" fill="#222222">current delivered (A)</text>
+<text x="16" y="154" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 154)">terminal voltage (V)</text>
+<polyline points="56,55.8 364,274" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="56" cy="55.8" r="4" fill="#d1495b" stroke="none"/>
+<circle cx="63.7" cy="61.3" r="4" fill="#d1495b" stroke="none"/>
+<circle cx="71.4" cy="66.7" r="4" fill="#d1495b" stroke="none"/>
+<circle cx="86.8" cy="77.6" r="4" fill="#d1495b" stroke="none"/>
+<text x="94.8" y="67.6" font-size="11" text-anchor="start" fill="#222222">the lesson&#x27;s table (0–20 A)</text>
+<text x="357.8" y="186.7" font-size="11" text-anchor="end" fill="#222222">short circuit at 200 A</text>
+<text x="56" y="20" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">A: V = E − I · R_int</text>
+</g>
+<g transform="translate(380,0)">
+<rect x="56" y="34" width="308" height="240" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="34" x2="56" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="290" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="133" y1="34" x2="133" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="133" y="290" font-size="11" text-anchor="middle" fill="#666666">50</text>
+<line x1="210" y1="34" x2="210" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="210" y="290" font-size="11" text-anchor="middle" fill="#666666">100</text>
+<line x1="287" y1="34" x2="287" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="287" y="290" font-size="11" text-anchor="middle" fill="#666666">150</text>
+<line x1="364" y1="34" x2="364" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="364" y="290" font-size="11" text-anchor="middle" fill="#666666">200</text>
+<line x1="56" y1="274" x2="364" y2="274" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="278" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="216.9" x2="364" y2="216.9" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="220.9" font-size="11" text-anchor="end" fill="#666666">5</text>
+<line x1="56" y1="159.7" x2="364" y2="159.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="163.7" font-size="11" text-anchor="end" fill="#666666">10</text>
+<line x1="56" y1="102.6" x2="364" y2="102.6" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="106.6" font-size="11" text-anchor="end" fill="#666666">15</text>
+<line x1="56" y1="45.4" x2="364" y2="45.4" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="49.4" font-size="11" text-anchor="end" fill="#666666">20</text>
+<line x1="56" y1="274" x2="364" y2="274" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="34" x2="56" y2="274" stroke="#222222" stroke-width="1.2"/>
+<text x="210" y="308" font-size="12" text-anchor="middle" fill="#222222">current delivered (A)</text>
+<text x="16" y="154" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 154)">power (kW)</text>
+<polyline points="56,274 63.7,268.4 71.4,263.1 79.1,258.1 86.8,253.4 94.5,249 102.2,244.9 109.9,241 117.6,237.4 125.3,234.1 133,231.1 140.7,228.4 148.4,226 156.1,223.9 163.8,222 171.5,220.4 179.2,219.1 186.9,218.1 194.6,217.4 202.3,217 210,216.9 217.7,217 225.4,217.4 233.1,218.1 240.8,219.1 248.5,220.4 256.2,222 263.9,223.9 271.6,226 279.3,228.4 287,231.1 294.7,234.1 302.4,237.4 310.1,241 317.8,244.9 325.5,249 333.2,253.4 340.9,258.1 348.6,263.1 356.3,268.4 364,274" fill="none" stroke="#2a9d8f" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="56,274 63.7,273.9 71.4,273.4 79.1,272.7 86.8,271.7 94.5,270.4 102.2,268.9 109.9,267 117.6,264.9 125.3,262.4 133,259.7 140.7,256.7 148.4,253.4 156.1,249.9 163.8,246 171.5,241.9 179.2,237.4 186.9,232.7 194.6,227.7 202.3,222.4 210,216.9 217.7,211 225.4,204.9 233.1,198.4 240.8,191.7 248.5,184.7 256.2,177.4 263.9,169.9 271.6,162 279.3,153.9 287,145.4 294.7,136.7 302.4,127.7 310.1,118.4 317.8,108.9 325.5,99 333.2,88.9 340.9,78.4 348.6,67.7 356.3,56.7 364,45.4" fill="none" stroke="#e9a03b" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="6,4"/>
+<circle cx="210" cy="216.9" r="4" fill="#2a9d8f" stroke="none"/>
+<text x="210" y="206.9" font-size="11" text-anchor="middle" fill="#222222">max 5 kW at 100 A</text>
+<text x="296.4" y="127.7" font-size="11" text-anchor="end" fill="#e9a03b">lost inside</text>
+<text x="125.6" y="245.4" font-size="11" text-anchor="start" fill="#2a9d8f">delivered to the load</text>
+<text x="56" y="20" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">B: delivered V · I and lost I² · R_int</text>
+</g>
+</svg>
