@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 7.2: the NPV of the example project at every discount rate; the IRR is where it crosses zero</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="640" height="340" fill="#ffffff"/>
+<rect x="66" y="20" width="554" height="274" fill="#ffffff" stroke="none"/>
+<line x1="66" y1="20" x2="66" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="66" y="310" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="102.9" y1="20" x2="102.9" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="102.9" y="310" font-size="11" text-anchor="middle" fill="#666666">1</text>
+<line x1="139.9" y1="20" x2="139.9" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="139.9" y="310" font-size="11" text-anchor="middle" fill="#666666">2</text>
+<line x1="176.8" y1="20" x2="176.8" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="176.8" y="310" font-size="11" text-anchor="middle" fill="#666666">3</text>
+<line x1="213.7" y1="20" x2="213.7" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="213.7" y="310" font-size="11" text-anchor="middle" fill="#666666">4</text>
+<line x1="250.7" y1="20" x2="250.7" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="250.7" y="310" font-size="11" text-anchor="middle" fill="#666666">5</text>
+<line x1="287.6" y1="20" x2="287.6" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="287.6" y="310" font-size="11" text-anchor="middle" fill="#666666">6</text>
+<line x1="324.5" y1="20" x2="324.5" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="324.5" y="310" font-size="11" text-anchor="middle" fill="#666666">7</text>
+<line x1="361.5" y1="20" x2="361.5" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="361.5" y="310" font-size="11" text-anchor="middle" fill="#666666">8</text>
+<line x1="398.4" y1="20" x2="398.4" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="398.4" y="310" font-size="11" text-anchor="middle" fill="#666666">9</text>
+<line x1="435.3" y1="20" x2="435.3" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="435.3" y="310" font-size="11" text-anchor="middle" fill="#666666">10</text>
+<line x1="472.3" y1="20" x2="472.3" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="472.3" y="310" font-size="11" text-anchor="middle" fill="#666666">11</text>
+<line x1="509.2" y1="20" x2="509.2" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="509.2" y="310" font-size="11" text-anchor="middle" fill="#666666">12</text>
+<line x1="546.1" y1="20" x2="546.1" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="546.1" y="310" font-size="11" text-anchor="middle" fill="#666666">13</text>
+<line x1="583.1" y1="20" x2="583.1" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="583.1" y="310" font-size="11" text-anchor="middle" fill="#666666">14</text>
+<line x1="620" y1="20" x2="620" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="620" y="310" font-size="11" text-anchor="middle" fill="#666666">15</text>
+<line x1="66" y1="294" x2="620" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="60" y="298" font-size="11" text-anchor="end" fill="#666666">-40</text>
+<line x1="66" y1="251.8" x2="620" y2="251.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="60" y="255.8" font-size="11" text-anchor="end" fill="#666666">-20</text>
+<line x1="66" y1="209.7" x2="620" y2="209.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="60" y="213.7" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="66" y1="167.5" x2="620" y2="167.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="60" y="171.5" font-size="11" text-anchor="end" fill="#666666">20</text>
+<line x1="66" y1="125.4" x2="620" y2="125.4" stroke="#e3e3e3" stroke-width="1"/>
+<text x="60" y="129.4" font-size="11" text-anchor="end" fill="#666666">40</text>
+<line x1="66" y1="83.2" x2="620" y2="83.2" stroke="#e3e3e3" stroke-width="1"/>
+<text x="60" y="87.2" font-size="11" text-anchor="end" fill="#666666">60</text>
+<line x1="66" y1="41.1" x2="620" y2="41.1" stroke="#e3e3e3" stroke-width="1"/>
+<text x="60" y="45.1" font-size="11" text-anchor="end" fill="#666666">80</text>
+<line x1="66" y1="294" x2="620" y2="294" stroke="#222222" stroke-width="1.2"/>
+<line x1="66" y1="20" x2="66" y2="294" stroke="#222222" stroke-width="1.2"/>
+<text x="343" y="328" font-size="12" text-anchor="middle" fill="#222222">discount rate (%)</text>
+<text x="16" y="157" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 157)">NPV (kEUR)</text>
+<polyline points="66,209.7 620,209.7" fill="none" stroke="#222222" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="66,41.1 75.2,48.6 84.5,55.8 93.7,62.9 102.9,69.8 112.2,76.5 121.4,83 130.6,89.3 139.9,95.5 149.1,101.5 158.3,107.3 167.6,113 176.8,118.5 186,123.9 195.3,129.2 204.5,134.3 213.7,139.3 223,144.1 232.2,148.8 241.4,153.4 250.7,157.9 259.9,162.3 269.1,166.6 278.4,170.8 287.6,174.8 296.8,178.8 306.1,182.6 315.3,186.4 324.5,190.1 333.8,193.7 343,197.2 352.2,200.6 361.5,204 370.7,207.2 379.9,210.4 389.2,213.5 398.4,216.6 407.6,219.6 416.9,222.5 426.1,225.3 435.3,228.1 444.6,230.8 453.8,233.5 463,236 472.3,238.6 481.5,241.1 490.7,243.5 500,245.9 509.2,248.2 518.4,250.5 527.7,252.7 536.9,254.9 546.1,257 555.4,259.1 564.6,261.1 573.8,263.2 583.1,265.1 592.3,267 601.5,268.9 610.8,270.8 620,272.6" fill="none" stroke="#1f6fb2" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="287.6" cy="174.8" r="4.5" fill="#2a9d8f" stroke="none"/>
+<text x="295.6" y="168.8" font-size="10" text-anchor="start" fill="#2a9d8f">at 6 %: NPV 16.5 kEUR &gt; 0, so invest</text>
+<circle cx="377.8" cy="209.7" r="4.5" fill="#d1495b" stroke="none"/>
+<text x="385.8" y="201.7" font-size="10" text-anchor="start" fill="#d1495b">IRR 8.44%: NPV = 0</text>
+<circle cx="66" cy="41.1" r="4" fill="#1f6fb2" stroke="none"/>
+<text x="74" y="45.1" font-size="10" text-anchor="start" fill="#1f6fb2">at 0 %: the plain sum, 80 kEUR</text>
+</svg>
