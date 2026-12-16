@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 8.5: which obligations apply to the module&#x27;s sites, by average yearly final energy</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="780" height="300" fill="#ffffff"/>
+<rect x="60.0" y="70" width="327.2" height="140" fill="#f2f2f2"/>
+<rect x="387.2" y="70" width="210.7" height="140" fill="#fdf1de"/>
+<rect x="597.9" y="70" width="142.1" height="140" fill="#e6f4f1"/>
+<text x="223.6" y="88" font-size="11" text-anchor="middle" fill="#666666">no audit or EnMS duty</text>
+<text x="492.6" y="88" font-size="11" text-anchor="middle" fill="#b07d00" font-weight="bold">energy audit every 4 years</text>
+<text x="492.6" y="102" font-size="11" text-anchor="middle" fill="#b07d00">+ action plan (or an EnMS)</text>
+<text x="669" y="88" font-size="11" text-anchor="middle" fill="#2a9d8f" font-weight="bold">certified energy</text>
+<text x="669" y="102" font-size="11" text-anchor="middle" fill="#2a9d8f" font-weight="bold">management system</text>
+<line x1="60" y1="210" x2="740" y2="210" stroke="#222222" stroke-width="1.4"/>
+<line x1="60" y1="210" x2="60" y2="216" stroke="#222222" stroke-width="1"/>
+<text x="60" y="230" font-size="11" text-anchor="middle" fill="#666666">0.1</text>
+<line x1="168.1" y1="210" x2="168.1" y2="216" stroke="#222222" stroke-width="1"/>
+<text x="168.1" y="230" font-size="11" text-anchor="middle" fill="#666666">0.3</text>
+<line x1="286.7" y1="210" x2="286.7" y2="216" stroke="#222222" stroke-width="1"/>
+<text x="286.7" y="230" font-size="11" text-anchor="middle" fill="#666666">1</text>
+<line x1="394.8" y1="210" x2="394.8" y2="216" stroke="#222222" stroke-width="1"/>
+<text x="394.8" y="230" font-size="11" text-anchor="middle" fill="#666666">3</text>
+<line x1="513.3" y1="210" x2="513.3" y2="216" stroke="#222222" stroke-width="1"/>
+<text x="513.3" y="230" font-size="11" text-anchor="middle" fill="#666666">10</text>
+<line x1="621.5" y1="210" x2="621.5" y2="216" stroke="#222222" stroke-width="1"/>
+<text x="621.5" y="230" font-size="11" text-anchor="middle" fill="#666666">30</text>
+<line x1="740" y1="210" x2="740" y2="216" stroke="#222222" stroke-width="1"/>
+<text x="740" y="230" font-size="11" text-anchor="middle" fill="#666666">100</text>
+<text x="400" y="250" font-size="12" text-anchor="middle" fill="#222222">average yearly final energy over the last three years (GWh, logarithmic scale)</text>
+<line x1="387.2" y1="65" x2="387.2" y2="216" stroke="#d1495b" stroke-width="1.6" stroke-dasharray="5,3"/>
+<text x="387.2" y="60" font-size="11" text-anchor="middle" fill="#d1495b" font-weight="bold">2.78 GWh = 10 TJ</text>
+<line x1="597.9" y1="65" x2="597.9" y2="216" stroke="#d1495b" stroke-width="1.6" stroke-dasharray="5,3"/>
+<text x="597.9" y="60" font-size="11" text-anchor="middle" fill="#d1495b" font-weight="bold">23.61 GWh = 85 TJ</text>
+<line x1="253.1" y1="196" x2="253.1" y2="210" stroke="#222222" stroke-width="1"/>
+<circle cx="253.1" cy="210" r="5" fill="#6a4c93" stroke="none"/>
+<text x="253.1" y="177" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">school 0.71</text>
+<text x="253.1" y="190" font-size="10" text-anchor="middle" fill="#6a4c93">public body: −1.9 %/yr, renovate 3 %/yr</text>
+<line x1="454.9" y1="196" x2="454.9" y2="210" stroke="#222222" stroke-width="1"/>
+<circle cx="454.9" cy="210" r="5" fill="#6a4c93" stroke="none"/>
+<text x="454.9" y="190" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">factory 5.53</text>
+<line x1="490.9" y1="174" x2="490.9" y2="210" stroke="#222222" stroke-width="1"/>
+<circle cx="490.9" cy="210" r="5" fill="#6a4c93" stroke="none"/>
+<text x="490.9" y="155" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">data centre 7.96</text>
+<text x="490.9" y="168" font-size="10" text-anchor="middle" fill="#6a4c93">1 MW of IT: EU reporting + waste heat</text>
+<line x1="613.4" y1="196" x2="613.4" y2="210" stroke="#222222" stroke-width="1"/>
+<circle cx="613.4" cy="210" r="5" fill="#6a4c93" stroke="none"/>
+<text x="613.4" y="190" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">factory × 5 27.63</text>
+<text x="60" y="30" font-size="11" text-anchor="start" fill="#666666">EED (EU) 2023/1791 Art. 11 thresholds in TJ; the Croatian Energy Efficiency Act (NN 155/2025) uses the same values in GWh</text>
+</svg>
