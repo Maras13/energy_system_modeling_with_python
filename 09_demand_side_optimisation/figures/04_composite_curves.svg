@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="360" viewBox="0 0 660 360" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 4.5: hot and cold composite curves of the four streams</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="660" height="360" fill="#ffffff"/>
+<rect x="62" y="30" width="576" height="278" fill="#ffffff" stroke="none"/>
+<line x1="62" y1="30" x2="62" y2="308" stroke="#e3e3e3" stroke-width="1"/>
+<text x="62" y="324" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="172.8" y1="30" x2="172.8" y2="308" stroke="#e3e3e3" stroke-width="1"/>
+<text x="172.8" y="324" font-size="11" text-anchor="middle" fill="#666666">100</text>
+<line x1="283.5" y1="30" x2="283.5" y2="308" stroke="#e3e3e3" stroke-width="1"/>
+<text x="283.5" y="324" font-size="11" text-anchor="middle" fill="#666666">200</text>
+<line x1="394.3" y1="30" x2="394.3" y2="308" stroke="#e3e3e3" stroke-width="1"/>
+<text x="394.3" y="324" font-size="11" text-anchor="middle" fill="#666666">300</text>
+<line x1="505.1" y1="30" x2="505.1" y2="308" stroke="#e3e3e3" stroke-width="1"/>
+<text x="505.1" y="324" font-size="11" text-anchor="middle" fill="#666666">400</text>
+<line x1="615.8" y1="30" x2="615.8" y2="308" stroke="#e3e3e3" stroke-width="1"/>
+<text x="615.8" y="324" font-size="11" text-anchor="middle" fill="#666666">500</text>
+<line x1="62" y1="308" x2="638" y2="308" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="312" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="62" y1="273.2" x2="638" y2="273.2" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="277.2" font-size="11" text-anchor="end" fill="#666666">20</text>
+<line x1="62" y1="238.5" x2="638" y2="238.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="242.5" font-size="11" text-anchor="end" fill="#666666">40</text>
+<line x1="62" y1="203.8" x2="638" y2="203.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="207.8" font-size="11" text-anchor="end" fill="#666666">60</text>
+<line x1="62" y1="169" x2="638" y2="169" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="173" font-size="11" text-anchor="end" fill="#666666">80</text>
+<line x1="62" y1="134.2" x2="638" y2="134.2" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="138.2" font-size="11" text-anchor="end" fill="#666666">100</text>
+<line x1="62" y1="99.5" x2="638" y2="99.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="103.5" font-size="11" text-anchor="end" fill="#666666">120</text>
+<line x1="62" y1="64.8" x2="638" y2="64.8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="68.8" font-size="11" text-anchor="end" fill="#666666">140</text>
+<line x1="62" y1="30" x2="638" y2="30" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="34" font-size="11" text-anchor="end" fill="#666666">160</text>
+<line x1="62" y1="308" x2="638" y2="308" stroke="#222222" stroke-width="1.2"/>
+<line x1="62" y1="30" x2="62" y2="308" stroke="#222222" stroke-width="1.2"/>
+<text x="350" y="348" font-size="12" text-anchor="middle" fill="#222222">heat flow (kW)</text>
+<text x="16" y="169" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 169)">temperature (°C)</text>
+<polyline points="62,255.9 106.3,238.5 438.6,151.6 571.5,47.4" fill="none" stroke="#d1495b" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="206,273.2 316.8,203.8 560.5,134.2 615.8,99.5" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="438.6" y1="151.6" x2="438.6" y2="169" stroke="#222222" stroke-width="1.4"/>
+<text x="446.6" y="164.3" font-size="10" text-anchor="start" fill="#222222">pinch: 90 °C hot / 80 °C cold (ΔT_min = 10 K)</text>
+<line x1="62" y1="47.4" x2="206" y2="47.4" stroke="#1f6fb2" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="206" y1="47.4" x2="62" y2="47.4" stroke="#1f6fb2" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="134" y="41.4" font-size="10" text-anchor="middle" fill="#1f6fb2">cooling 130 kW</text>
+<line x1="571.5" y1="78.7" x2="615.8" y2="78.7" stroke="#d1495b" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="615.8" y1="78.7" x2="571.5" y2="78.7" stroke="#d1495b" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="593.7" y="72.7" font-size="10" text-anchor="middle" fill="#d1495b">heating 40 kW</text>
+<line x1="206" y1="294.1" x2="571.5" y2="294.1" stroke="#2a9d8f" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="571.5" y1="294.1" x2="206" y2="294.1" stroke="#2a9d8f" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="388.8" y="288.1" font-size="10" text-anchor="middle" fill="#2a9d8f">heat recovered between the streams: 330 kW</text>
+<line x1="228.2" y1="30" x2="250.2" y2="30" stroke="#d1495b" stroke-width="2.2"/>
+<text x="256.2" y="34" font-size="11" text-anchor="start" fill="#222222">hot composite (streams to be cooled)</text>
+<line x1="228.2" y1="47" x2="250.2" y2="47" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="256.2" y="51" font-size="11" text-anchor="start" fill="#222222">cold composite (streams to be heated)</text>
+</svg>
