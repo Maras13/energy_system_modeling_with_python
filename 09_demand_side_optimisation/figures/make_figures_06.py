@@ -208,6 +208,13 @@ assert [round(v / it_mwh, 2) for v in vals] == [2.23, 0.64, 0.0]
 ch.save(HERE / "06_water.svg")
 
 # ---- Figure 6.5: the heat pump and the store in a winter week and a summer week --------------------------------
+def flat_runs(xs, ys, nd=3):
+    # Keep only the ends of runs of equal values (to nd decimals): the same line, far fewer points in the file.
+    ys = np.round(np.asarray(ys, dtype=float), nd) + 0.0
+    keep = [k for k in range(len(ys)) if k in (0, len(ys) - 1) or not (ys[k - 1] == ys[k] == ys[k + 1])]
+    return np.asarray(xs)[keep], ys[keep]
+
+
 weeks = [("2024-01-22", "2024-01-28", "a winter week (22–28 January)"),
          ("2024-07-15", "2024-07-21", "a summer week (15–21 July)")]
 c = Canvas(780, 640, "Figure 6.5: the heat pump and the 5 MWh store, hour by hour, in a winter and a summer week")
@@ -218,13 +225,13 @@ for col_i, (a, b, title) in enumerate(weeks):
     x0 = col_i * 390
     p1 = Chart(390, 270, (0, 168), (0, 3.0), "", "heat (MW)", xticks=range(0, 169, 24), xfmt=" ",
                yticks=[0, 0.5, 1, 1.5, 2, 2.5, 3], margin=(56, 14, 60, 16))
-    p1.plot(hrs, w["heat sold"].to_numpy(), color="#9cc3e6", sw=5, label="heat sold by the data centre")  # wide band
-    p1.plot(hrs, dem.to_numpy(), color=GREY, sw=1.4, label="town's heat demand (the boiler covers the rest)")
-    p1.plot(hrs, w["heat pump heat"].to_numpy(), color=RED, sw=1.6, dash="4,2", label="heat-pump output")
+    p1.plot(*flat_runs(hrs, w["heat sold"]), color="#9cc3e6", sw=5, label="heat sold by the data centre")  # wide band
+    p1.plot(*flat_runs(hrs, dem), color=GREY, sw=1.4, label="town's heat demand (the boiler covers the rest)")
+    p1.plot(*flat_runs(hrs, w["heat pump heat"]), color=RED, sw=1.6, dash="4,2", label="heat-pump output")
     p1.legend(x=p1.ml + 4, y=12)                         # above the plot area
     p2 = Chart(390, 150, (0, 168), (0, 5.5), "", "store (MWh)", xticks=range(0, 169, 24), xfmt=" ",
                yticks=[0, 1, 2, 3, 4, 5], margin=(56, 14, 8, 16))
-    p2.plot(hrs, w["store"].to_numpy(), color=GREEN, sw=1.8)
+    p2.plot(*flat_runs(hrs, w["store"]), color=GREEN, sw=1.8)
     p3 = Chart(390, 190, (0, 168), (0, 180), "hours from Monday 00:00", "price (€/MWh)",
                xticks=range(0, 169, 24), xfmt="{:.0f}", yticks=range(0, 181, 60), margin=(56, 14, 8, 46))
     p3.plot(hrs, pr.to_numpy(), color=PURPLE, sw=1.4)
