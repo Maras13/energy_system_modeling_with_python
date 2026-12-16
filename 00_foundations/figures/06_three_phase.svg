@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 6.1: a balanced three-phase voltage in time and as phasors</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="760" height="340" fill="#ffffff"/>
+<g transform="translate(0,0)">
+<rect x="62" y="34" width="372" height="260" fill="#ffffff" stroke="none"/>
+<line x1="62" y1="34" x2="62" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="62" y="310" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="155" y1="34" x2="155" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="155" y="310" font-size="11" text-anchor="middle" fill="#666666">5</text>
+<line x1="248" y1="34" x2="248" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="248" y="310" font-size="11" text-anchor="middle" fill="#666666">10</text>
+<line x1="341" y1="34" x2="341" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="341" y="310" font-size="11" text-anchor="middle" fill="#666666">15</text>
+<line x1="434" y1="34" x2="434" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="434" y="310" font-size="11" text-anchor="middle" fill="#666666">20</text>
+<line x1="62" y1="234" x2="434" y2="234" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="238" font-size="11" text-anchor="end" fill="#666666">-400</text>
+<line x1="62" y1="184" x2="434" y2="184" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="188" font-size="11" text-anchor="end" fill="#666666">-200</text>
+<line x1="62" y1="134" x2="434" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="138" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="62" y1="84" x2="434" y2="84" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="88" font-size="11" text-anchor="end" fill="#666666">200</text>
+<line x1="62" y1="34" x2="434" y2="34" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="38" font-size="11" text-anchor="end" fill="#666666">400</text>
+<line x1="62" y1="294" x2="434" y2="294" stroke="#222222" stroke-width="1.2"/>
+<line x1="62" y1="34" x2="62" y2="294" stroke="#222222" stroke-width="1.2"/>
+<text x="248" y="328" font-size="12" text-anchor="middle" fill="#222222">time (ms)</text>
+<text x="16" y="164" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 164)">voltage (V)</text>
+<polyline points="62,52.7 68.2,53.1 74.4,54.5 80.6,56.7 86.8,59.7 93,63.6 99.2,68.2 105.4,73.6 111.6,79.6 117.8,86.2 124,93.3 130.2,100.9 136.4,108.9 142.6,117.1 148.8,125.5 155,134 161.2,142.5 167.4,150.9 173.6,159.1 179.8,167.1 186,174.7 192.2,181.8 198.4,188.4 204.6,194.4 210.8,199.8 217,204.4 223.2,208.3 229.4,211.3 235.6,213.5 241.8,214.9 248,215.3 254.2,214.9 260.4,213.5 266.6,211.3 272.8,208.3 279,204.4 285.2,199.8 291.4,194.4 297.6,188.4 303.8,181.8 310,174.7 316.2,167.1 322.4,159.1 328.6,150.9 334.8,142.5 341,134 347.2,125.5 353.4,117.1 359.6,108.9 365.8,100.9 372,93.3 378.2,86.2 384.4,79.6 390.6,73.6 396.8,68.2 403,63.6 409.2,59.7 415.4,56.7 421.6,54.5 427.8,53.1 434,52.7" fill="none" stroke="#1f6fb2" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="62,174.7 68.2,167.1 74.4,159.1 80.6,150.9 86.8,142.5 93,134 99.2,125.5 105.4,117.1 111.6,108.9 117.8,100.9 124,93.3 130.2,86.2 136.4,79.6 142.6,73.6 148.8,68.2 155,63.6 161.2,59.7 167.4,56.7 173.6,54.5 179.8,53.1 186,52.7 192.2,53.1 198.4,54.5 204.6,56.7 210.8,59.7 217,63.6 223.2,68.2 229.4,73.6 235.6,79.6 241.8,86.2 248,93.3 254.2,100.9 260.4,108.9 266.6,117.1 272.8,125.5 279,134 285.2,142.5 291.4,150.9 297.6,159.1 303.8,167.1 310,174.7 316.2,181.8 322.4,188.4 328.6,194.4 334.8,199.8 341,204.4 347.2,208.3 353.4,211.3 359.6,213.5 365.8,214.9 372,215.3 378.2,214.9 384.4,213.5 390.6,211.3 396.8,208.3 403,204.4 409.2,199.8 415.4,194.4 421.6,188.4 427.8,181.8 434,174.7" fill="none" stroke="#d1495b" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="62,174.7 68.2,181.8 74.4,188.4 80.6,194.4 86.8,199.8 93,204.4 99.2,208.3 105.4,211.3 111.6,213.5 117.8,214.9 124,215.3 130.2,214.9 136.4,213.5 142.6,211.3 148.8,208.3 155,204.4 161.2,199.8 167.4,194.4 173.6,188.4 179.8,181.8 186,174.7 192.2,167.1 198.4,159.1 204.6,150.9 210.8,142.5 217,134 223.2,125.5 229.4,117.1 235.6,108.9 241.8,100.9 248,93.3 254.2,86.2 260.4,79.6 266.6,73.6 272.8,68.2 279,63.6 285.2,59.7 291.4,56.7 297.6,54.5 303.8,53.1 310,52.7 316.2,53.1 322.4,54.5 328.6,56.7 334.8,59.7 341,63.6 347.2,68.2 353.4,73.6 359.6,79.6 365.8,86.2 372,93.3 378.2,100.9 384.4,108.9 390.6,117.1 396.8,125.5 403,134 409.2,142.5 415.4,150.9 421.6,159.1 427.8,167.1 434,174.7" fill="none" stroke="#2a9d8f" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="62,134 68.2,134 74.4,134 80.6,134 86.8,134 93,134 99.2,134 105.4,134 111.6,134 117.8,134 124,134 130.2,134 136.4,134 142.6,134 148.8,134 155,134 161.2,134 167.4,134 173.6,134 179.8,134 186,134 192.2,134 198.4,134 204.6,134 210.8,134 217,134 223.2,134 229.4,134 235.6,134 241.8,134 248,134 254.2,134 260.4,134 266.6,134 272.8,134 279,134 285.2,134 291.4,134 297.6,134 303.8,134 310,134 316.2,134 322.4,134 328.6,134 334.8,134 341,134 347.2,134 353.4,134 359.6,134 365.8,134 372,134 378.2,134 384.4,134 390.6,134 396.8,134 403,134 409.2,134 415.4,134 421.6,134 427.8,134 434,134" fill="none" stroke="#222222" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="62" y="20" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">A: three voltages, a third of a period apart</text>
+<line x1="73.2" y1="235" x2="95.2" y2="235" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="101.2" y="239" font-size="11" text-anchor="start" fill="#222222">v_a(t), 230 V RMS, 0°</text>
+<line x1="73.2" y1="252" x2="95.2" y2="252" stroke="#d1495b" stroke-width="2.2"/>
+<text x="101.2" y="256" font-size="11" text-anchor="start" fill="#222222">v_b(t), 230 V RMS, −120°</text>
+<line x1="73.2" y1="269" x2="95.2" y2="269" stroke="#2a9d8f" stroke-width="2.2"/>
+<text x="101.2" y="273" font-size="11" text-anchor="start" fill="#222222">v_c(t), 230 V RMS, 120°</text>
+<line x1="73.2" y1="286" x2="95.2" y2="286" stroke="#222222" stroke-width="2.2"/>
+<text x="101.2" y="290" font-size="11" text-anchor="start" fill="#222222">v_a + v_b + v_c = 0 at every instant</text>
+</g>
+<g transform="translate(450,0)">
+<line x1="10" y1="175" x2="295" y2="175" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="120" y1="285" x2="120" y2="35" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="120" y1="175" x2="195.9" y2="175" stroke="#1f6fb2" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="120" y1="175" x2="82.1" y2="240.7" stroke="#d1495b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="120" y1="175" x2="82.1" y2="109.3" stroke="#2a9d8f" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="195.9" y1="175" x2="233.8" y2="109.3" stroke="#4d4d4d" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arrow)"/>
+<line x1="120" y1="175" x2="233.8" y2="109.3" stroke="#6a4c93" stroke-width="2.8" marker-end="url(#arrow)"/>
+<text x="191.9" y="191" font-size="11" text-anchor="start" fill="#1f6fb2" font-weight="bold">V_a</text>
+<text x="74.1" y="254.7" font-size="11" text-anchor="middle" fill="#d1495b">V_b ∠ −120°</text>
+<text x="74.1" y="103.3" font-size="11" text-anchor="middle" fill="#2a9d8f">V_c ∠ +120°</text>
+<text x="203.8" y="101.3" font-size="11" text-anchor="middle" fill="#6a4c93" font-weight="bold">V_ab = V_a − V_b</text>
+<text x="222.9" y="152.1" font-size="10" text-anchor="start" fill="#4d4d4d">−V_b</text>
+<text x="155" y="300" font-size="11" text-anchor="middle" fill="#6a4c93">|V_ab| = √3 · 230 V = 398.4 V ∠ +30°</text>
+<text x="155" y="316" font-size="10" text-anchor="middle" fill="#666666">(the &quot;400 V&quot; of 230/400 V)</text>
+<text x="155" y="20" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">B: phasors (230 V each)</text>
+</g>
+</svg>
