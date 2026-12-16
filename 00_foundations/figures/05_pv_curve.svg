@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 5.3: how far the load can grow: P–V curves and the Jacobian determinant</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="760" height="340" fill="#ffffff"/>
+<g transform="translate(0,0)">
+<rect x="60" y="34" width="364" height="260" fill="#ffffff" stroke="none"/>
+<line x1="60" y1="34" x2="60" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="60" y="310" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="118.7" y1="34" x2="118.7" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="118.7" y="310" font-size="11" text-anchor="middle" fill="#666666">100</text>
+<line x1="177.4" y1="34" x2="177.4" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="177.4" y="310" font-size="11" text-anchor="middle" fill="#666666">200</text>
+<line x1="236.1" y1="34" x2="236.1" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="236.1" y="310" font-size="11" text-anchor="middle" fill="#666666">300</text>
+<line x1="294.8" y1="34" x2="294.8" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="294.8" y="310" font-size="11" text-anchor="middle" fill="#666666">400</text>
+<line x1="353.5" y1="34" x2="353.5" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="353.5" y="310" font-size="11" text-anchor="middle" fill="#666666">500</text>
+<line x1="412.3" y1="34" x2="412.3" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="412.3" y="310" font-size="11" text-anchor="middle" fill="#666666">600</text>
+<line x1="60" y1="294" x2="424" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="54" y="298" font-size="11" text-anchor="end" fill="#666666">100</text>
+<line x1="60" y1="254" x2="424" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="54" y="258" font-size="11" text-anchor="end" fill="#666666">120</text>
+<line x1="60" y1="214" x2="424" y2="214" stroke="#e3e3e3" stroke-width="1"/>
+<text x="54" y="218" font-size="11" text-anchor="end" fill="#666666">140</text>
+<line x1="60" y1="174" x2="424" y2="174" stroke="#e3e3e3" stroke-width="1"/>
+<text x="54" y="178" font-size="11" text-anchor="end" fill="#666666">160</text>
+<line x1="60" y1="134" x2="424" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="54" y="138" font-size="11" text-anchor="end" fill="#666666">180</text>
+<line x1="60" y1="94" x2="424" y2="94" stroke="#e3e3e3" stroke-width="1"/>
+<text x="54" y="98" font-size="11" text-anchor="end" fill="#666666">200</text>
+<line x1="60" y1="54" x2="424" y2="54" stroke="#e3e3e3" stroke-width="1"/>
+<text x="54" y="58" font-size="11" text-anchor="end" fill="#666666">220</text>
+<line x1="60" y1="294" x2="424" y2="294" stroke="#222222" stroke-width="1.2"/>
+<line x1="60" y1="34" x2="60" y2="294" stroke="#222222" stroke-width="1.2"/>
+<text x="242" y="328" font-size="12" text-anchor="middle" fill="#222222">load P at bus 2 (MW)</text>
+<text x="16" y="164" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 164)">voltage at bus 2 (kV)</text>
+<polyline points="65.9,55.7 71.7,57.4 77.6,59.2 83.5,61 89.4,62.9 95.2,64.8 101.1,66.7 107,68.7 112.8,70.8 118.7,72.9 124.6,75.1 130.5,77.3 136.3,79.6 142.2,82 148.1,84.5 153.9,87 159.8,89.6 165.7,92.3 171.5,95 177.4,97.9 183.3,100.9 189.2,103.9 195,107.1 200.9,110.5 206.8,114 212.6,117.6 218.5,121.4 224.4,125.4 230.3,129.6 236.1,134.1 242,138.9 247.9,144 253.7,149.5 259.6,155.5 265.5,162.1 271.4,169.6 277.2,178.3 283.1,189 289,203.8" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="65.9,54.5 71.7,55 77.6,55.5 83.5,56.1 89.4,56.7 95.2,57.3 101.1,58 107,58.7 112.8,59.4 118.7,60.2 124.6,61 130.5,61.8 136.3,62.7 142.2,63.6 148.1,64.5 153.9,65.5 159.8,66.6 165.7,67.7 171.5,68.8 177.4,70 183.3,71.2 189.2,72.4 195,73.7 200.9,75.1 206.8,76.5 212.6,78 218.5,79.6 224.4,81.2 230.3,82.8 236.1,84.6 242,86.4 247.9,88.3 253.7,90.2 259.6,92.3 265.5,94.4 271.4,96.7 277.2,99.1 283.1,101.5 289,104.2 294.8,106.9 300.7,109.8 306.6,112.9 312.5,116.2 318.3,119.8 324.2,123.5 330.1,127.7 335.9,132.1 341.8,137.1 347.7,142.7 353.5,149.1 359.4,156.7 365.3,166.5 371.2,181.8" fill="none" stroke="#2a9d8f" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="60,98 424,98" fill="none" stroke="#d1495b" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5,3"/>
+<polyline points="415.2,294 415.2,34" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-dasharray="3,3"/>
+<text x="411.2" y="274" font-size="10" text-anchor="end" fill="#666666">605 MW: V²/(2X), no resistance</text>
+<circle cx="289" cy="203.8" r="4" fill="#222222" stroke="none"/>
+<circle cx="371.2" cy="181.8" r="4" fill="#222222" stroke="none"/>
+<text x="283" y="219.8" font-size="10" text-anchor="end" fill="#222222">last solution 390 MW</text>
+<text x="365.2" y="197.8" font-size="10" text-anchor="end" fill="#222222">530 MW</text>
+<circle cx="177.4" cy="97.9" r="4" fill="#d1495b" stroke="none"/>
+<text x="183.4" y="113.9" font-size="10" text-anchor="start" fill="#d1495b">200 MW at 198 kV</text>
+<text x="60" y="20" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">A: the P–V curves (nose curves)</text>
+<line x1="71.7" y1="238" x2="93.7" y2="238" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="99.7" y="242" font-size="11" text-anchor="start" fill="#222222">power factor 0.949 lagging</text>
+<line x1="71.7" y1="255" x2="93.7" y2="255" stroke="#2a9d8f" stroke-width="2.2"/>
+<text x="99.7" y="259" font-size="11" text-anchor="start" fill="#222222">unity power factor</text>
+<line x1="71.7" y1="272" x2="93.7" y2="272" stroke="#d1495b" stroke-width="2.2" stroke-dasharray="5,3"/>
+<text x="99.7" y="276" font-size="11" text-anchor="start" fill="#222222">0.90 per unit = 198 kV</text>
+</g>
+<g transform="translate(440,0)">
+<rect x="56" y="34" width="248" height="260" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="34" x2="56" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="310" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="136" y1="34" x2="136" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="136" y="310" font-size="11" text-anchor="middle" fill="#666666">200</text>
+<line x1="216" y1="34" x2="216" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="216" y="310" font-size="11" text-anchor="middle" fill="#666666">400</text>
+<line x1="296" y1="34" x2="296" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="296" y="310" font-size="11" text-anchor="middle" fill="#666666">600</text>
+<line x1="56" y1="294" x2="304" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="298" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="256.9" x2="304" y2="256.9" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="260.9" font-size="11" text-anchor="end" fill="#666666">1000</text>
+<line x1="56" y1="219.7" x2="304" y2="219.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="223.7" font-size="11" text-anchor="end" fill="#666666">2000</text>
+<line x1="56" y1="182.6" x2="304" y2="182.6" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="186.6" font-size="11" text-anchor="end" fill="#666666">3000</text>
+<line x1="56" y1="145.4" x2="304" y2="145.4" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="149.4" font-size="11" text-anchor="end" fill="#666666">4000</text>
+<line x1="56" y1="108.3" x2="304" y2="108.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="112.3" font-size="11" text-anchor="end" fill="#666666">5000</text>
+<line x1="56" y1="71.1" x2="304" y2="71.1" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="75.1" font-size="11" text-anchor="end" fill="#666666">6000</text>
+<line x1="56" y1="34" x2="304" y2="34" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="38" font-size="11" text-anchor="end" fill="#666666">7000</text>
+<line x1="56" y1="294" x2="304" y2="294" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="34" x2="56" y2="294" stroke="#222222" stroke-width="1.2"/>
+<text x="180" y="328" font-size="12" text-anchor="middle" fill="#222222">load P at bus 2 (MW)</text>
+<text x="16" y="164" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 164)">Jacobian determinant</text>
+<polyline points="60,53.4 64,56.3 68,59.3 72,62.4 76,65.5 80,68.8 84,72.1 88,75.5 92,79 96,82.7 100,86.4 104,90.2 108,94.1 112,98.1 116,102.3 120,106.5 124,110.9 128,115.4 132,120 136,124.8 140,129.7 144,134.7 148,139.9 152,145.2 156,150.7 160,156.5 164,162.4 168,168.5 172,174.8 176,181.5 180,188.4 184,195.6 188,203.3 192,211.4 196,220 200,229.5 204,239.9 208,252 212,267.4" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="60,51.4 64,52.3 68,53.3 72,54.3 76,55.4 80,56.7 84,58 88,59.4 92,60.8 96,62.4 100,64.1 104,65.8 108,67.6 112,69.6 116,71.6 120,73.7 124,75.9 128,78.2 132,80.6 136,83.1 140,85.8 144,88.5 148,91.3 152,94.2 156,97.3 160,100.4 164,103.7 168,107.1 172,110.6 176,114.2 180,118 184,121.9 188,126 192,130.2 196,134.5 200,139 204,143.7 208,148.6 212,153.7 216,159 220,164.5 224,170.3 228,176.3 232,182.7 236,189.4 240,196.4 244,204 248,212.1 252,220.9 256,230.6 260,241.7 264,255 268,273.9" fill="none" stroke="#2a9d8f" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="56" y="20" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">B: the warning sign</text>
+<text x="216" y="259.4" font-size="10" text-anchor="start" fill="#222222">716 at 390 MW</text>
+</g>
+</svg>
