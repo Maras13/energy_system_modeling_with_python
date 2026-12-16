@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 3.1: one period of a 325 V peak sinusoid and its RMS value</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="680" height="340" fill="#ffffff"/>
+<rect x="62" y="20" width="598" height="272" fill="#ffffff" stroke="none"/>
+<line x1="62" y1="20" x2="62" y2="292" stroke="#e3e3e3" stroke-width="1"/>
+<text x="62" y="308" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="211.5" y1="20" x2="211.5" y2="292" stroke="#e3e3e3" stroke-width="1"/>
+<text x="211.5" y="308" font-size="11" text-anchor="middle" fill="#666666">5</text>
+<line x1="361" y1="20" x2="361" y2="292" stroke="#e3e3e3" stroke-width="1"/>
+<text x="361" y="308" font-size="11" text-anchor="middle" fill="#666666">10</text>
+<line x1="510.5" y1="20" x2="510.5" y2="292" stroke="#e3e3e3" stroke-width="1"/>
+<text x="510.5" y="308" font-size="11" text-anchor="middle" fill="#666666">15</text>
+<line x1="660" y1="20" x2="660" y2="292" stroke="#e3e3e3" stroke-width="1"/>
+<text x="660" y="308" font-size="11" text-anchor="middle" fill="#666666">20</text>
+<line x1="62" y1="272.6" x2="660" y2="272.6" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="276.6" font-size="11" text-anchor="end" fill="#666666">-300</text>
+<line x1="62" y1="233.7" x2="660" y2="233.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="237.7" font-size="11" text-anchor="end" fill="#666666">-200</text>
+<line x1="62" y1="194.9" x2="660" y2="194.9" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="198.9" font-size="11" text-anchor="end" fill="#666666">-100</text>
+<line x1="62" y1="156" x2="660" y2="156" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="160" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="62" y1="117.1" x2="660" y2="117.1" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="121.1" font-size="11" text-anchor="end" fill="#666666">100</text>
+<line x1="62" y1="78.3" x2="660" y2="78.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="82.3" font-size="11" text-anchor="end" fill="#666666">200</text>
+<line x1="62" y1="39.4" x2="660" y2="39.4" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="43.4" font-size="11" text-anchor="end" fill="#666666">300</text>
+<line x1="62" y1="292" x2="660" y2="292" stroke="#222222" stroke-width="1.2"/>
+<line x1="62" y1="20" x2="62" y2="292" stroke="#222222" stroke-width="1.2"/>
+<text x="361" y="328" font-size="12" text-anchor="middle" fill="#222222">time (ms)</text>
+<text x="16" y="156" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 156)">voltage (V)</text>
+<polyline points="62,29.7 69.5,30.1 77,31.3 84.4,33.2 91.9,35.9 99.4,39.3 106.8,43.5 114.3,48.3 121.8,53.8 129.3,60 136.8,66.7 144.2,74 151.7,81.8 159.2,90 166.6,98.7 174.1,107.7 181.6,117 189.1,126.5 196.6,136.2 204,146.1 211.5,156 219,165.9 226.5,175.8 233.9,185.5 241.4,195 248.9,204.3 256.4,213.3 263.8,222 271.3,230.2 278.8,238 286.2,245.3 293.7,252 301.2,258.2 308.7,263.7 316.1,268.5 323.6,272.7 331.1,276.1 338.6,278.8 346.1,280.7 353.5,281.9 361,282.3 368.5,281.9 375.9,280.7 383.4,278.8 390.9,276.1 398.4,272.7 405.8,268.5 413.3,263.7 420.8,258.2 428.3,252 435.8,245.3 443.2,238 450.7,230.2 458.2,222 465.7,213.3 473.1,204.3 480.6,195 488.1,185.5 495.6,175.8 503,165.9 510.5,156 518,146.1 525.5,136.2 532.9,126.5 540.4,117 547.9,107.7 555.3,98.7 562.8,90 570.3,81.8 577.8,74 585.2,66.7 592.7,60 600.2,53.8 607.7,48.3 615.1,43.5 622.6,39.3 630.1,35.9 637.6,33.2 645,31.3 652.5,30.1 660,29.7" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="62,66.7 660,66.7" fill="none" stroke="#d1495b" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6,4"/>
+<polyline points="62,245.3 660,245.3" fill="none" stroke="#d1495b" stroke-width="1.0" stroke-linejoin="round" stroke-dasharray="2,4"/>
+<polyline points="62,156 660,156" fill="none" stroke="#222222" stroke-width="1" stroke-linejoin="round"/>
+<text x="70" y="25.7" font-size="11" text-anchor="start" fill="#222222">peak +325 V</text>
+<text x="371" y="286.3" font-size="11" text-anchor="start" fill="#222222">peak −325 V</text>
+<text x="654" y="148" font-size="11" text-anchor="end" fill="#666666">one period = 1 / 50 Hz = 20 ms</text>
+<line x1="405.8" y1="23.8" x2="427.8" y2="23.8" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="433.8" y="27.8" font-size="11" text-anchor="start" fill="#222222">v(t) = 325 V · cos(ωt)</text>
+<line x1="405.8" y1="40.8" x2="427.8" y2="40.8" stroke="#d1495b" stroke-width="2.2" stroke-dasharray="6,4"/>
+<text x="433.8" y="44.8" font-size="11" text-anchor="start" fill="#222222">RMS = 325 / √2 = 229.8 V</text>
+</svg>

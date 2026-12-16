@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 3.2: adding two sinusoids is adding their phasors</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="760" height="340" fill="#ffffff"/>
+<g transform="translate(0,0)">
+<line x1="40" y1="120" x2="305" y2="120" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="50" y1="60" x2="50" y2="235" stroke="#bbbbbb" stroke-width="1"/>
+<text x="305" y="136" font-size="10" text-anchor="end" fill="#666666">real</text>
+<text x="56" y="70" font-size="10" text-anchor="start" fill="#666666">imaginary</text>
+<line x1="50" y1="120" x2="280" y2="120" stroke="#1f6fb2" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="280" y1="120" x2="280" y2="220" stroke="#2a9d8f" stroke-width="2.6" stroke-dasharray="5,3" marker-end="url(#arrow)"/>
+<line x1="50" y1="120" x2="50" y2="220" stroke="#2a9d8f" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="50" y1="120" x2="280" y2="220" stroke="#d1495b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<text x="165" y="112" font-size="11" text-anchor="middle" fill="#1f6fb2">V₁ = 230 V ∠ 0°</text>
+<text x="58" y="236" font-size="11" text-anchor="start" fill="#2a9d8f">V₂ = 100 V ∠ −90°</text>
+<text x="200" y="252" font-size="11" text-anchor="middle" fill="#d1495b" font-weight="bold">V₁ + V₂ = 250.8 V ∠ −23.5°</text>
+<text x="286" y="170" font-size="11" text-anchor="start" fill="#2a9d8f">V₂</text>
+<text x="160" y="22" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">A: phasor diagram</text>
+<text x="160" y="300" font-size="11" text-anchor="middle" fill="#666666">|V₁| + |V₂| = 330 V, but |V₁ + V₂| = 250.8 V</text>
+</g>
+<g transform="translate(320,0)">
+<rect x="64" y="34" width="360" height="260" fill="#ffffff" stroke="none"/>
+<line x1="64" y1="34" x2="64" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="64" y="310" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="154" y1="34" x2="154" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="154" y="310" font-size="11" text-anchor="middle" fill="#666666">5</text>
+<line x1="244" y1="34" x2="244" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="244" y="310" font-size="11" text-anchor="middle" fill="#666666">10</text>
+<line x1="334" y1="34" x2="334" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="334" y="310" font-size="11" text-anchor="middle" fill="#666666">15</text>
+<line x1="424" y1="34" x2="424" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="424" y="310" font-size="11" text-anchor="middle" fill="#666666">20</text>
+<line x1="64" y1="294" x2="424" y2="294" stroke="#e3e3e3" stroke-width="1"/>
+<text x="58" y="298" font-size="11" text-anchor="end" fill="#666666">-400</text>
+<line x1="64" y1="229" x2="424" y2="229" stroke="#e3e3e3" stroke-width="1"/>
+<text x="58" y="233" font-size="11" text-anchor="end" fill="#666666">-200</text>
+<line x1="64" y1="164" x2="424" y2="164" stroke="#e3e3e3" stroke-width="1"/>
+<text x="58" y="168" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="64" y1="99" x2="424" y2="99" stroke="#e3e3e3" stroke-width="1"/>
+<text x="58" y="103" font-size="11" text-anchor="end" fill="#666666">200</text>
+<line x1="64" y1="34" x2="424" y2="34" stroke="#e3e3e3" stroke-width="1"/>
+<text x="58" y="38" font-size="11" text-anchor="end" fill="#666666">400</text>
+<line x1="64" y1="294" x2="424" y2="294" stroke="#222222" stroke-width="1.2"/>
+<line x1="64" y1="34" x2="64" y2="294" stroke="#222222" stroke-width="1.2"/>
+<text x="244" y="328" font-size="12" text-anchor="middle" fill="#222222">time (ms)</text>
+<text x="16" y="164" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 164)">voltage (V)</text>
+<polyline points="64,58.3 70,58.9 76,60.6 82,63.5 88,67.4 94,72.5 100,78.5 106,85.4 112,93.3 118,101.9 124,111.1 130,121 136,131.3 142,142 148,153 154,164 160,175 166,186 172,196.7 178,207 184,216.9 190,226.1 196,234.7 202,242.6 208,249.5 214,255.5 220,260.6 226,264.5 232,267.4 238,269.1 244,269.7 250,269.1 256,267.4 262,264.5 268,260.6 274,255.5 280,249.5 286,242.6 292,234.7 298,226.1 304,216.9 310,207 316,196.7 322,186 328,175 334,164 340,153 346,142 352,131.3 358,121 364,111.1 370,101.9 376,93.3 382,85.4 388,78.5 394,72.5 400,67.4 406,63.5 412,60.6 418,58.9 424,58.3" fill="none" stroke="#1f6fb2" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="64,164 70,159.2 76,154.4 82,149.8 88,145.3 94,141 100,137 106,133.2 112,129.8 118,126.8 124,124.2 130,122 136,120.3 142,119 148,118.3 154,118 160,118.3 166,119 172,120.3 178,122 184,124.2 190,126.8 196,129.8 202,133.2 208,137 214,141 220,145.3 226,149.8 232,154.4 238,159.2 244,164 250,168.8 256,173.6 262,178.2 268,182.7 274,187 280,191 286,194.8 292,198.2 298,201.2 304,203.8 310,206 316,207.7 322,209 328,209.7 334,210 340,209.7 346,209 352,207.7 358,206 364,203.8 370,201.2 376,198.2 382,194.8 388,191 394,187 400,182.7 406,178.2 412,173.6 418,168.8 424,164" fill="none" stroke="#2a9d8f" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="64,58.3 70,54.1 76,51 82,49.3 88,48.7 94,49.5 100,51.5 106,54.7 112,59.1 118,64.7 124,71.3 130,79 136,87.6 142,97.1 148,107.2 154,118 160,129.3 166,141 172,153 178,165 184,177.1 190,189 196,200.6 202,211.8 208,222.5 214,232.6 220,241.9 226,250.3 232,257.8 238,264.3 244,269.7 250,273.9 256,277 262,278.7 268,279.3 274,278.5 280,276.5 286,273.3 292,268.9 298,263.3 304,256.7 310,249 316,240.4 322,230.9 328,220.8 334,210 340,198.7 346,187 352,175 358,163 364,150.9 370,139 376,127.4 382,116.2 388,105.5 394,95.4 400,86.1 406,77.7 412,70.2 418,63.7 424,58.3" fill="none" stroke="#d1495b" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="64" y="20" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">B: the same sum in time</text>
+<line x1="163" y1="239.6" x2="185" y2="239.6" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="191" y="243.6" font-size="11" text-anchor="start" fill="#222222">v₁(t)</text>
+<line x1="163" y1="256.6" x2="185" y2="256.6" stroke="#2a9d8f" stroke-width="2.2"/>
+<text x="191" y="260.6" font-size="11" text-anchor="start" fill="#222222">v₂(t)</text>
+<line x1="163" y1="273.6" x2="185" y2="273.6" stroke="#d1495b" stroke-width="2.2"/>
+<text x="191" y="277.6" font-size="11" text-anchor="start" fill="#222222">v₁(t) + v₂(t), peak √2 · 250.8 = 354.7 V</text>
+</g>
+</svg>
