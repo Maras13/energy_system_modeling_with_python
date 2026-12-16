@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="640" viewBox="0 0 780 640" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 6.5: the heat pump and the 5 MWh store, hour by hour, in a winter and a summer week</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="780" height="640" fill="#ffffff"/>
+<text x="56" y="22" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">a winter week (22–28 January)</text>
+<g transform="translate(0,30)">
+<rect x="56" y="60" width="320" height="194" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="60" x2="56" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="101.7" y1="60" x2="101.7" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="101.7" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="147.4" y1="60" x2="147.4" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="147.4" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="193.1" y1="60" x2="193.1" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="193.1" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="238.9" y1="60" x2="238.9" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="238.9" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="284.6" y1="60" x2="284.6" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="284.6" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="330.3" y1="60" x2="330.3" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="330.3" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="376" y1="60" x2="376" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="376" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="56" y1="254" x2="376" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="258" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="221.7" x2="376" y2="221.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="225.7" font-size="11" text-anchor="end" fill="#666666">0.5</text>
+<line x1="56" y1="189.3" x2="376" y2="189.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="193.3" font-size="11" text-anchor="end" fill="#666666">1</text>
+<line x1="56" y1="157" x2="376" y2="157" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="161" font-size="11" text-anchor="end" fill="#666666">1.5</text>
+<line x1="56" y1="124.7" x2="376" y2="124.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="128.7" font-size="11" text-anchor="end" fill="#666666">2</text>
+<line x1="56" y1="92.3" x2="376" y2="92.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="96.3" font-size="11" text-anchor="end" fill="#666666">2.5</text>
+<line x1="56" y1="60" x2="376" y2="60" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="64" font-size="11" text-anchor="end" fill="#666666">3</text>
+<line x1="56" y1="254" x2="376" y2="254" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="60" x2="56" y2="254" stroke="#222222" stroke-width="1.2"/>
+<text x="216" y="258" font-size="12" text-anchor="middle" fill="#222222"></text>
+<text x="16" y="157" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 157)">heat (MW)</text>
+<polyline points="57,189.3 375,189.3" fill="none" stroke="#9cc3e6" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="57,134 58.9,127.3 60.8,122.1 62.7,119 64.6,118.3 66.5,120.1 68.4,124.5 70.3,130.9 72.2,138.7 74.1,147.3 76,155.8 77.9,163.7 79.8,170.3 81.7,175.2 83.6,178.5 85.5,180 87.4,179.6 89.3,177.8 91.2,174.4 93.1,169.7 95,163.8 97,156.9 98.9,149.4 100.8,141.5 102.7,116.8 104.6,109.5 106.5,103.6 108.4,99.8 110.3,98.6 112.2,100 114.1,104.1 116,110.4 117.9,118.3 119.8,127.1 121.7,136.1 123.6,144.5 125.5,151.8 127.4,157.5 129.3,161.4 131.2,163.5 133.1,163.7 135,162.3 137,159.2 138.9,154.5 140.8,148.6 142.7,141.4 144.6,133.4 146.5,125.1 148.4,110.3 150.3,102.7 152.2,96.6 154.1,92.6 156,91.1 157.9,92.4 159.8,96.3 161.7,102.6 163.6,110.6 165.5,119.5 167.4,128.6 169.3,137.2 171.2,144.7 173.1,150.7 175,154.9 177,157.2 178.9,157.7 180.8,156.4 182.7,153.4 184.6,148.8 186.5,142.8 188.4,135.5 190.3,127.4 192.2,118.8 194.1,110.8 196,103.2 197.9,97.1 199.8,93.1 201.7,91.7 203.6,93 205.5,96.9 207.4,103.2 209.3,111.2 211.2,120.1 213.1,129.2 215,137.7 217,145.2 218.9,151.2 220.8,155.3 222.7,157.6 224.6,158.2 226.5,156.8 228.4,153.8 230.3,149.2 232.2,143.2 234.1,136 236,127.8 237.9,119.2 239.8,131.5 241.7,124.7 243.6,119.4 245.5,116.2 247.4,115.4 249.3,117.3 251.2,121.6 253.1,127.9 255,135.8 257,144.4 258.9,153 260.8,160.9 262.7,167.5 264.6,172.6 266.5,176 268.4,177.6 270.3,177.4 272.2,175.6 274.1,172.2 276,167.5 277.9,161.6 279.8,154.7 281.7,147 283.6,139.2 285.5,101.8 287.4,93.8 289.3,87.4 291.2,83 293.1,81.3 295,82.4 297,86.3 298.9,92.5 300.8,100.4 302.7,109.5 304.6,118.8 306.5,127.7 308.4,135.5 310.3,141.8 312.2,146.3 314.1,149 316,149.8 317.9,148.7 319.8,145.8 321.7,141.3 323.6,135.2 325.5,127.8 327.4,119.5 329.3,110.6 331.2,110.1 333.1,102.4 335,96.3 337,92.3 338.9,90.8 340.8,92.1 342.7,96.1 344.6,102.3 346.5,110.2 348.4,119.2 350.3,128.4 352.2,137 354.1,144.5 356,150.4 357.9,154.6 359.8,156.9 361.7,157.5 363.6,156.2 365.5,153.2 367.4,148.6 369.3,142.6 371.2,135.3 373.1,127.1 375,118.5" fill="none" stroke="#4d4d4d" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="57,189.3 375,189.3" fill="none" stroke="#d1495b" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="4,2"/>
+<line x1="60" y1="8" x2="82" y2="8" stroke="#9cc3e6" stroke-width="2.2"/>
+<text x="88" y="12" font-size="11" text-anchor="start" fill="#222222">heat sold by the data centre</text>
+<line x1="60" y1="25" x2="82" y2="25" stroke="#4d4d4d" stroke-width="2.2"/>
+<text x="88" y="29" font-size="11" text-anchor="start" fill="#222222">town&#x27;s heat demand (the boiler covers the rest)</text>
+<line x1="60" y1="42" x2="82" y2="42" stroke="#d1495b" stroke-width="2.2" stroke-dasharray="4,2"/>
+<text x="88" y="46" font-size="11" text-anchor="start" fill="#222222">heat-pump output</text>
+</g>
+<g transform="translate(0,300)">
+<rect x="56" y="8" width="320" height="126" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="8" x2="56" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="101.7" y1="8" x2="101.7" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="101.7" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="147.4" y1="8" x2="147.4" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="147.4" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="193.1" y1="8" x2="193.1" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="193.1" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="238.9" y1="8" x2="238.9" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="238.9" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="284.6" y1="8" x2="284.6" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="284.6" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="330.3" y1="8" x2="330.3" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="330.3" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="376" y1="8" x2="376" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="376" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="56" y1="134" x2="376" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="138" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="111.1" x2="376" y2="111.1" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="115.1" font-size="11" text-anchor="end" fill="#666666">1</text>
+<line x1="56" y1="88.2" x2="376" y2="88.2" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="92.2" font-size="11" text-anchor="end" fill="#666666">2</text>
+<line x1="56" y1="65.3" x2="376" y2="65.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="69.3" font-size="11" text-anchor="end" fill="#666666">3</text>
+<line x1="56" y1="42.4" x2="376" y2="42.4" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="46.4" font-size="11" text-anchor="end" fill="#666666">4</text>
+<line x1="56" y1="19.5" x2="376" y2="19.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="23.5" font-size="11" text-anchor="end" fill="#666666">5</text>
+<line x1="56" y1="134" x2="376" y2="134" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="8" x2="56" y2="134" stroke="#222222" stroke-width="1.2"/>
+<text x="216" y="138" font-size="12" text-anchor="middle" fill="#222222"></text>
+<text x="16" y="71" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 71)">store (MWh)</text>
+<polyline points="57,134 375,134" fill="none" stroke="#2a9d8f" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<g transform="translate(0,450)">
+<rect x="56" y="8" width="320" height="136" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="8" x2="56" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="160" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="101.7" y1="8" x2="101.7" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="101.7" y="160" font-size="11" text-anchor="middle" fill="#666666">24</text>
+<line x1="147.4" y1="8" x2="147.4" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="147.4" y="160" font-size="11" text-anchor="middle" fill="#666666">48</text>
+<line x1="193.1" y1="8" x2="193.1" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="193.1" y="160" font-size="11" text-anchor="middle" fill="#666666">72</text>
+<line x1="238.9" y1="8" x2="238.9" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="238.9" y="160" font-size="11" text-anchor="middle" fill="#666666">96</text>
+<line x1="284.6" y1="8" x2="284.6" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="284.6" y="160" font-size="11" text-anchor="middle" fill="#666666">120</text>
+<line x1="330.3" y1="8" x2="330.3" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="330.3" y="160" font-size="11" text-anchor="middle" fill="#666666">144</text>
+<line x1="376" y1="8" x2="376" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="376" y="160" font-size="11" text-anchor="middle" fill="#666666">168</text>
+<line x1="56" y1="144" x2="376" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="148" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="98.7" x2="376" y2="98.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="102.7" font-size="11" text-anchor="end" fill="#666666">60</text>
+<line x1="56" y1="53.3" x2="376" y2="53.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="57.3" font-size="11" text-anchor="end" fill="#666666">120</text>
+<line x1="56" y1="8" x2="376" y2="8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="12" font-size="11" text-anchor="end" fill="#666666">180</text>
+<line x1="56" y1="144" x2="376" y2="144" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="8" x2="56" y2="144" stroke="#222222" stroke-width="1.2"/>
+<text x="216" y="178" font-size="12" text-anchor="middle" fill="#222222">hours from Monday 00:00</text>
+<text x="16" y="76" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 76)">price (€/MWh)</text>
+<polyline points="57,43.6 58.9,46.4 60.8,44.1 62.7,44.9 64.6,46.5 66.5,44.3 68.4,49.8 70.3,42.6 72.2,41 74.1,43.5 76,43.2 77.9,41.4 79.8,41.2 81.7,47.9 83.6,44.7 85.5,43.1 87.4,36.9 89.3,42.6 91.2,35 93.1,38.4 95,38.7 97,42.9 98.9,44.1 100.8,48 102.7,51.6 104.6,50.8 106.5,49 108.4,44.8 110.3,45.5 112.2,46 114.1,43.6 116,44.3 117.9,44.9 119.8,41.3 121.7,41.1 123.6,40.4 125.5,34.7 127.4,31.7 129.3,32.9 131.2,34.5 133.1,40.1 135,37.2 137,39 138.9,38.2 140.8,42.4 142.7,41.5 144.6,42.6 146.5,42 148.4,42.5 150.3,43.1 152.2,44.3 154.1,38.7 156,38.1 157.9,37.9 159.8,43.4 161.7,45.7 163.6,41.8 165.5,38.2 167.4,38.5 169.3,28 171.2,28.9 173.1,27.7 175,28.7 177,31.2 178.9,27.7 180.8,27.4 182.7,26 184.6,30.4 186.5,37.1 188.4,42.8 190.3,41.3 192.2,40.9 194.1,40.5 196,41.2 197.9,43.7 199.8,41.1 201.7,42.8 203.6,41.5 205.5,43.8 207.4,46.2 209.3,46.8 211.2,39.5 213.1,36.3 215,39.2 217,37.1 218.9,42.1 220.8,42.2 222.7,40 224.6,39 226.5,36.5 228.4,37.2 230.3,37.2 232.2,44 234.1,43.3 236,45.3 237.9,42.4 239.8,47.4 241.7,45.3 243.6,43.3 245.5,40.1 247.4,40.8 249.3,42.7 251.2,45.8 253.1,42.2 255,44.1 257,43 258.9,40.1 260.8,44.8 262.7,43.4 264.6,45.4 266.5,41.8 268.4,42.5 270.3,45.5 272.2,38.6 274.1,39.4 276,36.6 277.9,46.3 279.8,44.6 281.7,41.4 283.6,42.2 285.5,48.7 287.4,49.1 289.3,47.5 291.2,45.8 293.1,48.4 295,47 297,51.1 298.9,49.6 300.8,47.6 302.7,46.5 304.6,42.4 306.5,43.5 308.4,42.8 310.3,44.9 312.2,42.4 314.1,37.1 316,38.3 317.9,37.3 319.8,33.1 321.7,30.8 323.6,32.3 325.5,38.3 327.4,40.4 329.3,39.2 331.2,42 333.1,42.3 335,43 337,46.6 338.9,45.7 340.8,49.8 342.7,45.4 344.6,46.6 346.5,44.2 348.4,43.7 350.3,46.2 352.2,43.6 354.1,48.3 356,50.6 357.9,52.9 359.8,47.8 361.7,43.8 363.6,44.3 365.5,40.8 367.4,41.1 369.3,42.7 371.2,50.2 373.1,52.4 375,49.8" fill="none" stroke="#6a4c93" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<text x="446" y="22" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">a summer week (15–21 July)</text>
+<g transform="translate(390,30)">
+<rect x="56" y="60" width="320" height="194" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="60" x2="56" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="101.7" y1="60" x2="101.7" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="101.7" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="147.4" y1="60" x2="147.4" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="147.4" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="193.1" y1="60" x2="193.1" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="193.1" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="238.9" y1="60" x2="238.9" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="238.9" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="284.6" y1="60" x2="284.6" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="284.6" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="330.3" y1="60" x2="330.3" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="330.3" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="376" y1="60" x2="376" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="376" y="270" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="56" y1="254" x2="376" y2="254" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="258" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="221.7" x2="376" y2="221.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="225.7" font-size="11" text-anchor="end" fill="#666666">0.5</text>
+<line x1="56" y1="189.3" x2="376" y2="189.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="193.3" font-size="11" text-anchor="end" fill="#666666">1</text>
+<line x1="56" y1="157" x2="376" y2="157" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="161" font-size="11" text-anchor="end" fill="#666666">1.5</text>
+<line x1="56" y1="124.7" x2="376" y2="124.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="128.7" font-size="11" text-anchor="end" fill="#666666">2</text>
+<line x1="56" y1="92.3" x2="376" y2="92.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="96.3" font-size="11" text-anchor="end" fill="#666666">2.5</text>
+<line x1="56" y1="60" x2="376" y2="60" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="64" font-size="11" text-anchor="end" fill="#666666">3</text>
+<line x1="56" y1="254" x2="376" y2="254" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="60" x2="56" y2="254" stroke="#222222" stroke-width="1.2"/>
+<text x="216" y="258" font-size="12" text-anchor="middle" fill="#222222"></text>
+<text x="16" y="157" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 157)">heat (MW)</text>
+<polyline points="57,237.8 375,237.8" fill="none" stroke="#9cc3e6" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="57,237.8 375,237.8" fill="none" stroke="#4d4d4d" stroke-width="1.4" stroke-linejoin="round"/>
+<polyline points="57,254 68.4,254 70.3,189.3 74.1,189.3 76,254 77.9,232.3 79.8,254 81.7,189.3 83.6,254 114.1,254 116,189.3 119.8,189.3 121.7,254 123.6,190.1 125.5,189.3 127.4,189.3 129.3,254 157.9,254 159.8,237.8 161.7,237.8 163.6,237.6 165.5,189.3 175,189.3 177,254 207.4,254 209.3,189.3 218.9,189.3 220.8,254 222.7,253.8 224.6,254 251.2,254 253.1,237.6 255,189.3 264.6,189.3 266.5,254 297,254 298.9,189.3 306.5,189.3 308.4,254 310.3,189.3 312.2,189.3 314.1,230.1 316,254 348.4,254 350.3,189.3 352.2,241.3 354.1,189.3 359.8,189.3 361.7,254 375,254" fill="none" stroke="#d1495b" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="4,2"/>
+<line x1="60" y1="8" x2="82" y2="8" stroke="#9cc3e6" stroke-width="2.2"/>
+<text x="88" y="12" font-size="11" text-anchor="start" fill="#222222">heat sold by the data centre</text>
+<line x1="60" y1="25" x2="82" y2="25" stroke="#4d4d4d" stroke-width="2.2"/>
+<text x="88" y="29" font-size="11" text-anchor="start" fill="#222222">town&#x27;s heat demand (the boiler covers the rest)</text>
+<line x1="60" y1="42" x2="82" y2="42" stroke="#d1495b" stroke-width="2.2" stroke-dasharray="4,2"/>
+<text x="88" y="46" font-size="11" text-anchor="start" fill="#222222">heat-pump output</text>
+</g>
+<g transform="translate(390,300)">
+<rect x="56" y="8" width="320" height="126" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="8" x2="56" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="101.7" y1="8" x2="101.7" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="101.7" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="147.4" y1="8" x2="147.4" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="147.4" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="193.1" y1="8" x2="193.1" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="193.1" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="238.9" y1="8" x2="238.9" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="238.9" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="284.6" y1="8" x2="284.6" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="284.6" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="330.3" y1="8" x2="330.3" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="330.3" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="376" y1="8" x2="376" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="376" y="150" font-size="11" text-anchor="middle" fill="#666666"> </text>
+<line x1="56" y1="134" x2="376" y2="134" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="138" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="111.1" x2="376" y2="111.1" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="115.1" font-size="11" text-anchor="end" fill="#666666">1</text>
+<line x1="56" y1="88.2" x2="376" y2="88.2" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="92.2" font-size="11" text-anchor="end" fill="#666666">2</text>
+<line x1="56" y1="65.3" x2="376" y2="65.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="69.3" font-size="11" text-anchor="end" fill="#666666">3</text>
+<line x1="56" y1="42.4" x2="376" y2="42.4" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="46.4" font-size="11" text-anchor="end" fill="#666666">4</text>
+<line x1="56" y1="19.5" x2="376" y2="19.5" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="23.5" font-size="11" text-anchor="end" fill="#666666">5</text>
+<line x1="56" y1="134" x2="376" y2="134" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="8" x2="56" y2="134" stroke="#222222" stroke-width="1.2"/>
+<text x="216" y="138" font-size="12" text-anchor="middle" fill="#222222"></text>
+<text x="16" y="71" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 71)">store (MWh)</text>
+<polyline points="57,52.2 58.9,58.4 60.8,64.5 62.7,70.6 64.6,76.6 66.5,82.6 68.4,88.6 70.3,71.6 72.2,54.8 74.1,38 76,44.2 77.9,42.7 79.8,48.9 81.7,32.1 83.6,38.4 85.5,44.6 87.4,50.7 89.3,56.9 91.2,63 93.1,69.1 95,75.1 97,81.1 98.9,87.1 100.8,93.1 102.7,99 104.6,104.9 106.5,110.8 108.4,116.6 110.3,122.5 112.2,128.2 114.1,134 116,116.8 117.9,99.7 119.8,82.7 121.7,88.7 123.6,72 125.5,55.1 127.4,38.4 129.3,44.6 131.2,50.7 133.1,56.9 135,63 137,69.1 138.9,75.1 140.8,81.1 142.7,87.1 144.6,93.1 146.5,99 148.4,104.9 150.3,110.8 152.2,116.6 154.1,122.5 156,128.2 157.9,134 161.7,134 163.6,133.9 165.5,116.7 167.4,99.6 169.3,82.6 171.2,65.7 173.1,48.9 175,32.1 177,38.4 178.9,44.6 180.8,50.7 182.7,56.9 184.6,63 186.5,69.1 188.4,75.1 190.3,81.1 192.2,87.1 194.1,93.1 196,99 197.9,104.9 199.8,110.8 201.7,116.6 203.6,122.5 205.5,128.2 207.4,134 209.3,116.8 211.2,99.7 213.1,82.7 215,65.8 217,48.9 218.9,32.2 220.8,38.4 222.7,44.6 224.6,50.7 226.5,56.9 228.4,63 230.3,69.1 232.2,75.1 234.1,81.1 236,87.1 237.9,93.1 239.8,99 241.7,104.9 243.6,110.8 245.5,116.6 247.4,122.5 249.3,128.2 251.2,134 253.1,133.9 255,116.7 257,99.6 258.9,82.6 260.8,65.7 262.7,48.9 264.6,32.1 266.5,38.4 268.4,44.6 270.3,50.7 272.2,56.9 274.1,63 276,69.1 277.9,75.1 279.8,81.1 281.7,87.1 283.6,93.1 285.5,99 287.4,104.9 289.3,110.8 291.2,116.6 293.1,122.5 295,128.2 297,134 298.9,116.8 300.8,99.7 302.7,82.7 304.6,65.8 306.5,48.9 308.4,55.1 310.3,38.3 312.2,21.6 314.1,19.5 316,25.8 317.9,32 319.8,38.3 321.7,44.5 323.6,50.6 325.5,56.8 327.4,62.9 329.3,69 331.2,75 333.1,81.1 335,87 337,93 338.9,98.9 340.8,104.8 342.7,110.7 344.6,116.6 346.5,122.4 348.4,128.2 350.3,111 352.2,112.3 354.1,95.3 356,78.3 357.9,61.4 359.8,44.6 361.7,50.7 363.6,56.9 365.5,63 367.4,69.1 369.3,75.1 371.2,81.1 373.1,87.1 375,93.1" fill="none" stroke="#2a9d8f" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<g transform="translate(390,450)">
+<rect x="56" y="8" width="320" height="136" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="8" x2="56" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="160" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="101.7" y1="8" x2="101.7" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="101.7" y="160" font-size="11" text-anchor="middle" fill="#666666">24</text>
+<line x1="147.4" y1="8" x2="147.4" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="147.4" y="160" font-size="11" text-anchor="middle" fill="#666666">48</text>
+<line x1="193.1" y1="8" x2="193.1" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="193.1" y="160" font-size="11" text-anchor="middle" fill="#666666">72</text>
+<line x1="238.9" y1="8" x2="238.9" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="238.9" y="160" font-size="11" text-anchor="middle" fill="#666666">96</text>
+<line x1="284.6" y1="8" x2="284.6" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="284.6" y="160" font-size="11" text-anchor="middle" fill="#666666">120</text>
+<line x1="330.3" y1="8" x2="330.3" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="330.3" y="160" font-size="11" text-anchor="middle" fill="#666666">144</text>
+<line x1="376" y1="8" x2="376" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="376" y="160" font-size="11" text-anchor="middle" fill="#666666">168</text>
+<line x1="56" y1="144" x2="376" y2="144" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="148" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="98.7" x2="376" y2="98.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="102.7" font-size="11" text-anchor="end" fill="#666666">60</text>
+<line x1="56" y1="53.3" x2="376" y2="53.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="57.3" font-size="11" text-anchor="end" fill="#666666">120</text>
+<line x1="56" y1="8" x2="376" y2="8" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="12" font-size="11" text-anchor="end" fill="#666666">180</text>
+<line x1="56" y1="144" x2="376" y2="144" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="8" x2="56" y2="144" stroke="#222222" stroke-width="1.2"/>
+<text x="216" y="178" font-size="12" text-anchor="middle" fill="#222222">hours from Monday 00:00</text>
+<text x="16" y="76" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 76)">price (€/MWh)</text>
+<polyline points="57,49.4 58.9,49.3 60.8,43.6 62.7,43.8 64.6,48.4 66.5,57.9 68.4,65.6 70.3,84.6 72.2,85 74.1,83 76,59.8 77.9,58.2 79.8,54.8 81.7,57.2 83.6,42.4 85.5,41.8 87.4,43.2 89.3,44.2 91.2,41.8 93.1,40.5 95,42.3 97,46.1 98.9,46.9 100.8,43 102.7,40.7 104.6,38.7 106.5,40 108.4,42.6 110.3,43.2 112.2,57.6 114.1,55.5 116,73.3 117.9,71.9 119.8,70.3 121.7,52 123.6,51.9 125.5,54.5 127.4,58.4 129.3,43.3 131.2,38.8 133.1,43.8 135,43.7 137,40.1 138.9,38.1 140.8,43.6 142.7,40.4 144.6,43.4 146.5,45 148.4,44.8 150.3,45.9 152.2,48.3 154.1,50.2 156,53.8 157.9,63.6 159.8,61 161.7,59.1 163.6,59.4 165.5,60.3 167.4,63.2 169.3,62.9 171.2,63.1 173.1,63.3 175,59.9 177,43.7 178.9,44 180.8,45.5 182.7,45.6 184.6,46.8 186.5,47.5 188.4,48.4 190.3,47.9 192.2,47.8 194.1,47.8 196,46.4 197.9,48.3 199.8,44.6 201.7,49 203.6,49 205.5,63.2 207.4,60.4 209.3,78.6 211.2,79 213.1,82.4 215,80.9 217,81.9 218.9,61 220.8,58.2 222.7,58.5 224.6,42.8 226.5,42.5 228.4,44.5 230.3,40.1 232.2,47.1 234.1,49.8 236,46.8 237.9,43.5 239.8,45.2 241.7,44 243.6,43.6 245.5,41.2 247.4,46.3 249.3,63.1 251.2,63.4 253.1,82.9 255,81.4 257,80.6 258.9,75.9 260.8,74.6 262.7,80.3 264.6,77.4 266.5,59.4 268.4,59.5 270.3,58.5 272.2,43.8 274.1,46.1 276,42.2 277.9,45.6 279.8,47.9 281.7,48.3 283.6,48.3 285.5,65 287.4,64.2 289.3,65.6 291.2,63.2 293.1,61.8 295,79.5 297,76.1 298.9,100.9 300.8,99.3 302.7,99.4 304.6,100 306.5,100.2 308.4,76.3 310.3,77.4 312.2,76.8 314.1,76.4 316,55.5 317.9,58 319.8,42.8 321.7,40.1 323.6,39.9 325.5,41.2 327.4,41.7 329.3,42.7 331.2,43.7 333.1,45.8 335,43.5 337,57.6 338.9,44.6 340.8,60.6 342.7,78.6 344.6,75 346.5,73.8 348.4,74.7 350.3,97.5 352.2,75.2 354.1,96.6 356,74.6 357.9,76.6 359.8,82.3 361.7,61.9 363.6,60.3 365.5,46.6 367.4,49.5 369.3,49.7 371.2,50.6 373.1,66 375,67.2" fill="none" stroke="#6a4c93" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+</svg>
