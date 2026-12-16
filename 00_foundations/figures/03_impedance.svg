@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="330" viewBox="0 0 770 330" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 3.3: impedances of the lesson&#x27;s three elements</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="770" height="330" fill="#ffffff"/>
+<g transform="translate(0,0)">
+<line x1="47" y1="165" x2="313" y2="165" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="180" y1="298" x2="180" y2="32" stroke="#bbbbbb" stroke-width="1"/>
+<text x="313" y="181" font-size="11" text-anchor="end" fill="#666666">resistance R (Ω)</text>
+<text x="186" y="36" font-size="11" text-anchor="start" fill="#666666">reactance X (Ω)</text>
+<line x1="180" y1="165" x2="250" y2="165" stroke="#222222" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="180" y1="165" x2="180" y2="55" stroke="#1f6fb2" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="180" y1="165" x2="180" y2="276.4" stroke="#d1495b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<text x="215" y="157" font-size="11" text-anchor="middle" fill="#222222">10 Ω, 0°</text>
+<text x="174" y="169" font-size="11" text-anchor="end" fill="#222222">resistor:</text>
+<text x="174" y="59" font-size="11" text-anchor="end" fill="#1f6fb2">inductor j15.708 Ω, +90°</text>
+<text x="174" y="280.4" font-size="11" text-anchor="end" fill="#d1495b">capacitor −j15.915 Ω, −90°</text>
+<line x1="180" y1="165" x2="250" y2="55" stroke="#6a4c93" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrow)"/>
+<text x="256" y="59" font-size="11" text-anchor="start" fill="#6a4c93">R + jωL</text>
+<text x="165" y="22" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">A: impedance at 50 Hz</text>
+</g>
+<g transform="translate(330,0)">
+<rect x="56" y="34" width="368" height="250" fill="#ffffff" stroke="none"/>
+<line x1="56" y1="34" x2="56" y2="284" stroke="#e3e3e3" stroke-width="1"/>
+<text x="56" y="300" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="129.6" y1="34" x2="129.6" y2="284" stroke="#e3e3e3" stroke-width="1"/>
+<text x="129.6" y="300" font-size="11" text-anchor="middle" fill="#666666">20</text>
+<line x1="203.2" y1="34" x2="203.2" y2="284" stroke="#e3e3e3" stroke-width="1"/>
+<text x="203.2" y="300" font-size="11" text-anchor="middle" fill="#666666">40</text>
+<line x1="276.8" y1="34" x2="276.8" y2="284" stroke="#e3e3e3" stroke-width="1"/>
+<text x="276.8" y="300" font-size="11" text-anchor="middle" fill="#666666">60</text>
+<line x1="350.4" y1="34" x2="350.4" y2="284" stroke="#e3e3e3" stroke-width="1"/>
+<text x="350.4" y="300" font-size="11" text-anchor="middle" fill="#666666">80</text>
+<line x1="424" y1="34" x2="424" y2="284" stroke="#e3e3e3" stroke-width="1"/>
+<text x="424" y="300" font-size="11" text-anchor="middle" fill="#666666">100</text>
+<line x1="56" y1="284" x2="424" y2="284" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="288" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" y1="242.3" x2="424" y2="242.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="246.3" font-size="11" text-anchor="end" fill="#666666">10</text>
+<line x1="56" y1="200.7" x2="424" y2="200.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="204.7" font-size="11" text-anchor="end" fill="#666666">20</text>
+<line x1="56" y1="159" x2="424" y2="159" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="163" font-size="11" text-anchor="end" fill="#666666">30</text>
+<line x1="56" y1="117.3" x2="424" y2="117.3" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="121.3" font-size="11" text-anchor="end" fill="#666666">40</text>
+<line x1="56" y1="75.7" x2="424" y2="75.7" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="79.7" font-size="11" text-anchor="end" fill="#666666">50</text>
+<line x1="56" y1="34" x2="424" y2="34" stroke="#e3e3e3" stroke-width="1"/>
+<text x="50" y="38" font-size="11" text-anchor="end" fill="#666666">60</text>
+<line x1="56" y1="284" x2="424" y2="284" stroke="#222222" stroke-width="1.2"/>
+<line x1="56" y1="34" x2="56" y2="284" stroke="#222222" stroke-width="1.2"/>
+<text x="240" y="318" font-size="12" text-anchor="middle" fill="#222222">frequency (Hz)</text>
+<text x="16" y="159" font-size="12" text-anchor="middle" fill="#222222" transform="rotate(-90 16 159)">|reactance| (Ω)</text>
+<polyline points="74.4,277.5 424,153.1" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="104.9,34.7 107.5,47.3 110.3,59.2 113.2,70.5 116.2,81.3 119.4,91.5 122.8,101.2 126.3,110.4 130,119.2 134,127.5 138.1,135.4 142.5,142.9 147.1,150 151.9,156.7 157,163.2 162.3,169.3 168,175 173.9,180.5 180.2,185.7 186.8,190.7 193.7,195.4 201,199.9 208.7,204.1 216.8,208.1 225.4,212 234.4,215.6 243.8,219 253.8,222.3 264.3,225.4 275.4,228.4 287,231.2 299.3,233.8 312.2,236.4 325.8,238.8 340.1,241.1 355.2,243.2 371.1,245.3 387.8,247.2 405.4,249.1 424,250.8" fill="none" stroke="#d1495b" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="240,284 240,34" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-dasharray="3,3"/>
+<circle cx="240" cy="218.6" r="4" fill="#222222" stroke="none"/>
+<circle cx="240" cy="217.7" r="4" fill="#222222" stroke="none"/>
+<text x="246" y="192.3" font-size="11" text-anchor="start" fill="#666666">50 Hz</text>
+<text x="56" y="20" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">B: reactance depends on frequency</text>
+<line x1="188.5" y1="42.5" x2="210.5" y2="42.5" stroke="#1f6fb2" stroke-width="2.2"/>
+<text x="216.5" y="46.5" font-size="11" text-anchor="start" fill="#222222">inductor 50 mH: ωL grows with f</text>
+<line x1="188.5" y1="59.5" x2="210.5" y2="59.5" stroke="#d1495b" stroke-width="2.2"/>
+<text x="216.5" y="63.5" font-size="11" text-anchor="start" fill="#222222">capacitor 200 µF: 1/(ωC) falls with f</text>
+</g>
+</svg>
