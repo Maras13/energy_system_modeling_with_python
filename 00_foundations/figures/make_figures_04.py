@@ -172,7 +172,8 @@ deg = np.linspace(0, 180, 61)
 pa = Chart(420, 340, (0, 180), (0, 2000), "angle difference δ (degrees)", "active power P₁₂ (MW)",
            xticks=range(0, 181, 30), yticks=range(0, 2001, 500), margin=(62, 16, 34, 46))
 pa.plot(deg, V_mag**2 * np.sin(np.radians(deg)) / X / 1e6, color=BLUE, sw=2.4, label="exact: V² sin δ / X")
-pa.plot([0, 105], [0, V_mag**2 * np.radians(105) / X / 1e6], color=ORANGE, sw=2, dash="6,4",
+d_top = np.degrees(2000e6 * X / V_mag**2)                # where the straight line leaves the axes
+pa.plot([0, d_top], [0, 2000], color=ORANGE, sw=2, dash="6,4",
         label="DC approximation: V² δ / X")
 pa.points([r[0] for r in table], [r[1] for r in table], color=RED, r=4, label="the lesson's table")
 pa.plot([90, 90], [0, 1210], color=MUTED, sw=1, dash="3,3")
