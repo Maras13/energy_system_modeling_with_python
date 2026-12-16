@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="340" viewBox="0 0 700 340" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 4.2: the power triangle of the RL circuit, before and after correction to power factor 0.95</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="700" height="340" fill="#ffffff"/>
+<line x1="70" y1="300" x2="310" y2="300" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="80" y1="310" x2="80" y2="30" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="80" y1="300" x2="232.6" y2="300" stroke="#2a9d8f" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="232.6" y1="300" x2="232.6" y2="60.4" stroke="#d1495b" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="80" y1="300" x2="232.6" y2="60.4" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="232.6" y1="249.9" x2="232.6" y2="60.4" stroke="#1f6fb2" stroke-width="1.5" stroke-dasharray="4,3"/>
+<line x1="80" y1="300" x2="232.6" y2="249.9" stroke="#1f6fb2" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<text x="156.3" y="318" font-size="12" text-anchor="middle" fill="#2a9d8f" font-weight="bold">P = 1,525.6 W</text>
+<text x="246.6" y="78.4" font-size="12" text-anchor="start" fill="#d1495b" font-weight="bold">Q = 2,396.5 var (before)</text>
+<text x="140.3" y="172.2" font-size="12" text-anchor="end" fill="#222222" font-weight="bold">|S| = 2,840.9 VA</text>
+<text x="122" y="260" font-size="11" text-anchor="start" fill="#222222">φ = 57.5°</text>
+<text x="240.6" y="253.9" font-size="11" text-anchor="start" fill="#1f6fb2">after correction: Q = 501.5 var</text>
+<text x="240.6" y="151.1" font-size="11" text-anchor="start" fill="#1f6fb2">supplied by the capacitor:</text>
+<text x="240.6" y="165.1" font-size="11" text-anchor="start" fill="#1f6fb2">1,895.0 var</text>
+<text x="440" y="60" font-size="12" text-anchor="start" fill="#222222" font-weight="bold">Power factor = P / |S| = cos φ</text>
+<text x="440" y="78" font-size="11" text-anchor="start" fill="#222222">before: 1,525.6 / 2,840.9 = 0.537</text>
+<text x="440" y="96" font-size="11" text-anchor="start" fill="#222222">after:  1,525.6 / 1,605.9 = 0.950</text>
+<text x="440" y="114" font-size="11" text-anchor="start" fill="#222222"></text>
+<text x="440" y="132" font-size="11" text-anchor="start" fill="#222222">The active power P is the same in both cases;</text>
+<text x="440" y="150" font-size="11" text-anchor="start" fill="#222222">only the reactive power drawn from the source</text>
+<text x="440" y="168" font-size="11" text-anchor="start" fill="#222222">shrinks, and with it |S| and the current.</text>
+</svg>
