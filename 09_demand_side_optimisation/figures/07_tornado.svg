@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="330" viewBox="0 0 780 330" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 7.6: tornado chart: the solar NPV when one assumption at a time is set low or high</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="780" height="330" fill="#ffffff"/>
+<line x1="300" y1="40" x2="300" y2="280" stroke="#e3e3e3" stroke-width="1"/>
+<text x="300" y="296" font-size="11" text-anchor="middle" fill="#666666">0</text>
+<line x1="355" y1="40" x2="355" y2="280" stroke="#e3e3e3" stroke-width="1"/>
+<text x="355" y="296" font-size="11" text-anchor="middle" fill="#666666">100</text>
+<line x1="410" y1="40" x2="410" y2="280" stroke="#e3e3e3" stroke-width="1"/>
+<text x="410" y="296" font-size="11" text-anchor="middle" fill="#666666">200</text>
+<line x1="465" y1="40" x2="465" y2="280" stroke="#e3e3e3" stroke-width="1"/>
+<text x="465" y="296" font-size="11" text-anchor="middle" fill="#666666">300</text>
+<line x1="520" y1="40" x2="520" y2="280" stroke="#e3e3e3" stroke-width="1"/>
+<text x="520" y="296" font-size="11" text-anchor="middle" fill="#666666">400</text>
+<line x1="575" y1="40" x2="575" y2="280" stroke="#e3e3e3" stroke-width="1"/>
+<text x="575" y="296" font-size="11" text-anchor="middle" fill="#666666">500</text>
+<line x1="630" y1="40" x2="630" y2="280" stroke="#e3e3e3" stroke-width="1"/>
+<text x="630" y="296" font-size="11" text-anchor="middle" fill="#666666">600</text>
+<line x1="685" y1="40" x2="685" y2="280" stroke="#e3e3e3" stroke-width="1"/>
+<text x="685" y="296" font-size="11" text-anchor="middle" fill="#666666">700</text>
+<line x1="740" y1="40" x2="740" y2="280" stroke="#e3e3e3" stroke-width="1"/>
+<text x="740" y="296" font-size="11" text-anchor="middle" fill="#666666">800</text>
+<text x="520" y="318" font-size="12" text-anchor="middle" fill="#222222">NPV of the 500 kWp plant (kEUR)</text>
+<text x="290" y="68" font-size="11" text-anchor="end" fill="#222222">electricity prices (−30 % / +30 %)</text>
+<rect x="429.6" y="52" width="137.6" height="24" fill="#9cc3e6"/>
+<text x="423.6" y="68" font-size="10" text-anchor="end" fill="#222222">236 (low)</text>
+<rect x="567.2" y="52" width="137.6" height="24" fill="#1f6fb2"/>
+<text x="710.8" y="68" font-size="10" text-anchor="start" fill="#222222">736 (high)</text>
+<text x="290" y="114" font-size="11" text-anchor="end" fill="#222222">discount rate (4 % / 9 %)</text>
+<rect x="567.2" y="98" width="93.2" height="24" fill="#9cc3e6"/>
+<text x="666.4" y="114" font-size="10" text-anchor="start" fill="#222222">655 (low)</text>
+<rect x="469.6" y="98" width="97.6" height="24" fill="#1f6fb2"/>
+<text x="463.6" y="114" font-size="10" text-anchor="end" fill="#222222">308 (high)</text>
+<text x="290" y="160" font-size="11" text-anchor="end" fill="#222222">investment (480 / 720 €/kWp)</text>
+<rect x="567.2" y="144" width="37.2" height="24" fill="#9cc3e6"/>
+<text x="610.4" y="160" font-size="10" text-anchor="start" fill="#222222">553 (low)</text>
+<rect x="530.0" y="144" width="37.2" height="24" fill="#1f6fb2"/>
+<text x="524" y="160" font-size="10" text-anchor="end" fill="#222222">418 (high)</text>
+<text x="290" y="206" font-size="11" text-anchor="end" fill="#222222">maintenance (0.5 % / 2 % a year)</text>
+<rect x="567.2" y="190" width="10.5" height="24" fill="#9cc3e6"/>
+<text x="583.7" y="206" font-size="10" text-anchor="start" fill="#222222">505 (low)</text>
+<rect x="546.1" y="190" width="21.1" height="24" fill="#1f6fb2"/>
+<text x="540.1" y="206" font-size="10" text-anchor="end" fill="#222222">447 (high)</text>
+<text x="290" y="252" font-size="11" text-anchor="end" fill="#222222">degradation (0.25 % / 1 % a year)</text>
+<rect x="567.2" y="236" width="10.4" height="24" fill="#9cc3e6"/>
+<text x="583.6" y="252" font-size="10" text-anchor="start" fill="#222222">505 (low)</text>
+<rect x="547.5" y="236" width="19.7" height="24" fill="#1f6fb2"/>
+<text x="541.5" y="252" font-size="10" text-anchor="end" fill="#222222">450 (high)</text>
+<line x1="567.2" y1="40" x2="567.2" y2="280" stroke="#222222" stroke-width="1.6"/>
+<text x="567.2" y="34" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">base case 486 kEUR</text>
+<line x1="300" y1="40" x2="300" y2="280" stroke="#d1495b" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="304" y="274" font-size="10" text-anchor="start" fill="#d1495b">NPV = 0</text>
+</svg>
