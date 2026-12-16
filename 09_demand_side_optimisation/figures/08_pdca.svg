@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 8.1: the plan-do-check-act cycle of an energy management system, with the tools of this module</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="760" height="470" fill="#ffffff"/>
+<polygon points="380,245 380,125 370.6,125.4 361.2,126.5 352,128.3 342.9,130.9 334.1,134.1 325.5,138.1 317.3,142.7 309.5,147.9 302.1,153.8 295.1,160.1 288.8,167.1 282.9,174.5 277.7,182.3 273.1,190.5 269.1,199.1 265.9,207.9 263.3,217 261.5,226.2 260.4,235.6 260,245" fill="#1f6fb2" stroke="#ffffff" stroke-width="3"/>
+<text x="333.3" y="203.3" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="bold">PLAN</text>
+<text x="266.9" y="103.9" font-size="11" text-anchor="end" fill="#222222">energy policy</text>
+<text x="266.9" y="118.9" font-size="11" text-anchor="end" fill="#222222">energy review: where the</text>
+<text x="266.9" y="133.9" font-size="11" text-anchor="end" fill="#222222">energy goes, SEUs (section 2)</text>
+<text x="266.9" y="148.9" font-size="11" text-anchor="end" fill="#222222">EnPIs and baseline (lesson 2)</text>
+<text x="266.9" y="163.9" font-size="11" text-anchor="end" fill="#222222">targets, action plan (section 4)</text>
+<polygon points="380,245 500,245 499.6,235.6 498.5,226.2 496.7,217 494.1,207.9 490.9,199.1 486.9,190.5 482.3,182.3 477.1,174.5 471.2,167.1 464.9,160.1 457.9,153.8 450.5,147.9 442.7,142.7 434.5,138.1 425.9,134.1 417.1,130.9 408,128.3 398.8,126.5 389.4,125.4 380,125" fill="#2a9d8f" stroke="#ffffff" stroke-width="3"/>
+<text x="426.7" y="203.3" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="bold">DO</text>
+<text x="493.1" y="103.9" font-size="11" text-anchor="start" fill="#222222">carry out the action plan</text>
+<text x="493.1" y="118.9" font-size="11" text-anchor="start" fill="#222222">(lessons 3 to 6)</text>
+<text x="493.1" y="133.9" font-size="11" text-anchor="start" fill="#222222">train the people who run</text>
+<text x="493.1" y="148.9" font-size="11" text-anchor="start" fill="#222222">the SEUs; buy efficient</text>
+<text x="493.1" y="163.9" font-size="11" text-anchor="start" fill="#222222">equipment</text>
+<polygon points="380,245 380,365 389.4,364.6 398.8,363.5 408,361.7 417.1,359.1 425.9,355.9 434.5,351.9 442.7,347.3 450.5,342.1 457.9,336.2 464.9,329.9 471.2,322.9 477.1,315.5 482.3,307.7 486.9,299.5 490.9,290.9 494.1,282.1 496.7,273 498.5,263.8 499.6,254.4 500,245" fill="#e9a03b" stroke="#ffffff" stroke-width="3"/>
+<text x="426.7" y="296.7" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="bold">CHECK</text>
+<text x="493.1" y="332.1" font-size="11" text-anchor="start" fill="#222222">measure EnPIs against</text>
+<text x="493.1" y="347.1" font-size="11" text-anchor="start" fill="#222222">the baseline (lesson 2)</text>
+<text x="493.1" y="362.1" font-size="11" text-anchor="start" fill="#222222">check the law is met</text>
+<text x="493.1" y="377.1" font-size="11" text-anchor="start" fill="#222222">(section 3); internal audit</text>
+<polygon points="380,245 260,245 260.4,254.4 261.5,263.8 263.3,273 265.9,282.1 269.1,290.9 273.1,299.5 277.7,307.7 282.9,315.5 288.8,322.9 295.1,329.9 302.1,336.2 309.5,342.1 317.3,347.3 325.5,351.9 334.1,355.9 342.9,359.1 352,361.7 361.2,363.5 370.6,364.6 380,365" fill="#d1495b" stroke="#ffffff" stroke-width="3"/>
+<text x="333.3" y="296.7" font-size="15" text-anchor="middle" fill="#ffffff" font-weight="bold">ACT</text>
+<text x="266.9" y="332.1" font-size="11" text-anchor="end" fill="#222222">management review</text>
+<text x="266.9" y="347.1" font-size="11" text-anchor="end" fill="#222222">correct what went wrong</text>
+<text x="266.9" y="362.1" font-size="11" text-anchor="end" fill="#222222">set new targets</text>
+<text x="266.9" y="377.1" font-size="11" text-anchor="end" fill="#222222">(continual improvement)</text>
+<circle cx="380" cy="245" r="34" fill="#ffffff" stroke="none"/>
+<text x="380" y="243" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">energy</text>
+<text x="380" y="257" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">performance</text>
+<line x1="248" y1="259" x2="248" y2="231" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="366" y1="113" x2="394" y2="113" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="512" y1="231" x2="512" y2="259" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="394" y1="377" x2="366" y2="377" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="380" y="460" font-size="11" text-anchor="middle" fill="#666666">Plan → Do → Check → Act, then round again: the energy management system of ISO 50001</text>
+</svg>
