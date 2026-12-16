@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Helvetica, Arial, sans-serif">
+<title>Figure 6.2: a balanced star (wye) connected load: the three currents sum to zero in the neutral</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="250" y="22" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">A: source, four wires, load</text>
+<circle cx="60" cy="70" r="14" fill="#ffffff" stroke="#1f6fb2"/>
+<text x="60" y="75" font-size="14" text-anchor="middle" fill="#1f6fb2" font-weight="bold">~</text>
+<line x1="40" y1="70" x2="46" y2="70" stroke="#222222" stroke-width="1.4"/>
+<line x1="30" y1="70" x2="40" y2="70" stroke="#222222" stroke-width="1.4"/>
+<line x1="74" y1="70" x2="330" y2="70" stroke="#1f6fb2" stroke-width="2"/>
+<line x1="140" y1="70" x2="175" y2="70" stroke="#1f6fb2" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="158" y="58" font-size="11" text-anchor="middle" fill="#1f6fb2">I_a = 12.35 A ∠ −57.5°</text>
+<rect x="330" y="61" width="70" height="18" rx="3" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2"/>
+<text x="365" y="74" font-size="11" text-anchor="middle" fill="#222222">Z</text>
+<line x1="400" y1="70" x2="430" y2="70" stroke="#222222" stroke-width="1.4"/>
+<circle cx="60" cy="130" r="14" fill="#ffffff" stroke="#d1495b"/>
+<text x="60" y="135" font-size="14" text-anchor="middle" fill="#d1495b" font-weight="bold">~</text>
+<line x1="40" y1="130" x2="46" y2="130" stroke="#222222" stroke-width="1.4"/>
+<line x1="30" y1="130" x2="40" y2="130" stroke="#222222" stroke-width="1.4"/>
+<line x1="74" y1="130" x2="330" y2="130" stroke="#d1495b" stroke-width="2"/>
+<line x1="140" y1="130" x2="175" y2="130" stroke="#d1495b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="158" y="118" font-size="11" text-anchor="middle" fill="#d1495b">I_b = 12.35 A ∠ −177.5°</text>
+<rect x="330" y="121" width="70" height="18" rx="3" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2"/>
+<text x="365" y="134" font-size="11" text-anchor="middle" fill="#222222">Z</text>
+<line x1="400" y1="130" x2="430" y2="130" stroke="#222222" stroke-width="1.4"/>
+<circle cx="60" cy="190" r="14" fill="#ffffff" stroke="#2a9d8f"/>
+<text x="60" y="195" font-size="14" text-anchor="middle" fill="#2a9d8f" font-weight="bold">~</text>
+<line x1="40" y1="190" x2="46" y2="190" stroke="#222222" stroke-width="1.4"/>
+<line x1="30" y1="190" x2="40" y2="190" stroke="#222222" stroke-width="1.4"/>
+<line x1="74" y1="190" x2="330" y2="190" stroke="#2a9d8f" stroke-width="2"/>
+<line x1="140" y1="190" x2="175" y2="190" stroke="#2a9d8f" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="158" y="178" font-size="11" text-anchor="middle" fill="#2a9d8f">I_c = 12.35 A ∠ 62.5°</text>
+<rect x="330" y="181" width="70" height="18" rx="3" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2"/>
+<text x="365" y="194" font-size="11" text-anchor="middle" fill="#222222">Z</text>
+<line x1="400" y1="190" x2="430" y2="190" stroke="#222222" stroke-width="1.4"/>
+<line x1="30" y1="70" x2="30" y2="250" stroke="#222222" stroke-width="1.4"/>
+<line x1="430" y1="70" x2="430" y2="250" stroke="#222222" stroke-width="1.4"/>
+<line x1="30" y1="250" x2="430" y2="250" stroke="#666666" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="230" y="242" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold">neutral: I_N = I_a + I_b + I_c = 0 A</text>
+<text x="30" y="270" font-size="10" text-anchor="middle" fill="#666666">star point</text>
+<text x="430" y="270" font-size="10" text-anchor="middle" fill="#666666">star point</text>
+<text x="250" y="296" font-size="11" text-anchor="middle" fill="#666666">Z = 10 + j15.7 Ω in each phase, 230 V phase-to-neutral</text>
+<text x="600" y="22" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold">B: the currents add to zero</text>
+<line x1="575" y1="95" x2="634.7" y2="188.8" stroke="#1f6fb2" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="634.7" y1="188.8" x2="523.6" y2="193.6" stroke="#d1495b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="523.6" y1="193.6" x2="575" y2="95" stroke="#2a9d8f" stroke-width="2.6" marker-end="url(#arrow)"/>
+<circle cx="575" cy="95" r="4" fill="#222222" stroke="none"/>
+<text x="614.8" y="141.9" font-size="11" text-anchor="start" fill="#1f6fb2" font-weight="bold">I_a</text>
+<text x="579.2" y="209.2" font-size="11" text-anchor="middle" fill="#d1495b" font-weight="bold">I_b</text>
+<text x="539.3" y="144.3" font-size="11" text-anchor="end" fill="#2a9d8f" font-weight="bold">I_c</text>
+<text x="583" y="89" font-size="10" text-anchor="start" fill="#666666">start = end</text>
+<text x="600" y="296" font-size="11" text-anchor="middle" fill="#666666">head to tail, the three arrows close: the sum is 0</text>
+</svg>
